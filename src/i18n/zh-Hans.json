@@ -44,7 +44,7 @@
   "tapeStrip": "站起来 ✶ 活动肩膀 ✶ 放松下巴 ✶ 喝点水 ✶ 看看远处 ✶ 站起来 ✶ 活动肩膀 ✶ 放松下巴 ✶ 喝点水 ✶ 看看远处 ✶",
   "preview": {
     "title": "马上回来，去活动一下。",
-    "note": "默认静音，想听的话就放点音乐。",
+    "note": "默认静音。想听配乐就打开声音。",
     "label": "涂鸦小人从桌前起身，活动一下。应用帮忙数了 3 次椅子深蹲，小人又回去接着工作。",
     "play": "播放视频",
     "pause": "暂停视频",
@@ -67,7 +67,7 @@
     "ariaLabel": "菜单栏菜单",
     "dayTime": "周五 14:02",
     "nextReminder": "下次提醒：14:45",
-    "goal": "今天 4 次休息中的 2 次",
+    "goal": "今天已休息 2 / 4 次",
     "startNow": "立即开始",
     "snooze": "10 分钟后开始",
     "pause": "暂停",
@@ -80,7 +80,7 @@
   },
   "moves": {
     "title": "办公桌边就能做的动作。",
-    "subtitle": "穿着办公室的衣服、戴着耳机也欢迎。",
+    "subtitle": "穿着上班的衣服、戴着耳机也能做。",
     "posture": {
       "label": "显示站姿或坐姿动作",
       "standing": "站姿",
@@ -135,17 +135,47 @@
       "figureTitle": "一个火柴人抬起又放下双肩。",
       "description": "肩膀耸向耳朵，然后放下。"
     },
+    "backExtension": {
+      "name": "站姿后伸",
+      "counter": "/ 40 秒",
+      "figureTitle": "一个火柴人双手放在下背部，轻轻向后仰。",
+      "description": "双手放在下背部，轻轻向后仰。和久坐正好相反。"
+    },
+    "hipFlexor": {
+      "name": "站姿髋屈肌拉伸",
+      "counter": "秒 · <span>左侧</span>",
+      "figureTitle": "一个火柴人扶着桌子，一只脚向后迈，骨盆内收。",
+      "description": "扶住桌子，一只脚后撤，骨盆内收。每侧 20 秒。"
+    },
+    "figureFour": {
+      "name": "坐姿4字拉伸",
+      "counter": "秒 · <span>左侧</span>",
+      "figureTitle": "一个火柴人坐在凳子上，一只脚踝搭在另一侧膝盖上。",
+      "description": "脚踝搭在另一侧膝盖上，坐直，稍微前倾。每侧 20 秒。"
+    },
     "neck": {
       "name": "颈部侧拉伸",
-      "counter": "秒 <span>左</span>",
+      "counter": "秒 · <span>左侧</span>",
       "figureTitle": "一个火柴人歪着头做颈部侧拉伸。",
       "description": "耳朵贴肩膀，每侧 15 秒。"
     },
+    "chinTuck": {
+      "name": "收下巴",
+      "counter": "/ 40 秒",
+      "figureTitle": "一个火柴人坐在凳子上，把头水平向后收。",
+      "description": "下巴水平向后收，目光平视。对，就是双下巴。"
+    },
     "wrist": {
       "name": "手腕与前臂拉伸",
-      "counter": "秒 <span>左</span>",
+      "counter": "秒 · <span>左侧</span>",
       "figureTitle": "一个火柴人伸出一只手臂，轻轻向后拉手指。",
       "description": "手臂伸出，手指向上，用另一只手轻轻往回带。每侧 15 秒。"
+    },
+    "wristCircles": {
+      "name": "手腕绕圈",
+      "counter": "/ 30 秒",
+      "figureTitle": "一个火柴人用双拳画着小圆圈。",
+      "description": "双拳放松，慢慢画圈，再反方向画。"
     },
     "eye": {
       "name": "20-20-20 护眼休息",
@@ -165,36 +195,6 @@
       "cut": "沿此剪下",
       "link": "打印速查表",
       "meta": "PDF · 一页"
-    },
-    "backExtension": {
-      "name": "站姿后伸",
-      "counter": "/ 40 秒",
-      "figureTitle": "一个火柴人双手放在下背部,轻轻向后仰。",
-      "description": "双手放在下背部,轻轻向后仰。和久坐正好相反。"
-    },
-    "hipFlexor": {
-      "name": "站姿髋屈肌拉伸",
-      "counter": "秒 <span>左</span>",
-      "figureTitle": "一个火柴人扶着桌子,一只脚向后迈,骨盆内收。",
-      "description": "扶住桌子,一只脚后撤,骨盆内收。每侧 20 秒。"
-    },
-    "figureFour": {
-      "name": "坐姿4字拉伸",
-      "counter": "秒 <span>左</span>",
-      "figureTitle": "一个火柴人坐在凳子上,一只脚踝搭在另一侧膝盖上。",
-      "description": "脚踝搭在另一侧膝盖上,坐直,稍微前倾。每侧 20 秒。"
-    },
-    "chinTuck": {
-      "name": "收下巴",
-      "counter": "/ 40 秒",
-      "figureTitle": "一个火柴人坐在凳子上,把头水平向后收。",
-      "description": "下巴水平向后收,目光平视。对,就是双下巴。"
-    },
-    "wristCircles": {
-      "name": "手腕绕圈",
-      "counter": "/ 30 秒",
-      "figureTitle": "一个火柴人用双拳画着小圆圈。",
-      "description": "双拳放松,慢慢画圈,再反方向画。"
     }
   },
   "modes": {
@@ -331,8 +331,8 @@
       "systemTitle": "主题：系统"
     },
     "holdSides": {
-      "left": "左",
-      "right": "右"
+      "left": "左侧",
+      "right": "右侧"
     }
   }
 }

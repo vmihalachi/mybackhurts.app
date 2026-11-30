@@ -5,15 +5,15 @@
   "meta": {
     "title": "mybackhurts: eine kleine App, die dich vom Stuhl holt",
     "description": "mybackhurts ist eine winzige App für Mac, Windows, iPhone und iPad. Sie erinnert dich alle 45 Minuten ans Aufstehen und führt dich durch zwei oder drei kurze Übungen. Die Wiederholungen zählt sie auf Wunsch per Webcam, direkt auf dem Gerät. Kostenlos, ohne Konto.",
-    "ogTitle": "mybackhurts: dein Rücken will ein Wörtchen reden",
+    "ogTitle": "mybackhurts: Dein Rücken ruft an. Er will ein Wörtchen reden.",
     "ogDescription": "Eine winzige App für Mac, Windows, iPhone und iPad, die dich alle 45 Minuten vom Stuhl holt. Wiederholungen werden auf dem Gerät gezählt. Kein Video verlässt dein Gerät. Kostenlos, ohne Konto.",
     "url": "https://mybackhurts.app/de/",
-    "ogImageAlt": "mybackhurts: „Dein Rücken will ein Wörtchen reden.“ Ein Strichmännchen hängt krumm über einem Laptop am Schreibtisch und sagt „aua.“"
+    "ogImageAlt": "mybackhurts: „Dein Rücken ruft an. Er will ein Wörtchen reden.“ Ein Strichmännchen hängt krumm über einem Laptop am Schreibtisch und sagt „aua“."
   },
   "og": {
     "tape": "PAUSE MACHEN",
-    "headline1": "Dein Rücken ruft.",
-    "headline2": "Er will reden.",
+    "headline1": "Dein Rücken ruft an.",
+    "headline2": "Er will ein Wörtchen reden.",
     "tagline1": "Eine winzige App für Mac, Windows und iPhone, die dich",
     "tagline2": "alle 45 Minuten vom Stuhl holt.",
     "footerNote": "Wiederholungen auf dem Gerät gezählt. Kein Video verlässt dein Gerät.",
@@ -33,10 +33,10 @@
     "wordmark": "my<span>back</span>hurts"
   },
   "hero": {
-    "title": "Dein Rücken ruft.<br />Er will ein <span class=\"scribble\">Wörtchen.</span>",
-    "lede": "<strong>mybackhurts</strong> wohnt in deiner Menüleiste, im Infobereich oder in der Hosentasche, stupst dich alle 45 Minuten an und zeigt dir ein paar schnelle Bewegungen. Die Kamera bleibt aus, solange du sie nicht zum Zählen deiner Wiederholungen einschaltest.",
+    "title": "Dein Rücken ruft an.<br />Er will ein <span class=\"scribble\">Wörtchen reden.</span>",
+    "lede": "<strong>mybackhurts</strong> wohnt in deiner Menüleiste, im Infobereich oder in der Hosentasche, stupst dich alle 45 Minuten an und zeigt dir ein paar schnelle Übungen. Die Kamera bleibt aus, solange du sie nicht zum Zählen deiner Wiederholungen einschaltest.",
     "secondaryCta": "oder sieh dir die Übungen an ↓",
-    "platformNote": "jetzt auch auf iPhone + iPad! android: bald",
+    "platformNote": "jetzt auch auf iPhone + iPad! Android: bald",
     "figureTitle": "Ein Strichmännchen hängt krumm über einem Laptop, richtet sich auf, dehnt sich und sackt wieder zusammen.",
     "noteOw": "aua.",
     "noteBetter": "besser."
@@ -45,12 +45,12 @@
   "how": {
     "title": "Die ganze Routine,<br />in drei Bildern.",
     "panel1Title": "Alle 45 Minuten",
-    "panel1Body": "Nur zu deinen Arbeitszeiten. Nie mitten im Call.",
+    "panel1Body": "Nur zu deinen Arbeitszeiten. Nie mitten im Anruf.",
     "panel3Title": "Zwei oder drei Übungen",
     "panel3Body": "Für dich ausgesucht. Tausch, was dir nicht passt.",
-    "panel4Aside": "oder…",
+    "panel4Aside": "oder …",
     "panel4Doodle": "gleich zurück",
-    "panel4Title": "Weggelaufen? Zählt.",
+    "panel4Title": "Mal weg gewesen? Zählt.",
     "panel4Body": "5 Minuten weg von der Tastatur zählen als Pause."
   },
   "menu": {
@@ -60,7 +60,7 @@
     "goal": "2 von 4 Pausen heute",
     "startNow": "Jetzt starten",
     "snooze": "In 10 Min. starten",
-    "pause": "Pausieren",
+    "pause": "Stummschalten",
     "library": "Übungsbibliothek",
     "stats": "Statistik",
     "help": "Hilfe",
@@ -116,8 +116,8 @@
     "chest": {
       "name": "Brustöffner",
       "counter": "/ 20 s",
-      "figureTitle": "Eine Strichfigur hebt die Arme wie einen Torpfosten.",
-      "description": "Arme hoch wie ein Torpfosten, Schulterblätter zusammendrücken, 20 Sekunden halten."
+      "figureTitle": "Eine Strichfigur hebt die Arme zu einem U.",
+      "description": "Arme hoch zu einem U, Schulterblätter zusammendrücken, 20 Sekunden halten."
     },
     "shrugs": {
       "name": "Schulterheben",
@@ -140,7 +140,7 @@
     "eye": {
       "name": "20-20-20-Augenpause",
       "counter": "/ 20 s",
-      "figureTitle": "Eine Strichfigur auf einem Hocker schaut aus einem fernen Fenster.",
+      "figureTitle": "Eine Strichfigur auf einem Hocker schaut zu einem fernen Fenster hinaus.",
       "description": "Schau 20 Sekunden lang auf etwas weit Entferntes. Blinzeln ist erlaubt."
     },
     "pack": {
@@ -188,15 +188,15 @@
     }
   },
   "modes": {
-    "title": "Zähl selbst, oder lass die Kamera zählen.",
+    "title": "Zähl selbst oder lass die Kamera zählen.",
     "simpleLabel": "Einfach · Standard",
     "spaceKey": "Leertaste",
-    "simpleTitle": "Du zählst. Es hält die Zeit.",
+    "simpleTitle": "Du zählst. Die App stoppt die Zeit.",
     "simpleBody": "Ein Timer und eine Taste <b>+1 Wdh.</b> (oder Leertaste). Die Kamera bleibt immer aus.",
     "webcamLabel": "Webcam · freiwillig",
     "hint": "tritt etwas zurück",
     "webcamTitle": "Das Zählen übernimmt die Kamera.",
-    "webcamBody": "Ein Pose-Modell auf dem Gerät verfolgt deine Gelenke, um Wiederholungen und Haltezeiten zu zählen, mit Formtipps.",
+    "webcamBody": "Ein Pose-Modell auf dem Gerät verfolgt deine Gelenke, um Wiederholungen und Haltezeiten zu zählen, mit Tipps zur Ausführung.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -213,7 +213,7 @@
     "itemMarker": "✓"
   },
   "stats": {
-    "title": "Ein Beleg für jedes Mal, dass du aufgestanden bist.",
+    "title": "Ein Beleg für jedes Mal, wenn du aufgestanden bist.",
     "chartTitle": "Ein Beispieldiagramm der Bewegungsminuten pro Tag über eine Woche.",
     "days": {
       "mon": "M",
@@ -226,7 +226,7 @@
     },
     "bestDay": "bester Tag!",
     "caption": "bewegte Minuten, letzte 7 Tage",
-    "suggestion": "Du überspringst die meisten Erinnerungen um 15 Uhr. Diese Stunde pausieren?",
+    "suggestion": "Du überspringst die meisten Erinnerungen um 15 Uhr. Diese Stunde stummschalten?",
     "suggestionApply": "Anwenden",
     "streak": "5 Tage in Folge",
     "freeze": "einen Tag verpasst? ein Serienschutz pro Woche.",
@@ -238,19 +238,19 @@
     }
   },
   "faq": {
-    "title": "Dinge, die Leute<br />meistens fragen.",
+    "title": "Was Leute<br />oft fragen.",
     "scheduleQuestion": "Nervt es mich sonntags um 23 Uhr?",
     "scheduleAnswer": "Nur wenn du sagst, dass du dann arbeitest. Du wählst Zeiten, Tage und Intervall.",
     "countingQuestion": "Wie gut zählt es Wiederholungen?",
-    "countingAnswer": "Ordentlich, nicht magisch. Licht und Kameraposition zählen, und Wadenheben wechselt oft zum Timer. Verliert dich die Kamera, zählst du mit einem Klick selbst.",
+    "countingAnswer": "Ordentlich, nicht magisch. Licht und Kameraposition spielen eine Rolle, und Wadenheben wechselt oft zum Timer. Verliert dich die Kamera, zählst du mit einem Klick selbst.",
     "officeQuestion": "Ich sitze im Großraumbüro. Sehe ich dann komisch aus?",
     "officeAnswer": "Ein bisschen. Stell die Haltung auf Sitzend, dann klappt jede Pause vom Stuhl aus.",
-    "callQuestion": "Woher weiß es, dass ich in einem Anruf bin?",
-    "callAnswer": "Es prüft, ob eine andere App deine Kamera oder dein Mikrofon benutzt oder im Vollbildmodus läuft. Es öffnet beides selbst nie, daher fragt es nie um Erlaubnis.",
+    "callQuestion": "Woher weiß die App, dass ich telefoniere?",
+    "callAnswer": "Sie prüft, ob eine andere App deine Kamera oder dein Mikrofon benutzt oder im Vollbildmodus läuft. Sie öffnet selbst keins von beiden und fragt deshalb nie um Erlaubnis.",
     "marker": "+"
   },
   "cta": {
-    "title": "Steh auf.<br /><span>Ernsthaft, jetzt.</span>",
+    "title": "Steh auf.<br /><span>Im Ernst, jetzt.</span>",
     "body": "Dann hol dir die App, damit dich keine Webseite nerven muss.",
     "platforms": "Mac · iPhone · iPad · Windows · Android bald",
     "small": "17 Sprachen"
@@ -271,7 +271,7 @@
     "none": "Keins",
     "once": "Einmal",
     "supporter": "Unterstützer (optional)",
-    "supporterDetails": "3 Extra-Übungen, Farbe Petrol, eine Dankesfigur, dein Jahr in Kästchen, jedes künftige Paket",
+    "supporterDetails": "3 Extra-Übungen, Tinte in Petrol, eine Dankesfigur, dein Jahr in Kästchen, jedes künftige Paket",
     "total": "Summe",
     "totalValue": "0,00",
     "coffee": "weniger als ein Kaffee",

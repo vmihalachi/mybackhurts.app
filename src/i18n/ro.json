@@ -12,8 +12,8 @@
   },
   "og": {
     "tape": "IA O PAUZĂ",
-    "headline1": "Te-a sunat",
-    "headline2": "spatele.",
+    "headline1": "Te-a sunat spatele.",
+    "headline2": "Vrea să-ți spună ceva.",
     "tagline1": "O mică aplicație pentru Mac, Windows și iPhone care te ridică",
     "tagline2": "de pe scaun la fiecare 45 de minute.",
     "footerNote": "repetări numărate pe dispozitiv. niciun video nu pleacă de pe dispozitivul tău.",
@@ -28,7 +28,7 @@
     "how": "Cum",
     "moves": "Mișcări",
     "privacy": "Confidențialitate",
-    "cta": "Ia-l",
+    "cta": "Descarcă",
     "languageLabel": "Limbă",
     "wordmark": "my<span>back</span>hurts"
   },
@@ -79,13 +79,13 @@
     "camera": "Numărat de cameră",
     "squat": {
       "name": "Genuflexiune la scaun",
-      "counter": "/ 10 rep.",
+      "counter": "/ 10 repetări",
       "figureTitle": "O siluetă face o genuflexiune la scaun.",
       "description": "Împinge șoldurile înapoi spre scaun, ridică-te drept."
     },
     "calf": {
       "name": "Ridicări pe vârfuri",
-      "counter": "/ 15 rep.",
+      "counter": "/ 15 repetări",
       "figureTitle": "O siluetă se ridică pe vârfuri pentru gambe.",
       "description": "Ridică-te pe vârfuri, apoi coboară încet."
     },
@@ -109,19 +109,19 @@
     },
     "arms": {
       "name": "Cercuri cu brațele",
-      "counter": "/ 10 rep.",
+      "counter": "/ 10 repetări",
       "figureTitle": "O siluetă desenează cercuri cu ambele brațe.",
       "description": "Brațele lateral, cercuri mici, tot mai mari."
     },
     "chest": {
       "name": "Deschidere de piept",
       "counter": "/ 20 s",
-      "figureTitle": "Un omuleț își ridică brațele ca niște stâlpi de poartă.",
-      "description": "Brațele sus ca niște stâlpi de poartă, strânge omoplații, menține 20 de secunde."
+      "figureTitle": "Un omuleț își ridică brațele în formă de U.",
+      "description": "Brațele sus, în formă de U, strânge omoplații, menține 20 de secunde."
     },
     "shrugs": {
       "name": "Ridicări din umeri",
-      "counter": "/ 12 rep.",
+      "counter": "/ 12 repetări",
       "figureTitle": "O siluetă ridică și coboară ambii umeri.",
       "description": "Umerii spre urechi, apoi lasă-i să cadă."
     },
@@ -159,31 +159,31 @@
     "backExtension": {
       "name": "Extensie de spate în picioare",
       "counter": "/ 40 s",
-      "figureTitle": "Un om-băț cu mâinile pe spatele de jos, aplecat ușor pe spate.",
+      "figureTitle": "Un omuleț cu mâinile pe spatele de jos, aplecat ușor pe spate.",
       "description": "Mâinile pe spatele de jos, apleacă-te ușor pe spate. Opusul statului pe scaun."
     },
     "hipFlexor": {
       "name": "Întinderea flexorilor șoldului",
       "counter": "s <span>stânga</span>",
-      "figureTitle": "Un om-băț ținându-se de birou, cu un picior în spate și bazinul rotit.",
+      "figureTitle": "Un omuleț ținându-se de birou, cu un picior în spate și bazinul rotit.",
       "description": "Ține-te de birou, fă un pas în spate, rotește bazinul. 20 de secunde pe parte."
     },
     "figureFour": {
       "name": "Întindere în figura 4 pe scaun",
       "counter": "s <span>stânga</span>",
-      "figureTitle": "Un om-băț pe un taburet, cu o gleznă sprijinită pe celălalt genunchi.",
+      "figureTitle": "Un omuleț pe un taburet, cu o gleznă sprijinită pe celălalt genunchi.",
       "description": "Glezna pe celălalt genunchi, stai drept, apleacă-te puțin în față. 20 de secunde pe parte."
     },
     "chinTuck": {
       "name": "Retragerea bărbiei",
       "counter": "/ 40 s",
-      "figureTitle": "Un om-băț pe un taburet, cu capul tras drept înapoi.",
+      "figureTitle": "Un omuleț pe un taburet, cu capul tras drept înapoi.",
       "description": "Trage bărbia drept înapoi, privirea dreaptă. Da, bărbie dublă."
     },
     "wristCircles": {
       "name": "Cercuri cu încheieturile",
       "counter": "/ 30 s",
-      "figureTitle": "Un om-băț care desenează cercuri mici cu ambii pumni.",
+      "figureTitle": "Un omuleț care desenează cercuri mici cu ambii pumni.",
       "description": "Pumni relaxați, cercuri lente, apoi în sens invers."
     }
   },
@@ -191,12 +191,12 @@
     "title": "Numără tu repetările sau lasă camera să numere.",
     "simpleLabel": "Simplu · implicit",
     "spaceKey": "spațiu",
-    "simpleTitle": "Tu numeri. El ține timpul.",
+    "simpleTitle": "Tu numeri. Aplicația ține timpul.",
     "simpleBody": "Un cronometru și un buton <b>+1 repetare</b> (sau Spațiu). Camera nu pornește niciodată.",
     "webcamLabel": "Webcam · opțional",
     "hint": "fă un pas înapoi",
     "webcamTitle": "Camera numără în locul tău.",
-    "webcamBody": "Un model de detectare a posturii, pe dispozitiv, îți urmărește articulațiile ca să numere repetările și menținerile, cu sfaturi pentru formă.",
+    "webcamBody": "Un model de detectare a posturii, pe dispozitiv, îți urmărește articulațiile ca să numere repetările și menținerile, cu sfaturi de execuție.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -233,8 +233,8 @@
     "stickersLabel": "Abțibilduri pentru prezență",
     "stickers": {
       "firstBreak": "Prima pauză",
-      "weekStreak": "Șir săptămânal",
-      "monthStreak": "Șir lunar"
+      "weekStreak": "Serie de o săptămână",
+      "monthStreak": "Serie de o lună"
     }
   },
   "faq": {
@@ -242,11 +242,11 @@
     "scheduleQuestion": "Mă va deranja duminică la 23:00?",
     "scheduleAnswer": "Doar dacă îi spui că atunci lucrezi. Tu alegi orele, zilele și intervalul.",
     "countingQuestion": "Cât de bine numără repetările?",
-    "countingAnswer": "Acceptabil, nu magie. Lumina și locul camerei contează, iar ridicările pe vârfuri trec des la cronometru. Dacă te pierde camera, cu un clic numeri singur.",
+    "countingAnswer": "Acceptabil, nu magie. Lumina și locul camerei contează, iar ridicările pe vârfuri trec des la cronometru. Dacă te pierde camera, cu un clic numeri tu.",
     "officeQuestion": "Sunt într-un birou deschis. Voi arăta ciudat?",
-    "officeAnswer": "Puțin. Setează Poziția pe Așezat și fiecare pauză se face de pe scaun.",
+    "officeAnswer": "Puțin. Alege poziția Pe scaun și toate pauzele se fac fără să te ridici.",
     "callQuestion": "Cum știe că sunt la apel?",
-    "callAnswer": "Verifică dacă o altă aplicație folosește camera sau microfonul, sau dacă este pe ecran complet. Nu deschide niciodată nici pe una, deci niciodată nu cere permisiune.",
+    "callAnswer": "Verifică dacă o altă aplicație folosește camera sau microfonul, sau dacă este pe ecran complet. Nu le folosește niciodată ea însăși, așa că nu cere niciodată permisiunea.",
     "marker": "+"
   },
   "cta": {

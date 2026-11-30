@@ -8,7 +8,7 @@
     "ogTitle": "mybackhurts: din ryg ringede, den vil tale med dig",
     "ogDescription": "En lille app til Mac, Windows, iPhone og iPad, der får dig op af stolen hvert 45. minut. Gentagelser tælles på enheden. Ingen video forlader din enhed. Gratis, ingen konto.",
     "url": "https://mybackhurts.app/da/",
-    "ogImageAlt": "mybackhurts: “Din ryg ringede. Den vil tale med dig.” En pindemand hænger sammensunket over en bærbar ved et skrivebord og siger “av.”"
+    "ogImageAlt": "mybackhurts: »Din ryg ringede. Den vil tale med dig.« En pindemand hænger sammensunket over en bærbar ved et skrivebord og siger »av.«"
   },
   "og": {
     "tape": "HOLD EN PAUSE",
@@ -34,7 +34,7 @@
   },
   "hero": {
     "title": "Din ryg ringede.<br />Den vil <span class=\"scribble\">tale med dig.</span>",
-    "lede": "<strong>mybackhurts</strong> bor i din menulinje, i systembakken eller i lommen, skubber til dig hvert 45. minut og guider dig gennem nogle hurtige øvelser. Kameraet forbliver slukket, medmindre du beder det om at tælle dine gentagelser.",
+    "lede": "<strong>mybackhurts</strong> bor i din menulinje, i systembakken eller i lommen, giver dig et puf hvert 45. minut og guider dig gennem nogle hurtige øvelser. Kameraet forbliver slukket, medmindre du beder det om at tælle dine gentagelser.",
     "secondaryCta": "eller se øvelserne ↓",
     "platformNote": "nu også på iPhone + iPad! android: snart",
     "figureTitle": "En pindemand, der hænger sammensunket over en bærbar, sætter sig op og strækker sig, og så synker sammen igen.",
@@ -169,31 +169,31 @@
     "backExtension": {
       "name": "Stående rygstræk bagud",
       "counter": "/ 40 s",
-      "figureTitle": "En stregmand med hænderne på lænden læner sig forsigtigt tilbage.",
+      "figureTitle": "En pindemand med hænderne på lænden, der læner sig forsigtigt tilbage.",
       "description": "Hænderne på lænden, læn dig forsigtigt tilbage. Det modsatte af at sidde."
     },
     "hipFlexor": {
       "name": "Stående hoftebøjerstræk",
       "counter": "s <span>venstre</span>",
-      "figureTitle": "En stregmand holder fast i skrivebordet med den ene fod bagud og bækkenet tippet ind.",
+      "figureTitle": "En pindemand, der holder fast i skrivebordet med den ene fod bagud og bækkenet tippet ind.",
       "description": "Hold fast i skrivebordet, træd en fod bagud, tip bækkenet ind. 20 sekunder pr. side."
     },
     "figureFour": {
       "name": "Siddende hoftestræk",
       "counter": "s <span>venstre</span>",
-      "figureTitle": "En stregmand på en skammel med den ene ankel hvilende på det modsatte knæ.",
+      "figureTitle": "En pindemand på en taburet med den ene ankel hvilende på det modsatte knæ.",
       "description": "Ankel på det modsatte knæ, sid rank, læn dig lidt frem. 20 sekunder pr. side."
     },
     "chinTuck": {
       "name": "Hageindtræk",
       "counter": "/ 40 s",
-      "figureTitle": "En stregmand på en skammel skubber hovedet lige bagud.",
+      "figureTitle": "En pindemand på en taburet, der skubber hovedet lige bagud.",
       "description": "Skub hagen lige bagud, blikket frem. Ja, en dobbelthage."
     },
     "wristCircles": {
       "name": "Håndledscirkler",
       "counter": "/ 30 s",
-      "figureTitle": "En stregmand tegner små cirkler med begge næver.",
+      "figureTitle": "En pindemand, der tegner små cirkler med begge næver.",
       "description": "Løse næver, langsomme cirkler, og så den anden vej rundt."
     }
   },
@@ -203,10 +203,10 @@
     "spaceKey": "mellemrum",
     "simpleTitle": "Du tæller. Den holder tiden.",
     "simpleBody": "En timer og en <b>+1 gentagelse</b>-knap (eller mellemrum). Kameraet tændes aldrig.",
-    "webcamLabel": "Webcam · fra og til efter valg",
+    "webcamLabel": "Webcam · hvis du vil",
     "hint": "gå lidt tilbage",
     "webcamTitle": "Kameraet klarer tællingen.",
-    "webcamBody": "En positurmodel på enheden sporer dine led for at tælle gentagelser og holdøvelser, med tips til din form.",
+    "webcamBody": "En positurmodel på enheden sporer dine led for at tælle gentagelser og holdøvelser, med tips til din teknik.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -216,7 +216,7 @@
     "stampNetwork": "NETVÆRK",
     "stampRequests": "ANMODNINGER",
     "item1": "Billeder analyseres i hukommelsen og smides så væk.",
-    "item2": "Ingen netværksanmodninger af egen drift.",
+    "item2": "Ingen egne netværksanmodninger.",
     "purchases": "Køb går via App Store eller Microsoft Store.",
     "item3": "Din statistik bliver på din enhed, medmindre du eksporterer en CSV.",
     "verify": "stoler du ikke på os? tjek med <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> eller <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
@@ -239,7 +239,7 @@
     "suggestion": "Du springer de fleste påmindelser kl. 15 over. Skal vi sætte den time på pause?",
     "suggestionApply": "Anvend",
     "streak": "5 dages stribe",
-    "freeze": "glemt en dag? én fryser om ugen.",
+    "freeze": "misset en dag? én frysning om ugen.",
     "stickersLabel": "Klistermærker for at møde op",
     "stickers": {
       "firstBreak": "Første pause",
@@ -252,7 +252,7 @@
     "scheduleQuestion": "Generer den mig kl. 23 en søndag?",
     "scheduleAnswer": "Kun hvis du siger, at du arbejder da. Du vælger timer, dage og interval.",
     "countingQuestion": "Hvor god er optællingen af gentagelser?",
-    "countingAnswer": "Habil, ikke magi. Lys og kameraplacering betyder noget, og lægløft falder ofte tilbage til en timer. Hvis kameraet mister dig, kan du med et klik tælle selv.",
+    "countingAnswer": "Habil, ikke magi. Lys og kameraplacering betyder noget, og lægløft ender tit med en timer. Hvis kameraet mister dig, kan du med et klik tælle selv.",
     "officeQuestion": "Jeg sidder i et åbent kontorlandskab. Ser jeg mærkelig ud?",
     "officeAnswer": "Lidt. Sæt stilling til Siddende, og alle pauser virker fra din stol.",
     "callQuestion": "Hvordan ved den, at jeg er i et opkald?",
@@ -261,7 +261,7 @@
   },
   "cta": {
     "title": "Rejs dig.<br /><span>Helt seriøst, nu.</span>",
-    "body": "Hent så appen, så en hjemmeside ikke behøver at pusle til dig.",
+    "body": "Hent så appen, så det ikke er en hjemmeside, der skal mase på.",
     "platforms": "Mac · iPhone · iPad · Windows · Android snart",
     "small": "17 sprog"
   },
@@ -281,7 +281,7 @@
     "none": "Ingen",
     "once": "Én gang",
     "supporter": "Supporter (valgfri)",
-    "supporterDetails": "3 ekstra øvelser, blågrønt blæk, en tak-figur, dit år i firkanter, alle fremtidige pakker",
+    "supporterDetails": "3 ekstra øvelser, blågrønt blæk, en takkefigur, dit år i firkanter, alle fremtidige pakker",
     "total": "I alt",
     "totalValue": "0,00",
     "coffee": "mindre end en kop kaffe",

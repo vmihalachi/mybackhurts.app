@@ -13,7 +13,7 @@
   "og": {
     "tape": "FAIS UNE PAUSE",
     "headline1": "Ton dos appelle.",
-    "headline2": "Il veut parler.",
+    "headline2": "Il veut te parler.",
     "tagline1": "Une petite app pour Mac, Windows et iPhone qui te décolle",
     "tagline2": "de ta chaise toutes les 45 minutes.",
     "footerNote": "répétitions comptées sur l’appareil. aucune vidéo ne quitte ton appareil.",
@@ -34,7 +34,7 @@
   },
   "hero": {
     "title": "Ton dos appelle.<br />Il veut <span class=\"scribble\">te parler.</span>",
-    "lede": "<strong>mybackhurts</strong> vit dans ta barre des menus, dans ta barre d’état système ou dans ta poche, te fait signe toutes les 45 minutes et te guide dans quelques mouvements rapides. La webcam reste désactivée, sauf si tu lui demandes de compter tes répétitions.",
+    "lede": "<strong>mybackhurts</strong> vit dans ta barre des menus, ta zone de notification ou ta poche, te fait signe toutes les 45 minutes et te guide dans quelques mouvements rapides. La webcam reste éteinte, sauf si tu lui demandes de compter tes répétitions.",
     "secondaryCta": "ou regarde les mouvements ↓",
     "platformNote": "désormais aussi sur iPhone et iPad&nbsp;! android&nbsp;: bientôt",
     "figureTitle": "Un bonhomme bâton affalé sur un ordinateur portable&nbsp;: il se redresse, s’étire, puis s’affale à nouveau.",
@@ -50,14 +50,14 @@
     "panel3Body": "Choisis pour toi. Change ceux qui ne te plaisent pas.",
     "panel4Aside": "ou alors…",
     "panel4Doodle": "je reviens",
-    "panel4Title": "Tu t’es levé&nbsp;? Ça compte.",
+    "panel4Title": "Loin du clavier&nbsp;? Ça compte.",
     "panel4Body": "5 minutes loin du clavier comptent comme une pause."
   },
   "menu": {
     "ariaLabel": "Le menu de la barre des menus",
     "dayTime": "Ven 14:02",
     "nextReminder": "Prochain rappel à 14:45",
-    "goal": "2 sur 4 pauses aujourd’hui",
+    "goal": "2 pauses sur 4 aujourd’hui",
     "startNow": "Commencer maintenant",
     "snooze": "Commencer dans 10 min",
     "pause": "Pause",
@@ -90,7 +90,7 @@
       "description": "Monte sur la pointe des pieds, puis redescends lentement."
     },
     "seatedCalf": {
-      "name": "Montée sur pointes assis",
+      "name": "Montée sur pointes assise",
       "counter": "/ 45 s",
       "figureTitle": "Un bonhomme bâton sur un tabouret qui lève les talons.",
       "description": "Talons en haut, talons en bas, sans quitter ta chaise."
@@ -116,45 +116,14 @@
     "chest": {
       "name": "Ouverture de poitrine",
       "counter": "/ 20 s",
-      "figureTitle": "Un bonhomme bâton qui lève les bras en cage de but.",
-      "description": "Bras en cage de but, serre les omoplates, tiens 20 secondes."
+      "figureTitle": "Un bonhomme bâton qui lève les bras en chandelier.",
+      "description": "Bras en chandelier, serre les omoplates, tiens 20 secondes."
     },
     "shrugs": {
       "name": "Haussements d’épaules",
       "counter": "/ 12 répétitions",
       "figureTitle": "Un bonhomme bâton monte et descend les deux épaules.",
       "description": "Épaules vers les oreilles, puis relâche."
-    },
-    "neck": {
-      "name": "Étirement latéral du cou",
-      "counter": "s <span>gauche</span>",
-      "figureTitle": "Un bonhomme bâton incline la tête pour un étirement latéral du cou.",
-      "description": "Oreille vers l’épaule, 15 secondes de chaque côté."
-    },
-    "wrist": {
-      "name": "Étirement poignets et avant-bras",
-      "counter": "s <span>gauche</span>",
-      "figureTitle": "Un bonhomme bâton qui tend un bras et tire doucement ses doigts vers lui.",
-      "description": "Bras tendu, doigts vers le haut, ramène-les doucement avec l’autre main. 15 secondes par côté."
-    },
-    "eye": {
-      "name": "Pause yeux 20-20-20",
-      "counter": "/ 20 s",
-      "figureTitle": "Un bonhomme bâton sur un tabouret qui regarde par une fenêtre au loin.",
-      "description": "Regarde quelque chose au loin pendant 20 secondes. Tu as le droit de cligner des yeux."
-    },
-    "pack": {
-      "title": "+3 mouvements",
-      "label": "dans le pack Soutien",
-      "move1": "Torsion du dos assis",
-      "move2": "Étirement des quadriceps debout",
-      "move3": "Étirement latéral bras levé"
-    },
-    "more": "Afficher tous les exercices",
-    "poster": {
-      "cut": "découper ici",
-      "link": "Imprime l’antisèche",
-      "meta": "PDF · une page"
     },
     "backExtension": {
       "name": "Cambrure debout",
@@ -169,22 +138,53 @@
       "description": "Tiens le bureau, recule un pied, rentre le bassin. 20 secondes par côté."
     },
     "figureFour": {
-      "name": "Étirement du quatre assis",
+      "name": "Étirement en 4 assis",
       "counter": "s <span>gauche</span>",
       "figureTitle": "Un bonhomme bâton sur un tabouret, une cheville posée sur l’autre genou.",
       "description": "Cheville sur l’autre genou, dos droit, penche-toi un peu en avant. 20 secondes par côté."
     },
+    "neck": {
+      "name": "Étirement latéral du cou",
+      "counter": "s <span>gauche</span>",
+      "figureTitle": "Un bonhomme bâton incline la tête pour un étirement latéral du cou.",
+      "description": "Oreille vers l’épaule, 15 secondes de chaque côté."
+    },
     "chinTuck": {
-      "name": "Rentrer le menton",
+      "name": "Rétraction du menton",
       "counter": "/ 40 s",
       "figureTitle": "Un bonhomme bâton sur un tabouret qui recule la tête tout droit.",
       "description": "Recule le menton tout droit, regard à l’horizontale. Oui, un double menton."
+    },
+    "wrist": {
+      "name": "Étirement poignets et avant-bras",
+      "counter": "s <span>gauche</span>",
+      "figureTitle": "Un bonhomme bâton qui tend un bras et tire doucement ses doigts vers lui.",
+      "description": "Bras tendu, doigts vers le haut, ramène-les doucement avec l’autre main. 15 secondes par côté."
     },
     "wristCircles": {
       "name": "Cercles de poignets",
       "counter": "/ 30 s",
       "figureTitle": "Un bonhomme bâton qui dessine de petits cercles avec les deux poings.",
       "description": "Poings détendus, cercles lents, puis dans l’autre sens."
+    },
+    "eye": {
+      "name": "Pause yeux 20-20-20",
+      "counter": "/ 20 s",
+      "figureTitle": "Un bonhomme bâton sur un tabouret qui regarde par une fenêtre au loin.",
+      "description": "Regarde quelque chose au loin pendant 20 secondes. Tu as le droit de cligner des yeux."
+    },
+    "pack": {
+      "title": "+3 mouvements",
+      "label": "dans le pack Soutien",
+      "move1": "Torsion assise",
+      "move2": "Étirement des quadriceps debout",
+      "move3": "Étirement latéral bras levé"
+    },
+    "more": "Afficher tous les mouvements",
+    "poster": {
+      "cut": "découper ici",
+      "link": "Imprime l’antisèche",
+      "meta": "PDF · une page"
     }
   },
   "modes": {
@@ -196,7 +196,7 @@
     "webcamLabel": "Webcam · si tu veux",
     "hint": "recule un peu",
     "webcamTitle": "La caméra compte à ta place.",
-    "webcamBody": "Un modèle de posture détecte tes articulations pour compter répétitions et tenues, avec des conseils de posture.",
+    "webcamBody": "Un modèle de détection de pose suit tes articulations pour compter répétitions et maintiens, avec des conseils d’exécution.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -213,8 +213,8 @@
     "itemMarker": "✓"
   },
   "stats": {
-    "title": "La preuve de chaque fois où tu t’es levé.",
-    "chartTitle": "Un graphique d’exemple des minutes bougées par jour sur une semaine.",
+    "title": "Chaque fois que tu te lèves, c’est noté.",
+    "chartTitle": "Un graphique d’exemple des minutes de mouvement par jour sur une semaine.",
     "days": {
       "mon": "L",
       "tue": "M",
@@ -225,7 +225,7 @@
       "sun": "D"
     },
     "bestDay": "meilleur jour&nbsp;!",
-    "caption": "minutes bougées, 7 derniers jours",
+    "caption": "minutes de mouvement, 7 derniers jours",
     "suggestion": "Tu zappes la plupart des rappels de 15&nbsp;h. On met ce créneau en pause&nbsp;?",
     "suggestionApply": "Appliquer",
     "streak": "série de 5 jours",
@@ -233,20 +233,20 @@
     "stickersLabel": "Des stickers pour ton assiduité",
     "stickers": {
       "firstBreak": "Première pause",
-      "weekStreak": "Semaine de suite",
-      "monthStreak": "Mois de suite"
+      "weekStreak": "Une semaine d’affilée",
+      "monthStreak": "Un mois d’affilée"
     }
   },
   "faq": {
     "title": "Ce qu’on demande<br />en général.",
     "scheduleQuestion": "Ça va m’embêter dimanche à 23&nbsp;h&nbsp;?",
     "scheduleAnswer": "Seulement si tu lui dis que tu travailles à ce moment-là. Tu choisis les heures, les jours et l’intervalle.",
-    "countingQuestion": "Il compte bien les répétitions&nbsp;?",
-    "countingAnswer": "Correctement, pas magiquement. La lumière et la position de la caméra comptent, et les montées sur pointes passent souvent au minuteur. Si la caméra te perd, un clic et tu comptes toi-même.",
-    "officeQuestion": "Je suis en open office. Vais-je avoir l’air bizarre&nbsp;?",
+    "countingQuestion": "Elle compte bien les répétitions&nbsp;?",
+    "countingAnswer": "Pas mal, mais pas magique. La lumière et la position de la caméra comptent, et les montées sur pointes passent souvent au minuteur. Si la caméra te perd, un clic et tu comptes toi-même.",
+    "officeQuestion": "Je suis en open space. Je vais avoir l’air bizarre&nbsp;?",
     "officeAnswer": "Un peu. Mets la Posture en Assis et chaque pause se fait depuis ta chaise.",
-    "callQuestion": "Comment sait-il que je suis en appel&nbsp;?",
-    "callAnswer": "Il vérifie si une autre app utilise ta caméra ou ton micro, ou est en plein écran. Il n’ouvre jamais aucune des deux lui-même, donc il ne demande jamais la permission.",
+    "callQuestion": "Comment elle sait que je suis en appel&nbsp;?",
+    "callAnswer": "Elle vérifie si une autre app utilise ta caméra ou ton micro, ou est en plein écran. Elle n’ouvre jamais ni l’une ni l’autre elle-même, donc elle ne demande jamais d’autorisation.",
     "marker": "+"
   },
   "cta": {
@@ -275,14 +275,14 @@
     "total": "Total",
     "totalValue": "0,00",
     "coffee": "moins qu’un café",
-    "thanks": "merci de t’être levé"
+    "thanks": "merci d’avoir quitté ta chaise"
   },
   "footer": {
     "copyright": "© <span id=\"year\">2026</span> mybackhurts, <span class=\"credit\">créé par <a href=\"https://vmihalachi.com\">Vlad Mihalachi</a></span>",
     "medical": "Ce n’est pas un avis médical. Bouge doucement, arrête si quelque chose fait mal.",
     "privacy": "Politique de confidentialité",
     "terms": "Conditions d’utilisation",
-    "compare": "Comparatif d’applis de rappel de pauses (en anglais)",
+    "compare": "Comparatif d’apps de rappel de pauses (en anglais)",
     "contact": "Contact",
     "openSource": "Ce site est open source",
     "moreFrom": "Du même créateur",
@@ -299,7 +299,7 @@
     "home": "Retour au début"
   },
   "poster": {
-    "title": "Lève-toi. Fais ceux-là.",
+    "title": "Lève-toi. Fais ces mouvements.",
     "subtitle": "Des mouvements pour l’espace à côté de ton bureau. Colle ça sur ton écran.",
     "neckDose": "15 s de chaque côté",
     "hipDose": "20 s de chaque côté",

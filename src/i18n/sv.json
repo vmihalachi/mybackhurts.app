@@ -3,19 +3,19 @@
     "lang": "sv"
   },
   "meta": {
-    "title": "mybackhurts: en liten skrivbordsapp som får dig av stolen",
+    "title": "mybackhurts: en liten skrivbordsapp som får dig upp ur stolen",
     "description": "mybackhurts är en liten app för Mac, Windows, iPhone och iPad som påminner dig om att resa dig var 45:e minut och guidar dig genom två eller tre korta övningar. Den kan räkna dina rep med webbkameran, på enheten. Gratis, inget konto.",
-    "ogTitle": "mybackhurts: din rygg ringde, den vill ha ett ord",
-    "ogDescription": "En liten app för Mac, Windows, iPhone och iPad som får dig ur stolen var 45:e minut. Rep räknas på enheten. Ingen video lämnar din enhet. Gratis, inget konto.",
+    "ogTitle": "mybackhurts: din rygg ringde, den vill ha ett snack",
+    "ogDescription": "En liten app för Mac, Windows, iPhone och iPad som får dig upp ur stolen var 45:e minut. Rep räknas på enheten. Ingen video lämnar din enhet. Gratis, inget konto.",
     "url": "https://mybackhurts.app/sv/",
-    "ogImageAlt": "mybackhurts: ”Din rygg ringde. Den vill ha ett ord.” En hopsjunken streckgubbe vid en laptop säger ”aj.”"
+    "ogImageAlt": "mybackhurts: ”Din rygg ringde. Den vill ha ett snack.” En hopsjunken streckgubbe vid en laptop säger ”aj.”"
   },
   "og": {
     "tape": "TA EN PAUS",
     "headline1": "Din rygg ringde.",
-    "headline2": "Den vill ha ett ord.",
+    "headline2": "Den vill ha ett snack.",
     "tagline1": "En liten app för Mac, Windows och iPhone som får dig",
-    "tagline2": "av stolen var 45:e minut.",
+    "tagline2": "upp ur stolen var 45:e minut.",
     "footerNote": "rep räknas på enheten. ingen video lämnar din enhet.",
     "noteOw": "aj."
   },
@@ -33,7 +33,7 @@
     "wordmark": "my<span>back</span>hurts"
   },
   "hero": {
-    "title": "Din rygg ringde.<br />Den vill ha <span class=\"scribble\">ett ord.</span>",
+    "title": "Din rygg ringde.<br />Den vill ha <span class=\"scribble\">ett snack.</span>",
     "lede": "<strong>mybackhurts</strong> bor i din menyrad, i meddelandefältet eller i fickan, puttar på dig var 45:e minut och guidar dig genom några snabba rörelser. Kameran är av tills du ber den räkna dina rep.",
     "secondaryCta": "eller se rörelserna ↓",
     "platformNote": "nu även på iPhone + iPad! android: snart",
@@ -91,7 +91,7 @@
       "name": "Knäböj med stol",
       "counter": "/ 10 rep",
       "figureTitle": "En streckgubbe som gör knäböj med stol.",
-      "description": "Sitt bakåt mot stolen, res dig rak."
+      "description": "Sjunk bakåt mot stolen, res dig sedan rak."
     },
     "calf": {
       "name": "Stående tåhävning",
@@ -158,7 +158,7 @@
       "label": "i Supporter-paketet",
       "move1": "Sittande ryggvridning",
       "move2": "Stående lårstretch",
-      "move3": "Sidoräck över huvudet"
+      "move3": "Sidostretch över huvudet"
     },
     "more": "Visa alla rörelser",
     "poster": {
@@ -167,33 +167,33 @@
       "meta": "PDF · en sida"
     },
     "backExtension": {
-      "name": "Ryggextension stående",
+      "name": "Stående ryggextension",
       "counter": "/ 40 s",
-      "figureTitle": "En pinngubbe med händerna på nedre ryggen som lutar sig försiktigt bakåt.",
+      "figureTitle": "En streckgubbe med händerna på nedre ryggen som lutar sig försiktigt bakåt.",
       "description": "Händerna på nedre ryggen, luta dig försiktigt bakåt. Raka motsatsen till att sitta."
     },
     "hipFlexor": {
-      "name": "Höftböjarstretch stående",
+      "name": "Stående höftböjarstretch",
       "counter": "s <span>vänster</span>",
-      "figureTitle": "En pinngubbe som håller i skrivbordet med ena foten bakåt och bäckenet under sig.",
+      "figureTitle": "En streckgubbe som håller i skrivbordet med ena foten bakåt och bäckenet under sig.",
       "description": "Håll i skrivbordet, kliv bakåt, rulla bäckenet under dig. 20 sekunder per sida."
     },
     "figureFour": {
-      "name": "Figur fyra-stretch sittande",
+      "name": "Sittande figur fyra-stretch",
       "counter": "s <span>vänster</span>",
-      "figureTitle": "En pinngubbe på en pall med ena fotleden vilande på det andra knät.",
+      "figureTitle": "En streckgubbe på en pall med ena fotleden vilande på det andra knät.",
       "description": "Fotleden på andra knät, sitt rak, luta dig lite framåt. 20 sekunder per sida."
     },
     "chinTuck": {
       "name": "Hakindragning",
       "counter": "/ 40 s",
-      "figureTitle": "En pinngubbe på en pall som drar huvudet rakt bakåt.",
+      "figureTitle": "En streckgubbe på en pall som drar huvudet rakt bakåt.",
       "description": "Dra hakan rakt bakåt, blicken rakt fram. Ja, det blir dubbelhaka."
     },
     "wristCircles": {
       "name": "Handledscirklar",
       "counter": "/ 30 s",
-      "figureTitle": "En pinngubbe som ritar små cirklar med båda knytnävarna.",
+      "figureTitle": "En streckgubbe som ritar små cirklar med båda knytnävarna.",
       "description": "Lösa nävar, långsamma cirklar, sedan åt andra hållet."
     }
   },
@@ -206,7 +206,7 @@
     "webcamLabel": "Webbkamera · frivilligt",
     "hint": "ta ett steg bakåt",
     "webcamTitle": "Kameran sköter räknandet.",
-    "webcamBody": "En modell på enheten spårar dina leder för att räkna rep och håll, med formtips.",
+    "webcamBody": "En modell på enheten spårar dina leder för att räkna rep och håll, med tekniktips.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -254,7 +254,7 @@
     "countingQuestion": "Hur bra är repräkningen?",
     "countingAnswer": "Hyfsad, inte magisk. Ljus och kameraposition spelar roll, och tåhävningar faller ofta tillbaka på en timer. Om kameran tappar bort dig kan du räkna själv med ett klick.",
     "officeQuestion": "Jag sitter i ett öppet kontorslandskap. Ser jag konstig ut?",
-    "officeAnswer": "Lite. Ställ in hållning på Sittande så fungerar varje paus från stolen.",
+    "officeAnswer": "Lite. Välj Sittande under Position så fungerar varje paus från stolen.",
     "callQuestion": "Hur vet den att jag är i ett samtal?",
     "callAnswer": "Den kollar om en annan app använder din kamera eller mikrofon, eller är i helskärm. Den öppnar aldrig någon av dem själv, så den ber aldrig om tillåtelse.",
     "marker": "+"

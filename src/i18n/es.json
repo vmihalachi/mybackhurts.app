@@ -81,7 +81,7 @@
       "name": "Sentadilla con silla",
       "counter": "/ 10 reps",
       "figureTitle": "Una figura de palitos haciendo una sentadilla con silla.",
-      "description": "Siéntate hacia atrás, hacia la silla, ponte de pie."
+      "description": "Baja hacia la silla y vuelve a ponerte de pie."
     },
     "calf": {
       "name": "Elevación de talones de pie",
@@ -97,7 +97,7 @@
     },
     "march": {
       "name": "Marcha de pie",
-      "counter": "/ 20 repeticiones",
+      "counter": "/ 20 reps",
       "figureTitle": "Una figura de palitos marchando en el sitio con las rodillas bien arriba.",
       "description": "Rodillas arriba, brazos en movimiento, un lado y luego el otro."
     },
@@ -105,7 +105,7 @@
       "name": "Marcha sentado",
       "counter": "/ 45 s",
       "figureTitle": "Una figura de palitos en un taburete levantando una rodilla y luego la otra.",
-      "description": "Siéntate erguido y levanta una rodilla, luego la otra."
+      "description": "Con la espalda recta, levanta una rodilla y luego la otra."
     },
     "arms": {
       "name": "Círculos con los brazos",
@@ -191,12 +191,12 @@
     "title": "Cuenta tú las repeticiones o deja que cuente la cámara.",
     "simpleLabel": "Simple · por omisión",
     "spaceKey": "espacio",
-    "simpleTitle": "Tú cuentas. Mantiene el tiempo.",
+    "simpleTitle": "Tú cuentas. La app cronometra.",
     "simpleBody": "Un temporizador y un botón <b>+1 repetición</b> (o Espacio). La cámara nunca se enciende.",
     "webcamLabel": "Webcam · opcional",
     "hint": "retrocede un poco",
     "webcamTitle": "La cámara lleva la cuenta.",
-    "webcamBody": "Un modelo de pose en el dispositivo sigue tus articulaciones para contar repeticiones y tiempos, con consejos de forma.",
+    "webcamBody": "Un modelo de pose en el dispositivo sigue tus articulaciones para contar repeticiones y tiempos, con consejos de técnica.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -206,8 +206,8 @@
     "stampNetwork": "SOLICITUDES",
     "stampRequests": "DE RED",
     "item1": "Los fotogramas se analizan en memoria y luego se descartan.",
-    "item2": "Ninguna petición de red propia.",
-    "purchases": "Las compras las gestiona el App Store o Microsoft Store.",
+    "item2": "Ninguna solicitud de red propia.",
+    "purchases": "Las compras se hacen a través del App Store o de Microsoft Store.",
     "item3": "Tus estadísticas se quedan en tu dispositivo, salvo que exportes un CSV.",
     "verify": "¿no te fías? compruébalo con <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> o <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
     "itemMarker": "✓"
@@ -230,9 +230,9 @@
     "suggestionApply": "Aplicar",
     "streak": "racha de 5 días",
     "freeze": "¿perdiste un día? un comodín por semana.",
-    "stickersLabel": "Pegatinas por asistir",
+    "stickersLabel": "Pegatinas por la constancia",
     "stickers": {
-      "firstBreak": "Primer descanso",
+      "firstBreak": "Primera pausa",
       "weekStreak": "Racha semanal",
       "monthStreak": "Racha mensual"
     }
@@ -242,9 +242,9 @@
     "scheduleQuestion": "¿Me molestará a las 23:00 de un domingo?",
     "scheduleAnswer": "Solo si le dices que trabajas a esa hora. Tú eliges horas, días e intervalo.",
     "countingQuestion": "¿Qué tal cuenta las repeticiones?",
-    "countingAnswer": "Decente, no mágico. La luz y la posición de la cámara importan, y las elevaciones de talones suelen pasar a temporizador. Si la cámara te pierde, con un clic lo cuentas tú.",
-    "officeQuestion": "Estoy en una oficina abierta. ¿Pareceré raro?",
-    "officeAnswer": "Un poco. Pon la Postura en Sentado y cada descanso funciona desde tu silla.",
+    "countingAnswer": "Decente, pero no hace magia. La luz y la posición de la cámara importan, y las elevaciones de talones suelen pasar a temporizador. Si la cámara te pierde, con un clic lo cuentas tú.",
+    "officeQuestion": "Estoy en una oficina abierta. ¿Llamaré la atención?",
+    "officeAnswer": "Un poco. Pon la Postura en Sentado y cada pausa se hace desde la silla.",
     "callQuestion": "¿Cómo sabe si estoy en una llamada?",
     "callAnswer": "Verifica si otra app está usando tu cámara o micrófono, o está a pantalla completa. Nunca abre ninguno por sí sola, así que nunca pide permiso.",
     "marker": "+"
@@ -299,8 +299,8 @@
     "home": "Volver al inicio"
   },
   "poster": {
-    "title": "Levántate. Haz estos.",
-    "subtitle": "Movimientos para el hueco junto a tu escritorio. Pégalos en tu monitor.",
+    "title": "Levántate. Haz esto.",
+    "subtitle": "Movimientos para el hueco junto a tu escritorio. Pega esto en tu monitor.",
     "neckDose": "15 s por lado",
     "hipDose": "20 s por lado",
     "backExtensionDose": "8 reps",
@@ -327,7 +327,7 @@
   },
   "preview": {
     "title": "Ahora vuelvo. Toca moverse.",
-    "note": "De primeras, en silencio. Pon música si te apetece.",
+    "note": "Sin sonido por defecto. Con música, si quieres.",
     "label": "Un monigote se toma una breve pausa del trabajo. La app cuenta tres repeticiones de «Sentadilla con silla» y luego el monigote vuelve a lo suyo.",
     "play": "Reproducir vídeo",
     "pause": "Pausar vídeo",

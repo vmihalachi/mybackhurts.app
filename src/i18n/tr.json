@@ -66,7 +66,7 @@
   "menu": {
     "ariaLabel": "Menü çubuğu menüsü",
     "dayTime": "Cum 14:02",
-    "nextReminder": "Sonraki hatırlatıcı: 14:45",
+    "nextReminder": "Sonraki hatırlatma: 14:45",
     "goal": "Bugün 4 moladan 2'si",
     "startNow": "Şimdi başla",
     "snooze": "10 dk sonra başla",
@@ -118,7 +118,7 @@
       "description": "Dik otur ve bir dizini kaldır, sonra ötekini."
     },
     "arms": {
-      "name": "Kol Daireleri",
+      "name": "Kol Çevirme",
       "counter": "/ 10 tekrar",
       "figureTitle": "İki koluyla daireler çizen bir çöp adam.",
       "description": "Kollar yanlarda, küçük daireler, her seferinde biraz daha büyük."
@@ -145,7 +145,7 @@
       "name": "Bilek ve Ön Kol Esnetme",
       "counter": "sn <span>sol</span>",
       "figureTitle": "Bir kolunu uzatıp parmaklarını nazikçe geri çeken bir çöp adam.",
-      "description": "Kol uzakta, parmaklar yukarı, öbür elinle nazikçe geri çek. Her yana 15 saniye."
+      "description": "Kolunu uzat, parmaklar yukarı, öbür elinle nazikçe geri çek. Her yana 15 saniye."
     },
     "eye": {
       "name": "20-20-20 Göz Molası",
@@ -156,7 +156,7 @@
     "pack": {
       "title": "+3 hareket",
       "label": "Destekçi paketinde",
-      "move1": "Oturarak Omurga Bükme",
+      "move1": "Oturarak Gövde Çevirme",
       "move2": "Ayakta Ön Uyluk Esnetme",
       "move3": "Başın Üstünden Yana Uzanma"
     },
@@ -170,7 +170,7 @@
       "name": "Ayakta Bel Geriye Esneme",
       "counter": "/ 40 sn",
       "figureTitle": "Elleri belinde, nazikçe geriye yaslanan bir çöp adam.",
-      "description": "Elleri belinde, nazikçe geriye yaslan. Oturmanın tam tersi."
+      "description": "Ellerin belinde, nazikçe geriye yaslan. Oturmanın tam tersi."
     },
     "hipFlexor": {
       "name": "Ayakta Kalça Önü Esnetme",
@@ -179,7 +179,7 @@
       "description": "Masaya tutun, bir ayağınla geri adım at, leğenini içeri al. Her yana 20 saniye."
     },
     "figureFour": {
-      "name": "Oturarak 4 Esnetmesi",
+      "name": "Oturarak 4 Şekli Esnetme",
       "counter": "sn <span>sol</span>",
       "figureTitle": "Tabureye oturmuş, bir ayak bileği diğer dizinin üstünde bir çöp adam.",
       "description": "Ayak bileği diğer dizinde, dik otur, biraz öne eğil. Her yana 20 saniye."
@@ -236,10 +236,10 @@
     },
     "bestDay": "en iyi gün!",
     "caption": "dakika hareket, son 7 gün",
-    "suggestion": "Saat 15:00 hatırlatıcılarının çoğunu atlıyorsun. Bu saat duraklatılsın mı?",
+    "suggestion": "Saat 15:00 hatırlatmalarının çoğunu atlıyorsun. Bu saat duraklatılsın mı?",
     "suggestionApply": "Uygula",
     "streak": "5 günlük seri",
-    "freeze": "bir gün mü kaçırdın? haftada bir dondurma hakkın var.",
+    "freeze": "bir gün mü kaçırdın? haftada bir seri koruması.",
     "stickersLabel": "Düzenli geldiğin için çıkartmalar",
     "stickers": {
       "firstBreak": "İlk mola",
@@ -254,13 +254,13 @@
     "countingQuestion": "Tekrar sayımı ne kadar iyi?",
     "countingAnswer": "İyi, ama sihir değil. Işık ve kamera konumu önemli, baldır kaldırmalar da çoğu zaman zamanlayıcıya düşer. Kamera seni kaybederse tek tıkla kendin sayabilirsin.",
     "officeQuestion": "Açık ofisteyim. Garip görünür müyüm?",
-    "officeAnswer": "Biraz. Duruşu Oturarak yap, her mola sandalyenden yapılır.",
+    "officeAnswer": "Biraz. Duruşu Oturarak yap, her molayı sandalyende yapabilirsin.",
     "callQuestion": "Görüşmede olduğumu nereden biliyor?",
     "callAnswer": "Başka bir uygulamanın kameranı ya da mikrofonunu kullanıp kullanmadığına veya tam ekran olup olmadığına bakar. İkisini de kendisi asla açmaz, bu yüzden hiç izin istemez.",
     "marker": "+"
   },
   "cta": {
-    "title": "Ayağa kalk.<br /><span>Şaka yok, şimdi.</span>",
+    "title": "Ayağa kalk.<br /><span>Ciddiyim, hemen şimdi.</span>",
     "body": "Sonra uygulamayı indir ki bir web sayfası seni dırdır etmek zorunda kalmasın.",
     "platforms": "Mac · iPhone · iPad · Windows · Android yakında",
     "small": "17 dil"
@@ -271,7 +271,7 @@
   },
   "receipt": {
     "title": "Fişin",
-    "reminders": "Hatırlatıcılar",
+    "reminders": "Hatırlatmalar",
     "moves": "Temel hareketler",
     "webcam": "Webcam ile sayım",
     "stats": "İstatistikler + çıkartmalar",
@@ -312,7 +312,7 @@
     "title": "Ayağa kalk. Bunları yap.",
     "subtitle": "Masanın yanındaki alan için hareketler. Bunu monitörüne yapıştır.",
     "neckDose": "her yana 15 sn",
-    "hipDose": "Her yana 20 sn",
+    "hipDose": "her yana 20 sn",
     "backExtensionDose": "8 tekrar",
     "chinTuckDose": "10 tekrar",
     "wristCirclesDose": "10 tekrar",

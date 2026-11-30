@@ -5,15 +5,15 @@
   "meta": {
     "title": "mybackhurts: en liten skrivebordsapp som får deg opp av stolen",
     "description": "mybackhurts er en liten app for Mac, Windows, iPhone og iPad som minner deg på å komme opp av stolen hvert 45. minutt og leder deg gjennom to eller tre korte øvelser. Den kan telle repsene dine med webkameraet, på enheten. Gratis, ingen konto.",
-    "ogTitle": "mybackhurts: ryggen din ringte, den vil ha et ord med deg",
+    "ogTitle": "mybackhurts: ryggen din ringte, den vil ha en prat",
     "ogDescription": "En liten app for Mac, Windows, iPhone og iPad som får deg opp av stolen hvert 45. minutt. Reps telles på enheten. Ingen video forlater enheten din. Gratis, ingen konto.",
     "url": "https://mybackhurts.app/nb/",
-    "ogImageAlt": "mybackhurts: «Ryggen din ringte. Den vil ha et ord med deg.» En strekfigur som henger over en bærbar PC ved et skrivebord sier «au.»"
+    "ogImageAlt": "mybackhurts: «Ryggen din ringte. Den vil ha en prat.» En strekfigur som henger over en bærbar PC ved et skrivebord sier «au.»"
   },
   "og": {
     "tape": "TA EN PAUSE",
     "headline1": "Ryggen din ringte.",
-    "headline2": "Den vil ha et ord med deg.",
+    "headline2": "Den vil ha en prat.",
     "tagline1": "En liten app for Mac, Windows og iPhone som får deg",
     "tagline2": "opp av stolen hvert 45. minutt.",
     "footerNote": "reps telt på enheten. ingen video forlater enheten din.",
@@ -28,23 +28,23 @@
     "how": "Slik",
     "moves": "Øvelser",
     "privacy": "Personvern",
-    "cta": "Få den",
+    "cta": "Last ned",
     "languageLabel": "Språk",
     "wordmark": "my<span>back</span>hurts"
   },
   "hero": {
-    "title": "Ryggen din ringte.<br />Den vil ha <span class=\"scribble\">et ord.</span>",
-    "lede": "<strong>mybackhurts</strong> holder til i menylinjen, i varslingsområdet eller i lomma, dytter deg hvert 45. minutt og viser deg noen raske øvelser. Kameraet holder seg av til du ber det telle repsene dine.",
+    "title": "Ryggen din ringte.<br />Den vil ha <span class=\"scribble\">en prat.</span>",
+    "lede": "<strong>mybackhurts</strong> holder til i menylinjen, i varslingsområdet eller i lomma, gir deg et dytt hvert 45. minutt og tar deg gjennom noen raske øvelser. Kameraet holder seg av til du ber det telle repsene dine.",
     "secondaryCta": "eller se øvelsene ↓",
     "platformNote": "nå også på iPhone + iPad! Android: snart",
-    "figureTitle": "En strekfigur som henger over en bærbar PC, setter seg opp og strekker seg, og så henger igjen.",
+    "figureTitle": "En strekfigur som henger over en bærbar PC, retter seg opp og strekker seg, og så synker sammen igjen.",
     "noteOw": "au.",
     "noteBetter": "bedre."
   },
   "tapeStrip": "reis deg ✶ rull skuldrene ✶ slipp opp kjeven ✶ drikk litt vann ✶ se på noe langt unna ✶ reis deg ✶ rull skuldrene ✶ slipp opp kjeven ✶ drikk litt vann ✶ se på noe langt unna ✶",
   "preview": {
     "title": "Straks tilbake. Rører på meg.",
-    "note": "Stille som standard. Musikk hvis du vil.",
+    "note": "stille som standard. musikk hvis du vil.",
     "label": "En strekfigur tar en kort pause fra skrivebordet. Appen teller tre stolknebøy, så jobber figuren videre.",
     "play": "Spill av video",
     "pause": "Sett video på pause",
@@ -206,7 +206,7 @@
     "webcamLabel": "Webkamera · valgfritt",
     "hint": "ta et skritt tilbake",
     "webcamTitle": "Kameraet tar seg av tellingen.",
-    "webcamBody": "En modell for kroppsstilling på enheten sporer leddene dine for å telle reps og hold, med tips om formen.",
+    "webcamBody": "En modell for kroppsstilling på enheten sporer leddene dine for å telle reps og hold, med tips om teknikken.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -216,7 +216,7 @@
     "stampNetwork": "NETTVERK",
     "stampRequests": "FORESPØRSLER",
     "item1": "Bildene analyseres i minnet, og kastes så.",
-    "item2": "Ingen nettverks­forespørsler av seg selv.",
+    "item2": "Ingen egne nettverks­forespørsler.",
     "purchases": "Kjøp går via App Store eller Microsoft Store.",
     "item3": "Statistikken din blir på enheten din, med mindre du eksporterer en CSV-fil.",
     "verify": "tror du ikke på oss? sjekk med <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> eller <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
@@ -253,7 +253,7 @@
     "scheduleAnswer": "Bare hvis du sier at du jobber da. Du velger timer, dager og intervall.",
     "countingQuestion": "Hvor god er repetellingen?",
     "countingAnswer": "Grei, ikke magi. Lys og kameraplassering spiller en rolle, og tåhev faller ofte tilbake til en timer. Hvis kameraet mister deg, kan du telle selv med ett klikk.",
-    "officeQuestion": "Jeg sitter på et åpent kontorlandskap. Ser jeg rar ut?",
+    "officeQuestion": "Jeg sitter i åpent kontorlandskap. Ser jeg rar ut?",
     "officeAnswer": "Litt. Sett holdning til Sittende, så fungerer hver pause fra stolen din.",
     "callQuestion": "Hvordan vet den at jeg er i en samtale?",
     "callAnswer": "Den sjekker om en annen app bruker kameraet eller mikrofonen din, eller er i fullskjerm. Den åpner aldri noen av dem selv, så den ber aldri om tillatelse.",
@@ -261,7 +261,7 @@
   },
   "cta": {
     "title": "Reis deg.<br /><span>Seriøst, nå.</span>",
-    "body": "Hent så appen, så en nettside slipper å mase på deg.",
+    "body": "Og last ned appen, så slipper en nettside å mase på deg.",
     "platforms": "Mac · iPhone · iPad · Windows · Android snart",
     "small": "17 språk"
   },
@@ -313,9 +313,9 @@
     "subtitle": "Øvelser for plassen ved skrivebordet. Teip denne på skjermen din.",
     "neckDose": "15 s per side",
     "hipDose": "20 s per side",
-    "backExtensionDose": "8 repetisjoner",
-    "chinTuckDose": "10 repetisjoner",
-    "wristCirclesDose": "10 repetisjoner",
+    "backExtensionDose": "8 reps",
+    "chinTuckDose": "10 reps",
+    "wristCirclesDose": "10 reps",
     "handNote": "ja, akkurat nå."
   },
   "runtime": {

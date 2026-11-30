@@ -41,7 +41,17 @@
     "noteOw": "ai.",
     "noteBetter": "melhor."
   },
-  "tapeStrip": "levante ✶ solte os ombros ✶ desencoste a mandíbula ✶ beba água ✶ olhe para algo distante ✶ levante ✶ solte os ombros ✶ desencoste a mandíbula ✶ beba água ✶ olhe para algo distante ✶",
+  "tapeStrip": "levante ✶ gire os ombros ✶ relaxe a mandíbula ✶ beba água ✶ olhe para algo distante ✶ levante ✶ gire os ombros ✶ relaxe a mandíbula ✶ beba água ✶ olhe para algo distante ✶",
+  "preview": {
+    "title": "Já volto. Fui me mexer.",
+    "note": "Por padrão, silêncio. Música se você quiser.",
+    "label": "Um bonequinho faz uma pausa rápida no trabalho. O app conta três agachamentos na cadeira. Depois, ele volta ao trabalho.",
+    "play": "Reproduzir vídeo",
+    "pause": "Pausar vídeo",
+    "sound": "Som do vídeo",
+    "soundOff": "Som desligado",
+    "soundOn": "Som ligado"
+  },
   "how": {
     "title": "A rotina inteira,<br />em três painéis.",
     "panel1Title": "A cada 45 minutos",
@@ -60,7 +70,7 @@
     "goal": "2 de 4 pausas hoje",
     "startNow": "Começar agora",
     "snooze": "Começar em 10 min",
-    "pause": "Pausar",
+    "pause": "Silenciar",
     "library": "Biblioteca de Exercícios",
     "stats": "Estatísticas",
     "help": "Ajuda",
@@ -81,7 +91,7 @@
       "name": "Agachamento na cadeira",
       "counter": "/ 10 reps",
       "figureTitle": "Um boneco palito fazendo um agachamento na cadeira.",
-      "description": "Sente para trás, rumo à cadeira, e fique de pé."
+      "description": "Desça em direção à cadeira e volte a ficar de pé."
     },
     "calf": {
       "name": "Elevação de panturrilhas em pé",
@@ -97,7 +107,7 @@
     },
     "march": {
       "name": "Marcha em pé",
-      "counter": "/ 20 repetições",
+      "counter": "/ 20 reps",
       "figureTitle": "Um boneco palito marchando sem sair do lugar com os joelhos bem altos.",
       "description": "Joelhos bem altos, braços balançando, um lado e depois o outro."
     },
@@ -105,7 +115,7 @@
       "name": "Marcha sentado",
       "counter": "/ 45 s",
       "figureTitle": "Um boneco palito em um banquinho levantando um joelho e depois o outro.",
-      "description": "Sente-se ereto e levante um joelho, depois o outro."
+      "description": "Sente-se com a coluna ereta e levante um joelho, depois o outro."
     },
     "arms": {
       "name": "Círculos com os braços",
@@ -159,32 +169,32 @@
     "backExtension": {
       "name": "Extensão de costas em pé",
       "counter": "/ 40 s",
-      "figureTitle": "Um boneco de palitos com as mãos na lombar, inclinando-se para trás com suavidade.",
+      "figureTitle": "Um boneco palito com as mãos na lombar, inclinando-se para trás com suavidade.",
       "description": "Mãos na lombar, incline-se para trás com suavidade. O oposto de ficar sentado."
     },
     "hipFlexor": {
       "name": "Alongamento do quadril em pé",
       "counter": "s <span>esquerda</span>",
-      "figureTitle": "Um boneco de palitos apoiado na mesa, com um pé para trás e o quadril encaixado.",
+      "figureTitle": "Um boneco palito apoiado na mesa, com um pé para trás e o quadril encaixado.",
       "description": "Apoie-se na mesa, dê um passo para trás, encaixe o quadril. 20 segundos de cada lado."
     },
     "figureFour": {
       "name": "Alongamento em figura 4 sentado",
       "counter": "s <span>esquerda</span>",
-      "figureTitle": "Um boneco de palitos num banquinho com um tornozelo apoiado no outro joelho.",
+      "figureTitle": "Um boneco palito num banquinho com um tornozelo apoiado no outro joelho.",
       "description": "Tornozelo no outro joelho, coluna ereta, incline-se um pouco para a frente. 20 segundos de cada lado."
     },
     "chinTuck": {
       "name": "Recuo do queixo",
       "counter": "/ 40 s",
-      "figureTitle": "Um boneco de palitos num banquinho, deslizando a cabeça para trás.",
+      "figureTitle": "Um boneco palito num banquinho, deslizando a cabeça para trás.",
       "description": "Deslize o queixo para trás, olhar reto. Sim, é uma papada."
     },
     "wristCircles": {
       "name": "Círculos com os punhos",
       "counter": "/ 30 s",
-      "figureTitle": "Um boneco de palitos desenhando pequenos círculos com os dois punhos.",
-      "description": "Punhos soltos, círculos lentos, depois no sentido contrário."
+      "figureTitle": "Um boneco palito desenhando pequenos círculos com os dois punhos.",
+      "description": "Mãos fechadas sem apertar, círculos lentos, depois no sentido contrário."
     }
   },
   "modes": {
@@ -196,15 +206,15 @@
     "webcamLabel": "Webcam · opcional",
     "hint": "dê um passo para trás",
     "webcamTitle": "A câmera conta por você.",
-    "webcamBody": "Um modelo de pose no dispositivo acompanha suas articulações para contar repetições e sustentações, com dicas de forma.",
+    "webcamBody": "Um modelo de pose no dispositivo acompanha suas articulações para contar repetições e sustentações, com dicas de execução.",
     "keycapPop": "+1"
   },
   "privacy": {
-    "stampTitle": "Nenhum vídeo salvo, nenhum vídeo enviado, no dispositivo, zero solicitações de rede.",
+    "stampTitle": "Nenhum vídeo salvo, nenhum vídeo enviado, no dispositivo, zero requisições de rede.",
     "stampRing": "NENHUM VÍDEO SALVO ✶ NENHUM VÍDEO ENVIADO ✶ NO DISPOSITIVO ✶",
     "stampZero": "0",
     "stampNetwork": "REDE",
-    "stampRequests": "SOLICITAÇÕES",
+    "stampRequests": "REQUISIÇÕES",
     "item1": "Os quadros são analisados na memória e depois descartados.",
     "item2": "Nenhuma requisição de rede própria.",
     "purchases": "As compras passam pela App Store ou Microsoft Store.",
@@ -226,13 +236,13 @@
     },
     "bestDay": "melhor dia!",
     "caption": "minutos em movimento, últimos 7 dias",
-    "suggestion": "Você pula a maioria dos lembretes das 15h. Pausar esse horário?",
+    "suggestion": "Você pula a maioria dos lembretes das 15h. Silenciar esse horário?",
     "suggestionApply": "Aplicar",
     "streak": "sequência de 5 dias",
     "freeze": "perdeu um dia? um protetor por semana.",
-    "stickersLabel": "Figurinhas por comparecer",
+    "stickersLabel": "Figurinhas por dar as caras",
     "stickers": {
-      "firstBreak": "Primeiro intervalo",
+      "firstBreak": "Primeira pausa",
       "weekStreak": "Sequência de uma semana",
       "monthStreak": "Sequência de um mês"
     }
@@ -242,10 +252,10 @@
     "scheduleQuestion": "Ele vai me incomodar às 23h de um domingo?",
     "scheduleAnswer": "Só se você disser que trabalha nesse horário. Você escolhe horários, dias e intervalo.",
     "countingQuestion": "A contagem de repetições é boa?",
-    "countingAnswer": "Decente, não mágica. Luz e posição da câmera fazem diferença, e as elevações de panturrilha muitas vezes viram timer. Se a câmera te perder, com um clique você mesmo conta.",
-    "officeQuestion": "Estou num escritório aberto. Vou parecer estranho?",
+    "countingAnswer": "Decente, não mágica. Luz e posição da câmera fazem diferença, e as elevações de panturrilha muitas vezes viram timer. Se a câmera te perder, um clique e a contagem fica com você.",
+    "officeQuestion": "Estou num escritório aberto. Vou pagar mico?",
     "officeAnswer": "Um pouquinho. Configure a Postura para Sentado e todo exercício funciona na cadeira.",
-    "callQuestion": "Como ela sabe que estou em uma chamada?",
+    "callQuestion": "Como ele sabe que estou em uma chamada?",
     "callAnswer": "Verifica se outro app está usando sua câmera ou microfone, ou está em tela cheia. Nunca abre nenhum dos dois por conta própria, então nunca pede permissão.",
     "marker": "+"
   },
@@ -299,7 +309,7 @@
     "home": "Voltar ao início"
   },
   "poster": {
-    "title": "Levanta. Faz esses.",
+    "title": "Levante. Faça estes.",
     "subtitle": "Movimentos para o espaço ao lado da mesa. Cole isto no monitor.",
     "neckDose": "15 s de cada lado",
     "hipDose": "20 s de cada lado",
@@ -324,15 +334,5 @@
       "left": "esquerda",
       "right": "direita"
     }
-  },
-  "preview": {
-    "title": "Já volto. Fui me mexer.",
-    "note": "Por padrão, silêncio. Música se você quiser.",
-    "label": "Um bonequinho faz uma pausa rápida no trabalho. O app conta três agachamentos na cadeira. Depois, ele volta ao trabalho.",
-    "play": "Reproduzir vídeo",
-    "pause": "Pausar vídeo",
-    "sound": "Som do vídeo",
-    "soundOff": "Som desligado",
-    "soundOn": "Som ligado"
   }
 }

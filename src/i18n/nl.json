@@ -34,7 +34,7 @@
   },
   "hero": {
     "title": "Je rug belde.<br />Hij wil <span class=\"scribble\">even praten.</span>",
-    "lede": "<strong>mybackhurts</strong> woont in je menubalk, in het systeemvak of in je zak, port je elke 45 minuten aan en loodst je door een paar snelle bewegingen. De camera blijft uit tenzij jij hem vraagt je herhalingen te tellen.",
+    "lede": "<strong>mybackhurts</strong> woont in je menubalk, in het systeemvak of in je zak, port je elke 45 minuten aan en loodst je door een paar snelle oefeningen. De camera blijft uit tenzij jij hem vraagt je herhalingen te tellen.",
     "secondaryCta": "of bekijk de oefeningen ↓",
     "platformNote": "nu ook op iPhone + iPad! android: binnenkort",
     "figureTitle": "Een stokfiguurtje hangt voorovergebogen over een laptop, zit rechtop en rekt zich uit, en zakt dan weer in.",
@@ -138,11 +138,11 @@
     "neck": {
       "name": "Nek zijwaarts rekken",
       "counter": "s <span>links</span>",
-      "figureTitle": "Een stokfiguurtje kantelt zijn hoofd voor een zijwaartse nekrek.",
+      "figureTitle": "Een stokfiguurtje kantelt zijn hoofd om de zijkant van zijn nek te rekken.",
       "description": "Oor naar schouder, 15 seconden per kant."
     },
     "wrist": {
-      "name": "Pols- en onderarmstrek",
+      "name": "Pols- en onderarmstretch",
       "counter": "s <span>links</span>",
       "figureTitle": "Een stokfiguurtje strekt één arm en trekt zachtjes zijn vingers terug.",
       "description": "Arm gestrekt, vingers omhoog, trek ze met de andere hand zachtjes terug. 15 seconden per kant."
@@ -157,7 +157,7 @@
       "title": "+3 oefeningen",
       "label": "in het Supporterpakket",
       "move1": "Zittende rugdraai",
-      "move2": "Staande quadricepsstrek",
+      "move2": "Staande quadricepsstretch",
       "move3": "Zijwaartse strek boven het hoofd"
     },
     "more": "Toon alle oefeningen",
@@ -169,31 +169,31 @@
     "backExtension": {
       "name": "Staande rugbuiging",
       "counter": "/ 40 s",
-      "figureTitle": "Een streepjesfiguurtje met zijn handen op de onderrug dat voorzichtig achterover leunt.",
+      "figureTitle": "Een stokfiguurtje met zijn handen op de onderrug dat voorzichtig achterover leunt.",
       "description": "Handen op je onderrug, leun voorzichtig achterover. Het tegenovergestelde van zitten."
     },
     "hipFlexor": {
-      "name": "Staande heupbuigerrek",
+      "name": "Staande heupbuigerstretch",
       "counter": "s <span>links</span>",
-      "figureTitle": "Een streepjesfiguurtje dat zich aan het bureau vasthoudt, één voet naar achteren, bekken gekanteld.",
+      "figureTitle": "Een stokfiguurtje dat zich aan het bureau vasthoudt, één voet naar achteren, bekken gekanteld.",
       "description": "Houd je bureau vast, zet één voet naar achteren, kantel je bekken. 20 seconden per kant."
     },
     "figureFour": {
-      "name": "Zittende vier-rek",
+      "name": "Zittende figuur-4-stretch",
       "counter": "s <span>links</span>",
-      "figureTitle": "Een streepjesfiguurtje op een kruk met één enkel op de andere knie.",
+      "figureTitle": "Een stokfiguurtje op een kruk met één enkel op de andere knie.",
       "description": "Enkel op de andere knie, zit rechtop, leun een beetje naar voren. 20 seconden per kant."
     },
     "chinTuck": {
       "name": "Kin intrekken",
       "counter": "/ 40 s",
-      "figureTitle": "Een streepjesfiguurtje op een kruk dat zijn hoofd recht naar achteren schuift.",
+      "figureTitle": "Een stokfiguurtje op een kruk dat zijn hoofd recht naar achteren schuift.",
       "description": "Schuif je kin recht naar achteren, blik recht vooruit. Ja, een onderkin."
     },
     "wristCircles": {
       "name": "Polscirkels",
       "counter": "/ 30 s",
-      "figureTitle": "Een streepjesfiguurtje dat kleine cirkels tekent met beide vuisten.",
+      "figureTitle": "Een stokfiguurtje dat kleine cirkels tekent met beide vuisten.",
       "description": "Losse vuisten, langzame cirkels, dan de andere kant op."
     }
   },
@@ -206,7 +206,7 @@
     "webcamLabel": "Webcam · optioneel",
     "hint": "ga iets naar achteren",
     "webcamTitle": "De camera doet het telwerk.",
-    "webcamBody": "Een houdingsmodel op je apparaat volgt je gewrichten om herhalingen en houdoefeningen te tellen, met tips voor je houding.",
+    "webcamBody": "Een houdingsmodel op je apparaat volgt je gewrichten om herhalingen en houdoefeningen te tellen, met tips voor je uitvoering.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -240,7 +240,7 @@
     "suggestionApply": "Pas toe",
     "streak": "5 dagen op rij",
     "freeze": "dag gemist? één bevriezing per week.",
-    "stickersLabel": "Stickers voor opdagen",
+    "stickersLabel": "Stickers voor je inzet",
     "stickers": {
       "firstBreak": "Eerste pauze",
       "weekStreak": "Weekreeks",
@@ -248,12 +248,12 @@
     }
   },
   "faq": {
-    "title": "Dingen die mensen<br />meestal vragen.",
+    "title": "Wat mensen<br />vaak vragen.",
     "scheduleQuestion": "Stoort het me zondagavond om 23:00?",
     "scheduleAnswer": "Alleen als je zegt dat je dan werkt. Jij kiest de uren, dagen en het interval.",
     "countingQuestion": "Hoe goed is het tellen van herhalingen?",
-    "countingAnswer": "Redelijk, geen magie. Licht en camerapositie doen ertoe, en kuitheffingen vallen vaak terug op een timer. Als de camera je kwijtraakt, laat één klik je zelf tellen.",
-    "officeQuestion": "Ik zit in een open kantoor. Zie ik er raar uit?",
+    "countingAnswer": "Redelijk, geen magie. Licht en camerapositie doen ertoe, en kuitheffingen vallen vaak terug op een timer. Als de camera je kwijtraakt, kun je met één klik zelf tellen.",
+    "officeQuestion": "Ik zit in een kantoortuin. Sta ik dan voor gek?",
     "officeAnswer": "Een beetje. Zet je houding op Zittend en elke pauze werkt vanaf je stoel.",
     "callQuestion": "Hoe weet hij dat ik in een gesprek zit?",
     "callAnswer": "Hij controleert of een andere app je camera of microfoon gebruikt, of op volledig scherm staat. Hij opent zelf nooit een van beide, dus hij vraagt nooit om toestemming.",

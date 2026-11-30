@@ -34,7 +34,7 @@
   },
   "hero": {
     "title": "Volají ti záda.<br />Chtějí <span class=\"scribble\">si promluvit.</span>",
-    "lede": "<strong>mybackhurts</strong> žije v liště nabídek, v oznamovací oblasti nebo v kapse, každých 45 minut tě postrčí a provede tě pár rychlými cviky. Kamera zůstává vypnutá, dokud jí neřekneš, aby počítala opakování.",
+    "lede": "<strong>mybackhurts</strong> žije v řádku nabídek, v oznamovací oblasti nebo v kapse, každých 45 minut tě postrčí a provede tě pár rychlými cviky. Kamera zůstává vypnutá, dokud jí neřekneš, aby počítala opakování.",
     "secondaryCta": "nebo se podívej na cviky ↓",
     "platformNote": "Teď i na iPhonu a iPadu! Android brzy.",
     "figureTitle": "Panáček shrbený nad notebookem, který se narovná a protáhne, a pak se zase shrbí.",
@@ -53,7 +53,7 @@
     "soundOn": "Zvuk zapnutý"
   },
   "how": {
-    "title": "Celá rutina<br />ve třech panelech.",
+    "title": "Celá rutina<br />ve třech okénkách.",
     "panel1Title": "Každých 45 minut",
     "panel1Body": "Jen v pracovní době. Nikdy uprostřed hovoru.",
     "panel3Title": "Dva nebo tři cviky",
@@ -80,7 +80,7 @@
   },
   "moves": {
     "title": "Cviky, které zvládneš vedle stolu.",
-    "subtitle": "Kancelářské oblečení a sluchátka vítány.",
+    "subtitle": "Klidně v kancelářském oblečení a se sluchátky.",
     "posture": {
       "label": "Zobrazit cviky ve stoje nebo vsedě",
       "standing": "Ve stoje",
@@ -91,7 +91,7 @@
       "name": "Dřep u židle",
       "counter": "/ 10 opak.",
       "figureTitle": "Panáček dělá dřep u židle.",
-      "description": "Sedni si dozadu k židli, narovnej se."
+      "description": "Spusť se dozadu k židli a zase se narovnej."
     },
     "calf": {
       "name": "Výpony ve stoje",
@@ -109,7 +109,7 @@
       "name": "Pochod ve stoje",
       "counter": "/ 20 opak.",
       "figureTitle": "Panáček pochoduje na místě s koleny vysoko.",
-      "description": "Kolena vysoko, paže se pohupují, jedna strana, pak druhá."
+      "description": "Kolena vysoko, mávej pažemi, střídej strany."
     },
     "seatedMarch": {
       "name": "Pochod vsedě",
@@ -126,45 +126,14 @@
     "chest": {
       "name": "Otevření hrudníku",
       "counter": "/ 20 s",
-      "figureTitle": "Panáček zvedá paže do tvaru brankové tyče.",
-      "description": "Paže nahoru jako branková tyč, semkni lopatky, vydrž 20 sekund."
+      "figureTitle": "Panáček zvedá paže do svícnu.",
+      "description": "Paže nahoru do svícnu, semkni lopatky, vydrž 20 sekund."
     },
     "shrugs": {
       "name": "Krčení ramen",
       "counter": "/ 12 opak.",
       "figureTitle": "Panáček zvedá a spouští obě ramena.",
       "description": "Ramena až k uším, pak je nech klesnout."
-    },
-    "neck": {
-      "name": "Protažení krku do strany",
-      "counter": "s <span>vlevo</span>",
-      "figureTitle": "Panáček nakláněním hlavy protahuje krk do strany.",
-      "description": "Ucho k rameni, 15 sekund na každou stranu."
-    },
-    "wrist": {
-      "name": "Protažení zápěstí a předloktí",
-      "counter": "s <span>vlevo</span>",
-      "figureTitle": "Panáček natahuje jednu paži a jemně si přitahuje prsty zpět.",
-      "description": "Paže natažená, prsty nahoru, druhou rukou je jemně přitáhni. 15 sekund na stranu."
-    },
-    "eye": {
-      "name": "Oční pauza 20-20-20",
-      "counter": "/ 20 s",
-      "figureTitle": "Panáček na stoličce se dívá z okna do dálky.",
-      "description": "Dívej se 20 sekund na něco daleko. Mrkat se smí."
-    },
-    "pack": {
-      "title": "+3 cviky",
-      "label": "v balíčku pro podporovatele",
-      "move1": "Rotace páteře vsedě",
-      "move2": "Protažení stehna ve stoje",
-      "move3": "Úklon s paží nad hlavou"
-    },
-    "more": "Zobrazit všechny cviky",
-    "poster": {
-      "cut": "střihni zde",
-      "link": "Vytisknout taháček",
-      "meta": "PDF · jedna strana"
     },
     "backExtension": {
       "name": "Záklon ve stoje",
@@ -184,34 +153,65 @@
       "figureTitle": "Panáček na stoličce s jedním kotníkem položeným na druhém kolenu.",
       "description": "Kotník na druhé koleno, seď zpříma, mírně se předkloň. 20 sekund na stranu."
     },
+    "neck": {
+      "name": "Protažení krku do strany",
+      "counter": "s <span>vlevo</span>",
+      "figureTitle": "Panáček nakláněním hlavy protahuje krk do strany.",
+      "description": "Ucho k rameni, 15 sekund na každou stranu."
+    },
     "chinTuck": {
       "name": "Zasunutí brady",
       "counter": "/ 40 s",
       "figureTitle": "Panáček na stoličce zasouvá hlavu rovně dozadu.",
-      "description": "Zasuň bradu rovně dozadu, oči dívej před sebe. Jo, dvojitá brada."
+      "description": "Zasuň bradu rovně dozadu, pohled rovně před sebe. Jo, dvojitá brada."
+    },
+    "wrist": {
+      "name": "Protažení zápěstí a předloktí",
+      "counter": "s <span>vlevo</span>",
+      "figureTitle": "Panáček natahuje jednu paži a jemně si přitahuje prsty zpět.",
+      "description": "Paže natažená, prsty nahoru, druhou rukou je jemně přitáhni. 15 sekund na stranu."
     },
     "wristCircles": {
       "name": "Kroužení zápěstími",
       "counter": "/ 30 s",
       "figureTitle": "Panáček kreslí oběma pěstmi malé kruhy.",
       "description": "Volné pěsti, pomalé kruhy a pak na druhou stranu."
+    },
+    "eye": {
+      "name": "Oční pauza 20-20-20",
+      "counter": "/ 20 s",
+      "figureTitle": "Panáček na stoličce se dívá z okna do dálky.",
+      "description": "Dívej se 20 sekund na něco daleko. Mrkat se smí."
+    },
+    "pack": {
+      "title": "+3 cviky",
+      "label": "v balíčku pro podporovatele",
+      "move1": "Rotace páteře vsedě",
+      "move2": "Protažení stehna ve stoje",
+      "move3": "Úklon s paží nad hlavou"
+    },
+    "more": "Zobrazit všechny cviky",
+    "poster": {
+      "cut": "střihni zde",
+      "link": "Vytisknout taháček",
+      "meta": "PDF · jedna strana"
     }
   },
   "modes": {
-    "title": "Počítej si sám, nebo nech počítat kameru.",
+    "title": "Opakování počítej ty, nebo je nech počítat kameru.",
     "simpleLabel": "Jednoduchý · výchozí",
     "spaceKey": "mezerník",
     "simpleTitle": "Ty počítáš. Aplikace hlídá čas.",
     "simpleBody": "Časovač a tlačítko <b>+1 opakování</b> (nebo mezerník). Kamera se nikdy nezapne.",
     "webcamLabel": "Webkamera · dobrovolně",
-    "hint": "ustup trochu",
+    "hint": "trochu ustup",
     "webcamTitle": "Počítání obstará kamera.",
     "webcamBody": "Model pózy přímo v zařízení sleduje tvoje klouby, počítá opakování a výdrže a radí s provedením.",
     "keycapPop": "+1"
   },
   "privacy": {
     "stampTitle": "Žádné video se neukládá, žádné se neposílá, vše v zařízení, nula síťových požadavků.",
-    "stampRing": "ŽÁDNÉ VIDEO NEUKLÁDÁNO ✶ ŽÁDNÉ VIDEO NEPOSÍLÁNO ✶ V ZAŘÍZENÍ ✶",
+    "stampRing": "VIDEO SE NEUKLÁDÁ ✶ VIDEO SE NEODESÍLÁ ✶ V ZAŘÍZENÍ ✶",
     "stampZero": "0",
     "stampNetwork": "SÍŤOVÝCH",
     "stampRequests": "POŽADAVKŮ",
@@ -240,7 +240,7 @@
     "suggestionApply": "Použít",
     "streak": "Série 5 dní",
     "freeze": "vynechaný den? jedno zmrazení týdně.",
-    "stickersLabel": "Samolepky za to, že se ukážeš",
+    "stickersLabel": "Samolepky za pravidelnost",
     "stickers": {
       "firstBreak": "První pauza",
       "weekStreak": "Týdenní série",
@@ -252,11 +252,11 @@
     "scheduleQuestion": "Bude mě otravovat v neděli ve 23:00?",
     "scheduleAnswer": "Jen pokud řekneš, že tehdy pracuješ. Hodiny, dny i interval si vybíráš ty.",
     "countingQuestion": "Jak dobře počítá opakování?",
-    "countingAnswer": "Slušně, ne zázračně. Záleží na světle a poloze kamery a u výponů se často přepne na časovač. Pokud tě kamera ztratí, jedním kliknutím počítáš sám.",
+    "countingAnswer": "Slušně, ne zázračně. Záleží na světle a poloze kamery a u výponů se často přepne na časovač. Pokud tě kamera ztratí, jedním kliknutím přepneš na ruční počítání.",
     "officeQuestion": "Sedím v open space. Budu vypadat divně?",
-    "officeAnswer": "Trochu. Nastav postoj na Vsedě a každá pauza funguje z židle.",
+    "officeAnswer": "Trochu. Nastav postoj na Vsedě a každá pauza funguje ze židle.",
     "callQuestion": "Jak pozná, že mám hovor?",
-    "callAnswer": "Zjišťuje, jestli kameru nebo mikrofon používá jiná aplikace, nebo jestli je nějaká na celou obrazovku. Ani jedno sama nikdy neotevírá, takže se na nic neptá o oprávnění.",
+    "callAnswer": "Zjišťuje, jestli kameru nebo mikrofon používá jiná aplikace, nebo jestli je nějaká na celou obrazovku. Ani jedno sama nikdy neotevírá, takže nikdy nežádá o oprávnění.",
     "marker": "+"
   },
   "cta": {
@@ -278,14 +278,14 @@
     "subscription": "Předplatné",
     "account": "Účet",
     "free": "Zdarma",
-    "none": "Žádný",
-    "once": "Jednou",
+    "none": "Není",
+    "once": "Jednorázově",
     "supporter": "Podporovatel (volitelné)",
     "supporterDetails": "3 další cviky, tyrkysový inkoust, figurka na poděkování, tvůj rok ve čtverečcích, každý budoucí balíček",
     "total": "Celkem",
     "totalValue": "0,00",
-    "coffee": "méně než káva",
-    "thanks": "díky za zvednutí zadku"
+    "coffee": "levnější než kafe",
+    "thanks": "díky, že vstáváš"
   },
   "footer": {
     "copyright": "© <span id=\"year\">2026</span> mybackhurts, <span class=\"credit\">vytvořil <a href=\"https://vmihalachi.com\">Vlad Mihalachi</a></span>",
@@ -304,12 +304,12 @@
   },
   "notFound": {
     "metaTitle": "Stránka nenalezena · mybackhurts",
-    "title": "Tahle stránka<br />si vyhodila záda.",
+    "title": "Tuhle stránku<br />seklo v zádech.",
     "body": "Tady nic není. Vstaň, protáhni se a vrať se na začátek.",
     "home": "Zpět na začátek"
   },
   "poster": {
-    "title": "Vstaň. Dělej tohle.",
+    "title": "Vstaň. A tohle si zacvič.",
     "subtitle": "Cviky na místo vedle stolu. Přilep si to na monitor.",
     "neckDose": "15 s na stranu",
     "hipDose": "20 s na stranu",

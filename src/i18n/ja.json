@@ -11,7 +11,7 @@
     "ogImageAlt": "mybackhurts：「背中から電話です。話があるそうです。」ノートパソコンの前で机に突っ伏した棒人間が「いてて」と言っています。"
   },
   "og": {
-    "tape": "休憩しよう",
+    "tape": "ひと休み",
     "headline1": "背中から電話です。",
     "headline2": "話があるそうです。",
     "tagline1": "Mac・Windows・iPhoneの小さなアプリが",
@@ -36,7 +36,7 @@
     "title": "背中から電話です。<br />ちょっと<span class=\"scribble\">お話</span>があるそうです。",
     "lede": "<strong>mybackhurts</strong>はメニューバーやシステムトレイ、手元の端末に住みついて、45分ごとにそっと声をかけ、ささっとできる動きを案内します。回数を数えてほしいと頼まない限り、カメラはオフのまま。",
     "secondaryCta": "または動きを見る ↓",
-    "platformNote": "iPhone・iPadでも使えるようになったよ！Androidは近日公開",
+    "platformNote": "iPhone・iPadでも使えるようになりました！Androidは近日公開",
     "figureTitle": "ノートパソコンの前で突っ伏していた棒人間が、起き上がって伸びをして、またぐったりします。",
     "noteOw": "いてて。",
     "noteBetter": "すっきり。"
@@ -58,7 +58,7 @@
     "panel1Body": "勤務時間中だけ。通話中は絶対に邪魔しません。",
     "panel3Title": "2〜3個の動き",
     "panel3Body": "おまかせで選びます。気に入らないものは入れ替えできます。",
-    "panel4Aside": "それか…",
+    "panel4Aside": "または…",
     "panel4Doodle": "すぐ戻る",
     "panel4Title": "席を離れた？それもカウント。",
     "panel4Body": "キーボードから5分離れたら、休憩としてカウントします。"
@@ -82,9 +82,9 @@
     "title": "デスクの横でできる動き。",
     "subtitle": "仕事着でもヘッドホンのままでも大丈夫です。",
     "posture": {
-      "label": "立ちの動きと座りの動きを切り替え",
-      "standing": "立ち",
-      "seated": "座り"
+      "label": "立ってする動きと座ってする動きを切り替え",
+      "standing": "立って",
+      "seated": "座って"
     },
     "camera": "カメラでカウント",
     "squat": {
@@ -94,25 +94,25 @@
       "description": "腰を引いて、イスの方へ下ろして、まっすぐ立ちます。"
     },
     "calf": {
-      "name": "立ちカーフレイズ",
+      "name": "立ってカーフレイズ",
       "counter": "/ 15回",
       "figureTitle": "カーフレイズでつま先立ちになる棒人間。",
       "description": "つま先立ちになって、ゆっくり下ろします。"
     },
     "seatedCalf": {
-      "name": "座りカーフレイズ",
+      "name": "座ってカーフレイズ",
       "counter": "/ 45秒",
       "figureTitle": "スツールに座ってかかとを上げる棒人間。",
       "description": "かかとを上げて、下ろして。イスから立たなくてもできます。"
     },
     "march": {
-      "name": "立ち足踏み",
+      "name": "立って足踏み",
       "counter": "/ 20回",
       "figureTitle": "ひざを高く上げて、その場で足踏みする棒人間。",
       "description": "ひざを高く、腕を振って、右・左と交互に。"
     },
     "seatedMarch": {
-      "name": "座り足踏み",
+      "name": "座って足踏み",
       "counter": "/ 45秒",
       "figureTitle": "スツールに座って、ひざを片方ずつ上げる棒人間。",
       "description": "背すじを伸ばして、ひざを片方ずつ上げます。"
@@ -137,13 +137,13 @@
     },
     "neck": {
       "name": "首のサイドストレッチ",
-      "counter": "秒 <span>左</span>",
+      "counter": "秒 <span>左側</span>",
       "figureTitle": "首のサイドストレッチで頭を倒す棒人間。",
       "description": "耳を肩へ、片側15秒ずつ。"
     },
     "wrist": {
       "name": "手首と前腕のストレッチ",
-      "counter": "秒 <span>左</span>",
+      "counter": "秒 <span>左側</span>",
       "figureTitle": "片腕を伸ばして、指をそっと手前に引く棒人間。",
       "description": "腕を伸ばして、指を上に向けて、反対の手でそっと引きます。片側15秒。"
     },
@@ -156,8 +156,8 @@
     "pack": {
       "title": "+3つの動き",
       "label": "サポーターパックに入っています",
-      "move1": "座りツイスト",
-      "move2": "立ち前ももストレッチ",
+      "move1": "座ってツイスト",
+      "move2": "立って前ももストレッチ",
       "move3": "頭上サイドリーチ"
     },
     "more": "すべての動きを見る",
@@ -167,20 +167,20 @@
       "meta": "PDF · 1ページ"
     },
     "backExtension": {
-      "name": "立ち背反らし",
+      "name": "立って背中反らし",
       "counter": "/ 40秒",
       "figureTitle": "両手を腰に当てて、そっと後ろに反らす棒人間。",
       "description": "両手を腰に当てて、そっと後ろへ反らします。座りっぱなしの反対です。"
     },
     "hipFlexor": {
-      "name": "立ち股関節の前ストレッチ",
-      "counter": "秒 <span>左</span>",
+      "name": "立って脚の付け根ストレッチ",
+      "counter": "秒 <span>左側</span>",
       "figureTitle": "机につかまって、片足を後ろに引き、骨盤を丸めた棒人間。",
       "description": "机につかまって、片足を後ろに引いて、骨盤を丸めます。片側20秒。"
     },
     "figureFour": {
       "name": "座って4の字ストレッチ",
-      "counter": "秒 <span>左</span>",
+      "counter": "秒 <span>左側</span>",
       "figureTitle": "スツールに座って、片方の足首を反対のひざにのせた棒人間。",
       "description": "足首を反対のひざにのせて、背すじを伸ばして、少し前に倒します。片側20秒。"
     },
@@ -219,7 +219,7 @@
     "item2": "アプリ自身のネットワーク通信はありません。",
     "purchases": "購入はApp StoreまたはMicrosoft Storeを通して行われます。",
     "item3": "統計は端末の中だけに。CSVに書き出さない限りは。",
-    "verify": "信じられない？<a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>、<a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a>、<a href=\"https://www.glasswire.com/\">GlassWire</a>で確かめて​みてください。",
+    "verify": "信じられませんか？<a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>、<a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a>、<a href=\"https://www.glasswire.com/\">GlassWire</a>で確かめて​みてください。",
     "itemMarker": "✓"
   },
   "stats": {
@@ -239,7 +239,7 @@
     "suggestion": "15時のリマインダーはほとんどスキップしていますね。この時間帯は休止しますか？",
     "suggestionApply": "適用",
     "streak": "5日連続",
-    "freeze": "1日休んだ？週に1回はフリーズできます。",
+    "freeze": "1日休んでも、週に1回はフリーズできます。",
     "stickersLabel": "続けた人への​ステッカー",
     "stickers": {
       "firstBreak": "初めての​休憩",
@@ -254,13 +254,13 @@
     "countingQuestion": "回数のカウントはどのくらい正確ですか？",
     "countingAnswer": "まずまずで、魔法ではありません。明るさやカメラの位置が影響しますし、カーフレイズはタイマーに切り替わることがよくあります。カメラに見失われたときは、ワンクリックで自分で数えられます。",
     "officeQuestion": "オープンオフィスです。変に見られませんか？",
-    "officeAnswer": "少しは。姿勢を「座り」にすれば、どの休憩もイスに座ったままできます。",
+    "officeAnswer": "少しは。姿勢を「座って」にすれば、どの休憩もイスに座ったままできます。",
     "callQuestion": "通話中かどうか、どうやって分かるのですか？",
     "callAnswer": "ほかのアプリがカメラやマイクを使っていないか、全画面になっていないかを確認しています。自分でカメラやマイクを開くことはないので、許可を求めることもありません。",
     "marker": "+"
   },
   "cta": {
-    "title": "立ち上がって。<br /><span>いますぐ、本気で。</span>",
+    "title": "立ち上がりましょう。<br /><span>いますぐ、本気で。</span>",
     "body": "それからアプリを入手しましょう。ウェブページにガミガミ言わせないために。",
     "platforms": "Mac · iPhone · iPad · Windows · Androidは近日公開",
     "small": "17言語"
@@ -285,7 +285,7 @@
     "total": "合計",
     "totalValue": "0.00",
     "coffee": "コーヒー1杯より​安い",
-    "thanks": "立ち上がってくれてありがとう"
+    "thanks": "立ち上がってくれて、ありがとうございます"
   },
   "footer": {
     "copyright": "© <span id=\"year\">2026</span> mybackhurts、<span class=\"credit\">作った人：<a href=\"https://vmihalachi.com\">Vlad Mihalachi</a></span>",
@@ -309,7 +309,7 @@
     "home": "最初に戻る"
   },
   "poster": {
-    "title": "立ち上がって。これをやろう。",
+    "title": "立ち上がりましょう。これをどうぞ。",
     "subtitle": "デスクの横のスペースでできる動き。モニターに貼ってください。",
     "neckDose": "片側15秒",
     "hipDose": "片側20秒",
@@ -331,8 +331,8 @@
       "systemTitle": "テーマ：システム"
     },
     "holdSides": {
-      "left": "左",
-      "right": "右"
+      "left": "左側",
+      "right": "右側"
     }
   }
 }

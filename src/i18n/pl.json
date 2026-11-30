@@ -60,7 +60,7 @@
     "panel3Body": "Wybrane za ciebie. Wymień te, których nie lubisz.",
     "panel4Aside": "albo…",
     "panel4Doodle": "zaraz wracam",
-    "panel4Title": "Odszedłeś? Liczy się.",
+    "panel4Title": "Nie ma cię przy biurku? Liczy się.",
     "panel4Body": "5 minut z dala od klawiatury liczy się jako przerwa."
   },
   "menu": {
@@ -155,7 +155,7 @@
     },
     "pack": {
       "title": "+3 ruchy",
-      "label": "w pakiecie wspierającego",
+      "label": "w pakiecie dla wspierających",
       "move1": "Skręt kręgosłupa na siedząco",
       "move2": "Rozciąganie uda na stojąco",
       "move3": "Skłon w bok z ręką w górze"
@@ -198,7 +198,7 @@
     }
   },
   "modes": {
-    "title": "Licz powtórzenia sam albo pozwól liczyć kamerze.",
+    "title": "Licz powtórzenia samodzielnie albo zostaw to kamerze.",
     "simpleLabel": "Prosty · domyślny",
     "spaceKey": "spacja",
     "simpleTitle": "Ty liczysz. Ona pilnuje czasu.",
@@ -206,7 +206,7 @@
     "webcamLabel": "Kamera · na życzenie",
     "hint": "cofnij się trochę",
     "webcamTitle": "Liczenie zostaw kamerze.",
-    "webcamBody": "Model pozy działający na urządzeniu śledzi twoje stawy, żeby zliczać powtórzenia i wytrzymania, i podpowiada, jak poprawić formę.",
+    "webcamBody": "Model pozy działający na urządzeniu śledzi twoje stawy, żeby zliczać powtórzenia i mierzyć czas pozycji, i podpowiada, jak poprawić technikę.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -217,13 +217,13 @@
     "stampRequests": "SIECIOWYCH",
     "item1": "Klatki są analizowane w pamięci, a potem wyrzucane.",
     "item2": "Żadnych własnych zapytań sieciowych.",
-    "purchases": "Zakupy idą przez App Store lub Microsoft Store.",
+    "purchases": "Zakupy przechodzą przez App Store lub Microsoft Store.",
     "item3": "Twoje statystyki zostają na twoim urządzeniu, chyba że wyeksportujesz CSV.",
     "verify": "nie ufasz nam? sprawdź w <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> albo <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
     "itemMarker": "✓"
   },
   "stats": {
-    "title": "Zapis każdego razu, gdy wstałeś.",
+    "title": "Każde wstanie z krzesła, zapisane.",
     "chartTitle": "Przykładowy wykres minut w ruchu na dzień w ciągu jednego tygodnia.",
     "days": {
       "mon": "P",
@@ -239,8 +239,8 @@
     "suggestion": "Pomijasz większość przypomnień o 15:00. Wstrzymać tę godzinę?",
     "suggestionApply": "Zastosuj",
     "streak": "5 dni z rzędu",
-    "freeze": "opuściłeś dzień? jedno zamrożenie na tydzień.",
-    "stickersLabel": "Naklejki za pojawianie się",
+    "freeze": "przegapiony dzień? jedno zamrożenie na tydzień.",
+    "stickersLabel": "Naklejki za regularność",
     "stickers": {
       "firstBreak": "Pierwsza przerwa",
       "weekStreak": "Tydzień z rzędu",
@@ -248,13 +248,13 @@
     }
   },
   "faq": {
-    "title": "Rzeczy, o które<br />zwykle pytają.",
+    "title": "Najczęściej<br />zadawane pytania.",
     "scheduleQuestion": "Czy będzie mnie męczyć o 23 w niedzielę?",
-    "scheduleAnswer": "Tylko jeśli powiesz, że wtedy pracujesz. Sam wybierasz godziny, dni i odstęp.",
+    "scheduleAnswer": "Tylko jeśli powiesz, że wtedy pracujesz. To ty wybierasz godziny, dni i odstęp.",
     "countingQuestion": "Jak dobre jest zliczanie powtórzeń?",
-    "countingAnswer": "Przyzwoite, nie magiczne. Światło i ustawienie kamery mają znaczenie, a wspięcia na palce często wracają do timera. Jeśli kamera cię zgubi, jedno kliknięcie pozwala liczyć samemu.",
+    "countingAnswer": "Przyzwoite, ale to nie magia. Światło i ustawienie kamery mają znaczenie, a przy wspięciach na palce często zostaje sam timer. Jeśli kamera cię zgubi, jedno kliknięcie pozwala liczyć samodzielnie.",
     "officeQuestion": "Siedzę w open space. Czy będę wyglądać dziwnie?",
-    "officeAnswer": "Trochę. Ustaw postawę na Na siedząco i każda przerwa działa z krzesła.",
+    "officeAnswer": "Trochę. Wybierz postawę „Na siedząco”, a każdą przerwę zrobisz na krześle.",
     "callQuestion": "Skąd wie, że jestem na rozmowie?",
     "callAnswer": "Sprawdza, czy inna aplikacja używa kamery lub mikrofonu albo działa na pełnym ekranie. Sama nigdy nie włącza żadnego z nich, więc nigdy nie prosi o uprawnienia.",
     "marker": "+"
@@ -285,7 +285,7 @@
     "total": "Razem",
     "totalValue": "0,00",
     "coffee": "mniej niż kawa",
-    "thanks": "dzięki, że wstałeś"
+    "thanks": "dzięki, że wstajesz"
   },
   "footer": {
     "copyright": "© <span id=\"year\">2026</span> mybackhurts, <span class=\"credit\">zrobił <a href=\"https://vmihalachi.com\">Vlad Mihalachi</a></span>",
@@ -309,7 +309,7 @@
     "home": "Wróć na początek"
   },
   "poster": {
-    "title": "Wstań. Zrób to.",
+    "title": "Wstań. Zrób te ruchy.",
     "subtitle": "Ruchy na miejsce obok biurka. Przyklej to do monitora.",
     "neckDose": "15 s na stronę",
     "hipDose": "20 s na stronę",
