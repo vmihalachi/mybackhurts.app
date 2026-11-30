@@ -1,0 +1,69 @@
+{
+  "floor": 17,
+  "drawings": [
+    {
+      "selector": "^svg \\.note$",
+      "why": "Handwritten notes drawn inside the SVG figures (the hero's ow. and better., the chart's best day), sized in viewBox units. Rendered, Playwright, every width from 320 to 1920: hero 23.4px or more (Japanese, 320 wide), chart 16.9px or more."
+    },
+    {
+      "selector": "^\\.doodle \\.note$",
+      "why": "The brb note inside the how-it-works doodle (viewBox 100x80 drawn 125px wide, so 1.25x): renders at 25px, 19px on the Japanese page, at every width from 320 to 1920."
+    },
+    {
+      "selector": "^\\.stamp-ink (text|\\.stamp-(mid|small|star))$",
+      "why": "Words inside the privacy rubber stamp, a 200-unit drawing shown 240px wide (1.2x). DESIGN.md (app repository) -> Type names the stamp as a drawing."
+    },
+    {
+      "selector": "^\\.axis text$",
+      "why": "The day letters under the bars of the stats chart, a 280-unit SVG drawing. DESIGN.md (app repository) -> Type names the chart's days as words inside a drawing."
+    }
+  ],
+  "allow": [
+    {
+      "rule": "font-floor",
+      "selector": "^\\.stamp-ink text$",
+      "why": "13 viewBox units in the 240px stamp render at 15.6px at 320, 390 and 1440 wide (Playwright, font-size times getScreenCTM scale 1.2); the stamp's width is fixed, see style.css .stamp."
+    },
+    {
+      "rule": "font-floor",
+      "selector": "^\\.stamp-ink \\.stamp-small$",
+      "why": "12 viewBox units in the 240px stamp render at 14.4px at 320, 390 and 1440 wide (Playwright, scale 1.2): DESIGN.md -> Stamp, 'the landing's privacy stamp is 240px, so its smallest words stay at 14px'."
+    },
+    {
+      "rule": "font-floor",
+      "selector": "^\\.axis text$",
+      "why": "12 viewBox units apply above 480px wide only, where the chart is drawn at 1.37x or more: 16.5px at 481 wide, 21.9px at 1440. Up to 480px the 18-unit rule applies: 15.4px at 320, 19.4px at 390 (Playwright)."
+    },
+    {
+      "rule": "tracking",
+      "selector": "^\\.stamp-ink text$",
+      "why": "The lettering round the ring of the drawn rubber stamp (DESIGN.md -> Surfaces and details -> Stamp), spread along its path by textLength; lettering in a drawing, not tracked interface text."
+    },
+    {
+      "rule": "side-bar",
+      "selector": "^\\.panel\\+\\.panel$",
+      "why": "The divider between two panels of the how-it-works comic strip (DESIGN.md -> Panel numbers, Rules): the strip has the same 3px ink frame on all four sides, and the divider turns to a top rule under 721px. Not a coloured bar on a card."
+    },
+    {
+      "rule": "side-bar",
+      "selector": "^\\.mode-cam$",
+      "why": "The divider between the Simple and Webcam halves of the mode grid, which has the same 3px ink frame on all four sides (DESIGN.md -> Rules: solid ink rules, 2-3pt); it turns to a top rule under 721px. Not a coloured bar on a card."
+    },
+    {
+      "rule": "blink",
+      "selector": "^\\.ey-eye$",
+      "why": "The stick figure's eye blinking in the 20-20-20 eye break drawing (DESIGN.md -> Figures; Motion shows the exercise), not a status dot."
+    },
+    {
+      "rule": "font-relative",
+      "selector": "^\\.get h2 span$",
+      "why": "The second line of the closing shout, 0.6 of its h2. The h2 is clamp(2.8rem, 8vw, 6.5rem), 44.8px at its smallest, so the span is 26.9px or more."
+    }
+  ],
+  "off": [
+    {
+      "rule": "uppercase",
+      "why": "The site is a zine set in capitals, the owner's design: DESIGN.md (app repository, which mounts this one at landing/) -> Type: display 'Uppercase only', labels and buttons 'bold caps with light tracking'; -> Components: chips, receipt."
+    }
+  ]
+}

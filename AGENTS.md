@@ -9,7 +9,11 @@ cover this page). Commit and push here first, then commit the new submodule poin
 - `app-data/app.json` is a snapshot of the app's exercises and default interval. A build inside the app
   repository rewrites it; a standalone build (CI here) reads it. Never edit it by hand.
 - No third-party scripts, fonts or requests: the CSP in the generated `_headers` has `connect-src 'none'`.
-- Before pushing: `vp check && vp build`. `deploy.yml` deploys `main` to Cloudflare.
+- Before pushing: `npm run check` (`vp check`, `vp build`, `laching-landing check`, then the site check).
+  `deploy.yml` runs the same steps and deploys `main` to Cloudflare.
+- `npm run site-check` (`scripts/site-check.mjs`, a byte-identical copy of agent-setup's: never edit it here)
+  fails a built `dist` on text under 17px (14px inside a drawing), a range-syntax media query or a template
+  tell. An exception goes in `site-check.json` with a `why` that says whose decision it is.
 
 <!--VITE PLUS START-->
 

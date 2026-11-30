@@ -32,6 +32,9 @@ jobs:
       # Fails on a dead link, one-way hreflang, a missing page, or a legal page that leaves out a
       # store or platform: the deploy stops there.
       - run: npx laching-landing check
+      # Fails on a rule every one of the owner's sites keeps (text under the size floor, range-syntax media
+      # queries, template tells); the exceptions, each with its reason, are in site-check.json.
+      - run: npm run site-check
       - name: Deploy
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:
