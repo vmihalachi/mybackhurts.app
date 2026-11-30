@@ -208,7 +208,9 @@ assertLandingMatchesApp({ landingRoot: root, locales, sourceLanguage: defaultLan
 
 export default defineConfig({
   ...landing,
-  fmt: {},
+  // The shared site check is a byte-identical copy of agent-setup's (which compares the two), so it keeps that
+  // repository's formatting.
+  fmt: { ignorePatterns: ["scripts/site-check.mjs"] },
   lint: {
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },
