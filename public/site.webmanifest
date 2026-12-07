@@ -1,7 +1,7 @@
 {
   "name": "mybackhurts",
   "short_name": "mybackhurts",
-  "description": "A tiny Mac menu bar app that gets you off your chair every 45 minutes.",
+  "description": "A tiny app for Mac, Windows, iPhone and iPad that gets you off your chair every 45 minutes.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#f3ede1",
