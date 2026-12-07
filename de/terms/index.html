@@ -10,6 +10,13 @@
       name="description"
       content="Durch die Nutzung von mybackhurts stimmst du diesen Bedingungen zu. Wenn du nicht zustimmst, darfst du die App nicht verwenden."
     />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
