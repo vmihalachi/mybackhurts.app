@@ -38,6 +38,13 @@
       name="twitter:image:alt"
       content="mybackhurts: “Six break apps, side by side.” mybackhurts, Stretchly, Time Out, LookAway, Workrave and BreakTimer. A stick figure slumped over a laptop at a desk says “ow.”"
     />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>

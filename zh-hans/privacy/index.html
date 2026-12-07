@@ -10,6 +10,13 @@
       name="description"
       content="mybackhurts 是 Vlad Mihalachi 开发的应用，适用于 Mac、iPhone 和 iPad、Windows 以及 Android。本政策说明应用和本网站会如何处理你的信息。"
     />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>

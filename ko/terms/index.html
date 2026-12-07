@@ -10,6 +10,13 @@
       name="description"
       content="mybackhurts를 사용하면 이 약관에 동의하는 것으로 간주합니다. 동의하지 않으시면 앱을 사용하지 마세요."
     />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>

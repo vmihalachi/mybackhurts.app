@@ -10,6 +10,13 @@
       name="description"
       content="mybackhurts er en app for Mac, iPhone og iPad, Windows og Android laget av Vlad Mihalachi. Denne erklæringen forklarer hva appen og dette nettstedet gjør med opplysningene dine."
     />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
