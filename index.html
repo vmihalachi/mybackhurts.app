@@ -326,7 +326,16 @@
           </button>
         </div>
 
-        <div class="move-grid" id="move-grid" data-posture="standing">
+        <!-- On a phone this is a sideways scroller with nothing focusable in it: Safari only lets a
+             keyboard reach and scroll it as a tab stop of its own. -->
+        <div
+          class="move-grid"
+          id="move-grid"
+          data-posture="standing"
+          tabindex="0"
+          role="region"
+          aria-label="{{nav.moves}}"
+        >
           <article class="move" style="--tilt: -1.2deg">
             <span class="cam" role="img" aria-label="{{moves.camera}}" title="{{moves.camera}}"
               ><svg viewBox="0 0 24 24" aria-hidden="true">
