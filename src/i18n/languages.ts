@@ -5,7 +5,7 @@
  * same keys as `en.json`, and add `<path>/index.html` (a stub), `<path>/privacy/index.html` and
  * `<path>/terms/index.html`. On a first visit, browsers whose preferred language matches `code` (or its
  * base language, so `pt-PT` gets `pt-BR`) or one of `aliases` are sent to `path`, unless it starts with
- * one of `notFor`.
+ * one of `notFor`. The 404 page picks its language by the same rule (`match.js`).
  */
 export const languages = [
   { code: "cs", path: "/cs/", label: "CS", nativeName: "Čeština", ogLocale: "cs_CZ" },

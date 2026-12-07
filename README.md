@@ -13,6 +13,7 @@ third-party scripts, fonts or requests (`connect-src 'none'`).
 vp install
 vp dev      # http://localhost:5173
 vp check    # format, lint, type check
+vp test run # the tests in src/
 vp build    # dist/
 ```
 

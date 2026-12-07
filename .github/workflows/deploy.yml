@@ -28,6 +28,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx vp check
+      # The 404 page's language matching (src/i18n/match.test.js).
+      - run: npx vp test run
       - run: npm run build
       # Fails on a dead link, one-way hreflang, a missing page, or a legal page that leaves out a
       # store or platform: the deploy stops there.
