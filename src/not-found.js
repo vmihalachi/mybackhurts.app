@@ -1,17 +1,10 @@
 import { languages } from "./i18n/languages";
+import { matchLanguage } from "./i18n/match";
 
 // The host serves this one page for every missing URL, so pick the visitor's language here.
 const locales = JSON.parse(document.querySelector("#not-found-i18n")?.textContent ?? "{}");
 
 function pickLanguage() {
-  const find = (wanted) => {
-    const lower = wanted.toLowerCase();
-    const base = lower.split("-")[0];
-    return (
-      languages.find(({ code }) => code.toLowerCase() === lower) ??
-      languages.find(({ code }) => code.toLowerCase().split("-")[0] === base)
-    );
-  };
   // With a slash on the end, so /fr and /FR count as /fr/ too.
   const path = `${location.pathname.toLowerCase()}/`;
   const fromPath = languages.find(
@@ -23,8 +16,9 @@ function pickLanguage() {
   } catch {}
   return (
     fromPath ||
-    (saved && find(saved)) ||
-    [...(navigator.languages ?? [navigator.language])].filter(Boolean).map(find).find(Boolean)
+    (saved && matchLanguage(languages, [saved])) ||
+    // The browser's languages by the root page's rule: aliases count, and a language's `notFor` holds.
+    matchLanguage(languages, [...(navigator.languages ?? [navigator.language])].filter(Boolean))
   );
 }
 

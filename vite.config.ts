@@ -211,6 +211,8 @@ export default defineConfig({
   // The shared site check is a byte-identical copy of agent-setup's (which compares the two), so it keeps that
   // repository's formatting.
   fmt: { ignorePatterns: ["scripts/site-check.mjs"] },
+  // Only this checkout's tests: the default pattern would also run the copies in agent worktrees under .claude/.
+  test: { include: ["src/**/*.test.js"] },
   lint: {
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },
