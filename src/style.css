@@ -1066,7 +1066,7 @@ svg .note {
   font-size: var(--text-meta);
   font-weight: 700;
 }
-.preview-sound[aria-pressed="true"] {
+.preview-sound.sound-on {
   background: var(--pink-soft);
 }
 .preview-toggle:hover,
@@ -1097,11 +1097,11 @@ svg .note {
 .preview-toggle [data-icon="pause"],
 .preview-toggle.playing [data-icon="play"],
 .preview-sound [data-sound="on"],
-.preview-sound[aria-pressed="true"] [data-sound="off"] {
+.preview-sound.sound-on [data-sound="off"] {
   display: none;
 }
 .preview-toggle.playing [data-icon="pause"],
-.preview-sound[aria-pressed="true"] [data-sound="on"] {
+.preview-sound.sound-on [data-sound="on"] {
   display: block;
 }
 

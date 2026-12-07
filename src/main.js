@@ -269,8 +269,9 @@ if (previewVideo && previewToggle && previewSound && previewControls) {
       playing ? previewToggle.dataset.pause : previewToggle.dataset.play,
     );
   };
+  // The button's name is the words it shows ("Sound off" / "Sound on"), so the name carries the state: no aria-pressed.
   const syncSound = () => {
-    previewSound.setAttribute("aria-pressed", String(!previewVideo.muted));
+    previewSound.classList.toggle("sound-on", !previewVideo.muted);
   };
   const updatePreview = () => {
     if (previewOnScreen && !document.hidden && !pausedByVisitor) {
