@@ -3,7 +3,7 @@ import { join, relative } from "node:path";
 import { expect, test } from "vite-plus/test";
 
 const root = join(import.meta.dirname, "..");
-const skip = new Set(["node_modules", "dist", "public", ".claude", ".git"]);
+const skip = new Set(["node_modules", "dist", "public", ".git"]);
 
 /** Every source page that loads the stylesheet: the home, the 404, the legal pages and the comparison. */
 function pages(dir = root) {
