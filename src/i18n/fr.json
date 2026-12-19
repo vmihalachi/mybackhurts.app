@@ -4,9 +4,9 @@
   },
   "meta": {
     "title": "mybackhurts&nbsp;: l’app qui te décolle de ta chaise",
-    "description": "mybackhurts est une petite app pour Mac, Windows, iPhone et iPad&nbsp;: toutes les 45 minutes, elle te rappelle de te lever et te guide dans deux ou trois exercices courts. Elle peut compter tes répétitions avec la webcam, sur l’appareil. Gratuite, sans compte.",
+    "description": "mybackhurts est une petite app pour Mac, Windows, iPhone, iPad et Android. Toutes les 45 minutes, elle te rappelle de te lever et te guide dans deux ou trois exercices courts. Elle peut compter tes répétitions avec la webcam, sur l’appareil. Gratuite, sans compte.",
     "ogTitle": "mybackhurts&nbsp;: ton dos veut te parler",
-    "ogDescription": "Une petite app pour Mac, Windows, iPhone et iPad qui te décolle de ta chaise toutes les 45 minutes. Répétitions comptées sur l’appareil. Aucune vidéo ne quitte ton appareil. Gratuite, sans compte.",
+    "ogDescription": "Une petite app pour Mac, Windows, iPhone, iPad et Android qui te décolle de ta chaise toutes les 45 minutes. Répétitions comptées sur l’appareil. Aucune vidéo ne quitte ton appareil. Gratuite, sans compte.",
     "url": "https://mybackhurts.app/fr/",
     "ogImageAlt": "mybackhurts&nbsp;: «&nbsp;Ton dos appelle. Il veut te parler.&nbsp;» Un bonhomme bâton affalé sur un ordinateur portable à un bureau dit «&nbsp;aïe.&nbsp;»"
   },
@@ -14,8 +14,8 @@
     "tape": "FAIS UNE PAUSE",
     "headline1": "Ton dos appelle.",
     "headline2": "Il veut te parler.",
-    "tagline1": "Une petite app pour Mac, Windows et iPhone qui te décolle",
-    "tagline2": "de ta chaise toutes les 45 minutes.",
+    "tagline1": "Mac, Windows, iPhone, iPad et Android.",
+    "tagline2": "Debout toutes les 45 minutes.",
     "footerNote": "répétitions comptées sur l’appareil. aucune vidéo ne quitte ton appareil.",
     "noteOw": "aïe."
   },
@@ -36,7 +36,7 @@
     "title": "Ton dos appelle.<br />Il veut <span class=\"scribble\">te parler.</span>",
     "lede": "<strong>mybackhurts</strong> vit dans ta barre des menus, ta zone de notification ou ta poche, te fait signe toutes les 45 minutes et te guide dans quelques mouvements rapides. La webcam reste éteinte, sauf si tu lui demandes de compter tes répétitions.",
     "secondaryCta": "ou regarde les mouvements ↓",
-    "platformNote": "désormais aussi sur iPhone et iPad&nbsp;! android&nbsp;: bientôt",
+    "platformNote": "sur Mac, Windows, iPhone, iPad et Android&nbsp;!",
     "figureTitle": "Un bonhomme bâton affalé sur un ordinateur portable&nbsp;: il se redresse, s’étire, puis s’affale à nouveau.",
     "noteOw": "aïe.",
     "noteBetter": "mieux."
@@ -207,7 +207,7 @@
     "stampRequests": "RÉSEAU",
     "item1": "Les images sont analysées en mémoire, puis jetées.",
     "item2": "Aucune requête réseau de sa part.",
-    "purchases": "Les achats passent par l’App Store ou le Microsoft Store.",
+    "purchases": "Les achats passent par l’App Store, le Microsoft Store ou Google Play.",
     "item3": "Tes stats restent sur ton appareil, sauf si tu exportes un CSV.",
     "verify": "pas confiance&nbsp;? vérifie avec <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> ou <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
     "itemMarker": "✓"
@@ -252,12 +252,13 @@
   "cta": {
     "title": "Lève-toi.<br /><span>Oui, maintenant.</span>",
     "body": "Puis prends l’app, pour qu’aucune page web n’ait à te le rappeler.",
-    "platforms": "Mac · iPhone · iPad · Windows · Android bientôt",
+    "platforms": "Mac · iPhone · iPad · Windows · Android",
     "small": "17 langues"
   },
   "store": {
     "apple": "App Store",
-    "windows": "Microsoft Store"
+    "windows": "Microsoft Store",
+    "google": "Google Play"
   },
   "receipt": {
     "title": "Ton ticket",

@@ -1,3 +1,5 @@
+import { storeFor } from "./stores.js";
+
 const runtimeI18n = JSON.parse(document.querySelector("#i18n")?.textContent ?? "{}");
 
 document.documentElement.classList.add("js");
@@ -96,7 +98,7 @@ if (heroTitle) {
   new ResizeObserver(([entry]) => {
     if (entry.contentRect.width === heroTitleWidth) return;
     heroTitleWidth = entry.contentRect.width;
-    fitHeroTitle();
+    requestAnimationFrame(fitHeroTitle);
   }).observe(heroTitle.parentElement);
 }
 
@@ -222,13 +224,8 @@ if (movesMore && moveGrid) {
   });
 }
 
-// Store buttons: the visitor's own platform leads, the other one steps back to an outline.
-const platform = navigator.userAgentData?.platform ?? navigator.platform ?? "";
-const ownStore = /^win/i.test(platform)
-  ? "windows"
-  : /^(mac|iphone|ipad|ipod)/i.test(platform)
-    ? "apple"
-    : null;
+// Keep all stores available, with the visitor's own platform first.
+const ownStore = storeFor(navigator);
 if (ownStore) {
   document.querySelectorAll(".store-buttons").forEach((group) => {
     const own = group.querySelector(`[data-store="${ownStore}"]`);
@@ -238,8 +235,6 @@ if (ownStore) {
       .querySelectorAll(`[data-store]:not([data-store="${ownStore}"])`)
       .forEach((other) => other.classList.add("is-alt"));
   });
-  // The iPhone note's arrow points at the first button, which on Windows is no longer the App Store.
-  if (ownStore === "windows") document.querySelector(".platform-note")?.remove();
 }
 
 // Start quietly. Sound needs a visitor's click; playback stops offscreen or in a hidden tab.

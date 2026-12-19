@@ -19,6 +19,7 @@ const siteUrl = "https://mybackhurts.app";
 const appStoreUrl = "https://apps.apple.com/app/id6817265333";
 /** The Microsoft Store listing (Partner Center product 9NT3SV8SQ3KD). */
 const microsoftStoreUrl = "https://apps.microsoft.com/detail/9NT3SV8SQ3KD";
+const googlePlayUrl = "https://play.google.com/store/apps/details?id=app.mybackhurts";
 /** The FAQ's questions, in `index.html`'s order (`faq.<topic>Question`, `faq.<topic>Answer`). */
 const faqTopics = ["schedule", "counting", "office", "call"];
 
@@ -90,9 +91,8 @@ const landing = companionLanding({
   locales,
   // Written in English first; translated once Search Console shows it bringing visitors.
   pages: [{ page: "break-reminder-apps", languages: ["en"] }],
-  // What `laching-landing check` holds every legal page, in every language, to: each store's name (Google Play has
-  // no public listing yet, so no button either) and each platform as the pages write it. They change no page.
-  stores: { apple: appStoreUrl, microsoft: microsoftStoreUrl, google: null },
+  // Check the store links and the platform names on every localized page.
+  stores: { apple: appStoreUrl, microsoft: microsoftStoreUrl, google: googlePlayUrl },
   platforms: ["Mac", "Windows", "iPhone", "iPad", "Android"],
   placeholders: (key, language) => {
     switch (key) {
@@ -100,6 +100,8 @@ const landing = companionLanding({
         return appStoreUrl;
       case "microsoftStoreUrl":
         return microsoftStoreUrl;
+      case "googlePlayUrl":
+        return googlePlayUrl;
       case "posterUrl":
         return `/poster/${language.code}.pdf`;
       // Made by apple/scripts/landing-film-web.sh; Vite hashes them into /assets.
@@ -151,12 +153,12 @@ const landing = companionLanding({
         name: "mybackhurts",
         description: locale.meta.description,
         applicationCategory: "HealthApplication",
-        operatingSystem: "macOS, iOS, iPadOS, Windows",
+        operatingSystem: "macOS, iOS, iPadOS, Windows, Android",
         inLanguage: language.code,
         url: `${siteUrl}${language.path}`,
         image: `${siteUrl}/og-${language.code}.png`,
-        installUrl: appStoreUrl,
-        sameAs: [appStoreUrl, microsoftStoreUrl],
+        installUrl: [appStoreUrl, microsoftStoreUrl, googlePlayUrl],
+        sameAs: [appStoreUrl, microsoftStoreUrl, googlePlayUrl],
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         author: { "@type": "Person", name: "Vlad Mihalachi", url: "https://vmihalachi.com" },
       },

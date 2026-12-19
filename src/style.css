@@ -2564,7 +2564,6 @@ svg .note {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.6em;
 }
 .store-buttons .button.is-alt {
   background: transparent;
@@ -2575,18 +2574,10 @@ svg .note {
   background: var(--pink-soft);
   box-shadow: inset 0 0 0 2px var(--ink);
 }
-.store-icon {
-  flex: none;
-  width: 1.15em;
-  height: 1.15em;
-}
-.store-icon-apple {
-  translate: 0 -0.1em;
-}
 .hero-actions .store-buttons {
   justify-content: flex-start;
 }
-/* A hand-written aside over the buttons, its arrow curling down to the App Store one. */
+/* A hand-written aside pointing at the first store. */
 .platform-note {
   flex-basis: 100%;
   min-width: 0;
@@ -2616,7 +2607,7 @@ svg .note {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-/* The CTA column is narrow: stack the two big buttons at one width. */
+/* Stack the big buttons at one width in the narrow CTA column. */
 .get-action .store-buttons {
   flex-direction: column;
   align-items: stretch;

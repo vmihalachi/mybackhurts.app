@@ -4,9 +4,9 @@
   },
   "meta": {
     "title": "mybackhurts: en liten skrivbordsapp som får dig upp ur stolen",
-    "description": "mybackhurts är en liten app för Mac, Windows, iPhone och iPad som påminner dig om att resa dig var 45:e minut och guidar dig genom två eller tre korta övningar. Den kan räkna dina rep med webbkameran, på enheten. Gratis, inget konto.",
+    "description": "mybackhurts är en liten app för Mac, Windows, iPhone, iPad och Android som påminner dig om att resa dig var 45:e minut och guidar dig genom två eller tre korta övningar. Den kan räkna dina repetitioner med webbkameran, direkt på enheten. Gratis, inget konto.",
     "ogTitle": "mybackhurts: din rygg ringde, den vill ha ett snack",
-    "ogDescription": "En liten app för Mac, Windows, iPhone och iPad som får dig upp ur stolen var 45:e minut. Rep räknas på enheten. Ingen video lämnar din enhet. Gratis, inget konto.",
+    "ogDescription": "En liten app för Mac, Windows, iPhone, iPad och Android som får dig upp ur stolen var 45:e minut. Repetitionerna räknas på enheten. Ingen video lämnar din enhet. Gratis, inget konto.",
     "url": "https://mybackhurts.app/sv/",
     "ogImageAlt": "mybackhurts: ”Din rygg ringde. Den vill ha ett snack.” En hopsjunken streckgubbe vid en laptop säger ”aj.”"
   },
@@ -14,8 +14,8 @@
     "tape": "TA EN PAUS",
     "headline1": "Din rygg ringde.",
     "headline2": "Den vill ha ett snack.",
-    "tagline1": "En liten app för Mac, Windows och iPhone som får dig",
-    "tagline2": "upp ur stolen var 45:e minut.",
+    "tagline1": "Mac, Windows, iPhone, iPad och Android.",
+    "tagline2": "Upp ur stolen var 45:e minut.",
     "footerNote": "rep räknas på enheten. ingen video lämnar din enhet.",
     "noteOw": "aj."
   },
@@ -36,7 +36,7 @@
     "title": "Din rygg ringde.<br />Den vill ha <span class=\"scribble\">ett snack.</span>",
     "lede": "<strong>mybackhurts</strong> bor i din menyrad, i meddelandefältet eller i fickan, puttar på dig var 45:e minut och guidar dig genom några snabba rörelser. Kameran är av tills du ber den räkna dina rep.",
     "secondaryCta": "eller se rörelserna ↓",
-    "platformNote": "nu även på iPhone + iPad! android: snart",
+    "platformNote": "för Mac, Windows, iPhone, iPad och Android!",
     "figureTitle": "En streckgubbe som sitter hopsjunken över en laptop, rätar på sig och sträcker sig, och sedan sjunker ihop igen.",
     "noteOw": "aj.",
     "noteBetter": "bättre."
@@ -216,7 +216,7 @@
     "stampRequests": "ANROP",
     "item1": "Bilder analyseras i minnet och slängs sedan.",
     "item2": "Inga egna nätverksanrop.",
-    "purchases": "Köp går via App Store eller Microsoft Store.",
+    "purchases": "Köp går via App Store, Microsoft Store eller Google Play.",
     "item3": "Din statistik stannar på din enhet, om du inte exporterar en CSV.",
     "verify": "litar du inte på oss? kolla med <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> eller <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
     "itemMarker": "✓"
@@ -261,12 +261,13 @@
   "cta": {
     "title": "Res dig upp.<br /><span>På allvar, nu.</span>",
     "body": "Hämta sedan appen, så att en webbsida slipper tjata på dig.",
-    "platforms": "Mac · iPhone · iPad · Windows · Android snart",
+    "platforms": "Mac · iPhone · iPad · Windows · Android",
     "small": "17 språk"
   },
   "store": {
     "apple": "App Store",
-    "windows": "Microsoft Store"
+    "windows": "Microsoft Store",
+    "google": "Google Play"
   },
   "receipt": {
     "title": "Ditt kvitto",

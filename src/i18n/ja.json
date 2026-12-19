@@ -4,9 +4,9 @@
   },
   "meta": {
     "title": "mybackhurts：イスから立ち上がらせてくれる、小さなデスクアプリ",
-    "description": "mybackhurtsは、Mac・Windows・iPhone・iPadで使える小さなアプリ。45分ごとに立ち上がるよう知らせて、短いエクササイズを2〜3個ガイドします。Webカメラでの回数カウントも、すべて端末の中で。無料、アカウント不要。",
+    "description": "mybackhurtsは、Mac・Windows・iPhone・iPad・Androidで使える小さなアプリです。45分ごとに立ち上がるタイミングをお知らせして、短いエクササイズを2〜3種類ご案内します。Webカメラを使えば、端末内で回数も数えられます。無料で、アカウントも不要です。",
     "ogTitle": "mybackhurts：背中から電話です。話があるそうです",
-    "ogDescription": "45分ごとにイスから立ち上がらせる、Mac・Windows・iPhone・iPad用の小さなアプリ。回数は端末の中でカウント。映像は端末の外に出ません。無料、アカウント不要。",
+    "ogDescription": "Mac・Windows・iPhone・iPad・Androidで使える小さなアプリです。45分ごとにイスから立ち上がるタイミングをお知らせします。回数は端末内で数え、映像は外に送りません。無料で、アカウントも不要です。",
     "url": "https://mybackhurts.app/ja/",
     "ogImageAlt": "mybackhurts：「背中から電話です。話があるそうです。」ノートパソコンの前で机に突っ伏した棒人間が「いてて」と言っています。"
   },
@@ -14,8 +14,8 @@
     "tape": "ひと休み",
     "headline1": "背中から電話です。",
     "headline2": "話があるそうです。",
-    "tagline1": "Mac・Windows・iPhoneの小さなアプリが",
-    "tagline2": "45分ごとにイスから立たせます。",
+    "tagline1": "Mac・Windows・iPhone・iPad・Android対応。",
+    "tagline2": "45分ごとにイスから立ち上がりましょう。",
     "footerNote": "回数は端末の中でカウント。映像は端末の外に出ません。",
     "noteOw": "いてて。"
   },
@@ -36,7 +36,7 @@
     "title": "背中から電話です。<br />ちょっと<span class=\"scribble\">お話</span>があるそうです。",
     "lede": "<strong>mybackhurts</strong>はメニューバーやシステムトレイ、手元の端末に住みついて、45分ごとにそっと声をかけ、ささっとできる動きを案内します。回数を数えてほしいと頼まない限り、カメラはオフのまま。",
     "secondaryCta": "または動きを見る ↓",
-    "platformNote": "iPhone・iPadでも使えるようになりました！Androidは近日公開",
+    "platformNote": "Mac・Windows・iPhone・iPad・Androidで使えます！",
     "figureTitle": "ノートパソコンの前で突っ伏していた棒人間が、起き上がって伸びをして、またぐったりします。",
     "noteOw": "いてて。",
     "noteBetter": "すっきり。"
@@ -216,7 +216,7 @@
     "stampRequests": "通信",
     "item1": "フレームはメモリ内で解析して、すぐに破棄します。",
     "item2": "アプリ自身のネットワーク通信はありません。",
-    "purchases": "購入はApp StoreまたはMicrosoft Storeを通して行われます。",
+    "purchases": "購入はApp Store、Microsoft Store、Google Playのいずれかを通して行われます。",
     "item3": "統計は端末の中だけに。CSVに書き出さない限りは。",
     "verify": "信じられませんか？<a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>、<a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a>、<a href=\"https://www.glasswire.com/\">GlassWire</a>で確かめて​みてください。",
     "itemMarker": "✓"
@@ -261,12 +261,13 @@
   "cta": {
     "title": "立ち上がりましょう。<br /><span>いますぐ、本気で。</span>",
     "body": "それからアプリを入手しましょう。ウェブページにガミガミ言わせないために。",
-    "platforms": "Mac · iPhone · iPad · Windows · Androidは近日公開",
+    "platforms": "Mac · iPhone · iPad · Windows · Android",
     "small": "17言語"
   },
   "store": {
     "apple": "App Store",
-    "windows": "Microsoft Store"
+    "windows": "Microsoft Store",
+    "google": "Google Play"
   },
   "receipt": {
     "title": "レシート",

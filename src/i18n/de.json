@@ -4,9 +4,9 @@
   },
   "meta": {
     "title": "mybackhurts: eine kleine App, die dich vom Stuhl holt",
-    "description": "mybackhurts ist eine winzige App für Mac, Windows, iPhone und iPad. Sie erinnert dich alle 45 Minuten ans Aufstehen und führt dich durch zwei oder drei kurze Übungen. Die Wiederholungen zählt sie auf Wunsch per Webcam, direkt auf dem Gerät. Kostenlos, ohne Konto.",
+    "description": "mybackhurts ist eine winzige App für Mac, Windows, iPhone, iPad und Android. Sie erinnert dich alle 45 Minuten ans Aufstehen und führt dich durch zwei oder drei kurze Übungen. Die Wiederholungen zählt sie auf Wunsch per Webcam, direkt auf dem Gerät. Kostenlos, ohne Konto.",
     "ogTitle": "mybackhurts: Dein Rücken ruft an. Er will ein Wörtchen reden.",
-    "ogDescription": "Eine winzige App für Mac, Windows, iPhone und iPad, die dich alle 45 Minuten vom Stuhl holt. Wiederholungen werden auf dem Gerät gezählt. Kein Video verlässt dein Gerät. Kostenlos, ohne Konto.",
+    "ogDescription": "Eine winzige App für Mac, Windows, iPhone, iPad und Android, die dich alle 45 Minuten vom Stuhl holt. Wiederholungen werden auf dem Gerät gezählt. Kein Video verlässt dein Gerät. Kostenlos, ohne Konto.",
     "url": "https://mybackhurts.app/de/",
     "ogImageAlt": "mybackhurts: „Dein Rücken ruft an. Er will ein Wörtchen reden.“ Ein Strichmännchen hängt krumm über einem Laptop am Schreibtisch und sagt „aua“."
   },
@@ -14,8 +14,8 @@
     "tape": "PAUSE MACHEN",
     "headline1": "Dein Rücken ruft an.",
     "headline2": "Er will ein Wörtchen reden.",
-    "tagline1": "Eine winzige App für Mac, Windows und iPhone, die dich",
-    "tagline2": "alle 45 Minuten vom Stuhl holt.",
+    "tagline1": "Mac, Windows, iPhone, iPad und Android.",
+    "tagline2": "Alle 45 Minuten hoch vom Stuhl.",
     "footerNote": "Wiederholungen auf dem Gerät gezählt. Kein Video verlässt dein Gerät.",
     "noteOw": "aua."
   },
@@ -36,7 +36,7 @@
     "title": "Dein Rücken ruft an.<br />Er will ein <span class=\"scribble\">Wörtchen reden.</span>",
     "lede": "<strong>mybackhurts</strong> wohnt in deiner Menüleiste, im Infobereich oder in der Hosentasche, stupst dich alle 45 Minuten an und zeigt dir ein paar schnelle Übungen. Die Kamera bleibt aus, solange du sie nicht zum Zählen deiner Wiederholungen einschaltest.",
     "secondaryCta": "oder sieh dir die Übungen an ↓",
-    "platformNote": "jetzt auch auf iPhone + iPad! Android: bald",
+    "platformNote": "für Mac, Windows, iPhone, iPad und Android!",
     "figureTitle": "Ein Strichmännchen hängt krumm über einem Laptop, richtet sich auf, dehnt sich und sackt wieder zusammen.",
     "noteOw": "aua.",
     "noteBetter": "besser."
@@ -207,7 +207,7 @@
     "stampRequests": "ANFRAGEN",
     "item1": "Bilder werden im Arbeitsspeicher analysiert und dann verworfen.",
     "item2": "Keine eigenen Netzwerkanfragen.",
-    "purchases": "Käufe laufen über den App Store oder Microsoft Store.",
+    "purchases": "Käufe laufen über den App Store, den Microsoft Store oder Google Play.",
     "item3": "Deine Statistiken bleiben auf deinem Gerät, es sei denn, du exportierst eine CSV-Datei.",
     "verify": "glaubst du uns nicht? prüf's mit <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> oder <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
     "itemMarker": "✓"
@@ -252,12 +252,13 @@
   "cta": {
     "title": "Steh auf.<br /><span>Im Ernst, jetzt.</span>",
     "body": "Dann hol dir die App, damit dich keine Webseite nerven muss.",
-    "platforms": "Mac · iPhone · iPad · Windows · Android bald",
+    "platforms": "Mac · iPhone · iPad · Windows · Android",
     "small": "17 Sprachen"
   },
   "store": {
     "apple": "App Store",
-    "windows": "Microsoft Store"
+    "windows": "Microsoft Store",
+    "google": "Google Play"
   },
   "receipt": {
     "title": "Deine Quittung",

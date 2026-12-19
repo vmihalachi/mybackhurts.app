@@ -4,9 +4,9 @@
   },
   "meta": {
     "title": "mybackhurts: en liten skrivebordsapp som får deg opp av stolen",
-    "description": "mybackhurts er en liten app for Mac, Windows, iPhone og iPad som minner deg på å komme opp av stolen hvert 45. minutt og leder deg gjennom to eller tre korte øvelser. Den kan telle repsene dine med webkameraet, på enheten. Gratis, ingen konto.",
+    "description": "mybackhurts er en liten app for Mac, Windows, iPhone, iPad og Android som minner deg på å komme opp av stolen hvert 45. minutt og leder deg gjennom to eller tre korte øvelser. Den kan telle repsene dine med webkameraet, rett på enheten. Gratis, ingen konto.",
     "ogTitle": "mybackhurts: ryggen din ringte, den vil ha en prat",
-    "ogDescription": "En liten app for Mac, Windows, iPhone og iPad som får deg opp av stolen hvert 45. minutt. Reps telles på enheten. Ingen video forlater enheten din. Gratis, ingen konto.",
+    "ogDescription": "En liten app for Mac, Windows, iPhone, iPad og Android som får deg opp av stolen hvert 45. minutt. Reps telles på enheten. Ingen video forlater enheten din. Gratis, ingen konto.",
     "url": "https://mybackhurts.app/nb/",
     "ogImageAlt": "mybackhurts: «Ryggen din ringte. Den vil ha en prat.» En strekfigur som henger over en bærbar PC ved et skrivebord sier «au.»"
   },
@@ -14,8 +14,8 @@
     "tape": "TA EN PAUSE",
     "headline1": "Ryggen din ringte.",
     "headline2": "Den vil ha en prat.",
-    "tagline1": "En liten app for Mac, Windows og iPhone som får deg",
-    "tagline2": "opp av stolen hvert 45. minutt.",
+    "tagline1": "Mac, Windows, iPhone, iPad og Android.",
+    "tagline2": "Opp av stolen hvert 45. minutt.",
     "footerNote": "reps telt på enheten. ingen video forlater enheten din.",
     "noteOw": "au."
   },
@@ -36,7 +36,7 @@
     "title": "Ryggen din ringte.<br />Den vil ha <span class=\"scribble\">en prat.</span>",
     "lede": "<strong>mybackhurts</strong> holder til i menylinjen, i varslingsområdet eller i lomma, gir deg et dytt hvert 45. minutt og tar deg gjennom noen raske øvelser. Kameraet holder seg av til du ber det telle repsene dine.",
     "secondaryCta": "eller se øvelsene ↓",
-    "platformNote": "nå også på iPhone + iPad! Android: snart",
+    "platformNote": "for Mac, Windows, iPhone, iPad og Android!",
     "figureTitle": "En strekfigur som henger over en bærbar PC, retter seg opp og strekker seg, og så synker sammen igjen.",
     "noteOw": "au.",
     "noteBetter": "bedre."
@@ -216,7 +216,7 @@
     "stampRequests": "FORESPØRSLER",
     "item1": "Bildene analyseres i minnet, og kastes så.",
     "item2": "Ingen egne nettverks­forespørsler.",
-    "purchases": "Kjøp går via App Store eller Microsoft Store.",
+    "purchases": "Kjøp går via App Store, Microsoft Store eller Google Play.",
     "item3": "Statistikken din blir på enheten din, med mindre du eksporterer en CSV-fil.",
     "verify": "tror du ikke på oss? sjekk med <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> eller <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
     "itemMarker": "✓"
@@ -261,12 +261,13 @@
   "cta": {
     "title": "Reis deg.<br /><span>Seriøst, nå.</span>",
     "body": "Og last ned appen, så slipper en nettside å mase på deg.",
-    "platforms": "Mac · iPhone · iPad · Windows · Android snart",
+    "platforms": "Mac · iPhone · iPad · Windows · Android",
     "small": "17 språk"
   },
   "store": {
     "apple": "App Store",
-    "windows": "Microsoft Store"
+    "windows": "Microsoft Store",
+    "google": "Google Play"
   },
   "receipt": {
     "title": "Kvitteringen din",

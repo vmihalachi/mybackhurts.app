@@ -4,9 +4,9 @@
   },
   "meta": {
     "title": "mybackhurts: una app diminuta que te levanta de la silla",
-    "description": "mybackhurts es una app diminuta para Mac, Windows, iPhone y iPad que te recuerda levantarte cada 45 minutos y te guía por dos o tres ejercicios breves. Puede contar tus repeticiones con la webcam, en el dispositivo. Gratis y sin cuenta.",
+    "description": "mybackhurts es una app diminuta para Mac, Windows, iPhone, iPad y Android que te recuerda levantarte cada 45 minutos y te guía por dos o tres ejercicios breves. Puede contar tus repeticiones con la webcam en tu propio dispositivo. Gratis y sin cuenta.",
     "ogTitle": "mybackhurts: tu espalda llamó, quiere hablar contigo",
-    "ogDescription": "Una app diminuta para Mac, Windows, iPhone y iPad que te saca de la silla cada 45 minutos. Repeticiones contadas en el dispositivo. Ningún vídeo sale de tu dispositivo. Gratis y sin cuenta.",
+    "ogDescription": "Una app diminuta para Mac, Windows, iPhone, iPad y Android que te saca de la silla cada 45 minutos. Cuenta las repeticiones en tu dispositivo. Ningún vídeo sale de tu dispositivo. Gratis y sin cuenta.",
     "url": "https://mybackhurts.app/es/",
     "ogImageAlt": "mybackhurts: “Tu espalda llamó. Quiere hablar contigo.” Una figura de palitos encorvada sobre un portátil en un escritorio dice “ay”."
   },
@@ -14,8 +14,8 @@
     "tape": "HAZ UNA PAUSA",
     "headline1": "Tu espalda llamó.",
     "headline2": "Quiere hablar.",
-    "tagline1": "Una app diminuta para Mac, Windows e iPhone",
-    "tagline2": "que te levanta cada 45 minutos.",
+    "tagline1": "Mac, Windows, iPhone, iPad y Android.",
+    "tagline2": "Levántate de la silla cada 45 minutos.",
     "footerNote": "reps contadas en el dispositivo. ningún vídeo sale de tu dispositivo.",
     "noteOw": "ay."
   },
@@ -36,7 +36,7 @@
     "title": "Tu espalda llamó.<br />Quiere <span class=\"scribble\">hablar.</span>",
     "lede": "<strong>mybackhurts</strong> vive en la barra de menús, en la bandeja del sistema o en tu bolsillo, te da un toque cada 45 minutos y te guía por unos cuantos movimientos rápidos. La cámara se queda apagada a menos que le pidas que cuente tus repeticiones.",
     "secondaryCta": "o mira los ejercicios ↓",
-    "platformNote": "ahora también en iPhone y iPad. android: pronto",
+    "platformNote": "¡para Mac, Windows, iPhone, iPad y Android!",
     "figureTitle": "Una figura de palitos encorvada sobre un portátil, que se endereza y se estira, y luego se encorva otra vez.",
     "noteOw": "ay.",
     "noteBetter": "mejor."
@@ -207,7 +207,7 @@
     "stampRequests": "DE RED",
     "item1": "Los fotogramas se analizan en memoria y luego se descartan.",
     "item2": "Ninguna solicitud de red propia.",
-    "purchases": "Las compras se hacen a través del App Store o de Microsoft Store.",
+    "purchases": "Las compras se hacen a través del App Store, de Microsoft Store o de Google Play.",
     "item3": "Tus estadísticas se quedan en tu dispositivo, salvo que exportes un CSV.",
     "verify": "¿no te fías? compruébalo con <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> o <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
     "itemMarker": "✓"
@@ -252,12 +252,13 @@
   "cta": {
     "title": "Levántate.<br /><span>En serio, ahora.</span>",
     "body": "Luego descarga la app, para que no tenga que insistirte una página web.",
-    "platforms": "Mac · iPhone · iPad · Windows · Android pronto",
+    "platforms": "Mac · iPhone · iPad · Windows · Android",
     "small": "17 idiomas"
   },
   "store": {
     "apple": "App Store",
-    "windows": "Microsoft Store"
+    "windows": "Microsoft Store",
+    "google": "Google Play"
   },
   "receipt": {
     "title": "Tu ticket",

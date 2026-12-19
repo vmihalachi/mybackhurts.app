@@ -1,6 +1,6 @@
 # mybackhurts.app
 
-The landing page of [mybackhurts](https://mybackhurts.app), an app for Mac, Windows, iPhone and iPad that reminds
+The landing page of [mybackhurts](https://mybackhurts.app), an app for Mac, Windows, iPhone, iPad and Android that reminds
 you to stand up and move, and can count your reps from the webcam without anything leaving your device.
 
 The app itself lives in a private repository; this page is open source. It's plain HTML, CSS and a little

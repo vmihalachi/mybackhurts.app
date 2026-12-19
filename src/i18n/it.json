@@ -4,9 +4,9 @@
   },
   "meta": {
     "title": "mybackhurts: l'app che ti stacca dalla sedia",
-    "description": "mybackhurts è una piccola app per Mac, Windows, iPhone e iPad che ti ricorda di alzarti ogni 45 minuti e ti guida in due o tre esercizi brevi. Conta le ripetizioni con la webcam, tutto sul dispositivo. Gratis, senza account.",
+    "description": "mybackhurts è una piccola app per Mac, Windows, iPhone, iPad e Android che ti ricorda di alzarti ogni 45 minuti e ti guida in due o tre esercizi brevi. Può contare le ripetizioni con la webcam, direttamente sul dispositivo. Gratis, senza account.",
     "ogTitle": "mybackhurts: la tua schiena vuole fare due parole",
-    "ogDescription": "Una piccola app per Mac, Windows, iPhone e iPad che ti stacca dalla sedia ogni 45 minuti. Ripetizioni contate sul dispositivo. Nessun video esce dal dispositivo. Gratis, senza account.",
+    "ogDescription": "Una piccola app per Mac, Windows, iPhone, iPad e Android che ti stacca dalla sedia ogni 45 minuti. Ripetizioni contate sul dispositivo. Nessun video esce dal dispositivo. Gratis, senza account.",
     "url": "https://mybackhurts.app/it/",
     "ogImageAlt": "mybackhurts: “La tua schiena vuole parlarti.” Un omino stilizzato curvo su un portatile alla scrivania dice “ahia.”"
   },
@@ -14,8 +14,8 @@
     "tape": "FAI UNA PAUSA",
     "headline1": "La tua schiena",
     "headline2": "vuole parlarti.",
-    "tagline1": "Una piccola app per Mac, Windows e iPhone che ti stacca",
-    "tagline2": "dalla sedia ogni 45 minuti.",
+    "tagline1": "Mac, Windows, iPhone, iPad e Android.",
+    "tagline2": "Su dalla sedia ogni 45 minuti.",
     "footerNote": "ripetizioni contate sul dispositivo. nessun video esce dal dispositivo.",
     "noteOw": "ahia."
   },
@@ -36,7 +36,7 @@
     "title": "La tua schiena chiama.<br />Vuole <span class=\"scribble\">parlarti.</span>",
     "lede": "<strong>mybackhurts</strong> vive nella barra dei menu, nell'area di notifica o in tasca, ti dà un colpetto ogni 45 minuti e ti guida in qualche esercizio veloce. La webcam resta spenta finché non le chiedi di contare le ripetizioni.",
     "secondaryCta": "oppure guarda le mosse ↓",
-    "platformNote": "ora anche su iPhone + iPad! Android: presto",
+    "platformNote": "su Mac, Windows, iPhone, iPad e Android!",
     "figureTitle": "Un omino stilizzato curvo su un portatile: si raddrizza, si stiracchia e poi si accascia di nuovo.",
     "noteOw": "ahia.",
     "noteBetter": "meglio."
@@ -207,7 +207,7 @@
     "stampRequests": "DI RETE",
     "item1": "I fotogrammi vengono analizzati in memoria e poi buttati via.",
     "item2": "Nessuna richiesta di rete propria.",
-    "purchases": "Gli acquisti li gestisce l’App Store o il Microsoft Store.",
+    "purchases": "Gli acquisti passano per l’App Store, il Microsoft Store o Google Play.",
     "item3": "Le tue statistiche restano sul dispositivo, a meno che tu non esporti un CSV.",
     "verify": "non ti fidi? controlla con <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> o <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
     "itemMarker": "✓"
@@ -252,12 +252,13 @@
   "cta": {
     "title": "Alzati.<br /><span>Sì, adesso.</span>",
     "body": "Poi prendi l'app, così non deve ricordartelo una pagina web.",
-    "platforms": "Mac · iPhone · iPad · Windows · Android in arrivo",
+    "platforms": "Mac · iPhone · iPad · Windows · Android",
     "small": "17 lingue"
   },
   "store": {
     "apple": "App Store",
-    "windows": "Microsoft Store"
+    "windows": "Microsoft Store",
+    "google": "Google Play"
   },
   "receipt": {
     "title": "Il tuo scontrino",
