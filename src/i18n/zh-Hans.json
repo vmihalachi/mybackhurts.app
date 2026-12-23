@@ -143,8 +143,8 @@
     "hipFlexor": {
       "name": "站姿髋屈肌拉伸",
       "counter": "秒 · <span>左侧</span>",
-      "figureTitle": "一个火柴人扶着桌子，一只脚向后迈，骨盆内收。",
-      "description": "扶住桌子，一只脚后撤，骨盆内收。每侧 20 秒。"
+      "figureTitle": "一个火柴人扶着桌子，一只脚向后迈，收着髋。",
+      "description": "扶住桌子，一只脚后撤，收髋。每侧 20 秒。"
     },
     "figureFour": {
       "name": "坐姿4字拉伸",
@@ -198,14 +198,14 @@
   },
   "modes": {
     "title": "自己数次数，或让摄像头来数。",
-    "simpleLabel": "简易 · 默认",
-    "spaceKey": "空格键",
+    "simpleLabel": "简易模式 · 默认",
+    "spaceKey": "空格",
     "simpleTitle": "你来数，它来计时。",
     "simpleBody": "一个计时器和一个 <b>+1 次</b> 按钮（或空格键）。摄像头永远不会打开。",
-    "webcamLabel": "摄像头 · 需主动开启",
+    "webcamLabel": "摄像头模式 · 手动开启",
     "hint": "再往后退一点",
     "webcamTitle": "计数交给摄像头。",
-    "webcamBody": "本机上的姿态模型追踪你的关节，为次数和保持计数，并给出动作提示。",
+    "webcamBody": "本机上的姿态模型追踪你的关节，帮你数次数、计时长，并给出动作提示。",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -249,11 +249,11 @@
   "faq": {
     "title": "大家<br />常问的问题。",
     "scheduleQuestion": "周日晚上 11 点它会打扰我吗？",
-    "scheduleAnswer": "只有你说那时要工作才会。时段、日期和间隔都由你定。",
+    "scheduleAnswer": "只有你说那时要工作才会。时段、星期几和间隔都由你定。",
     "countingQuestion": "次数统计准不准？",
     "countingAnswer": "还不错，但不是魔法。光线和摄像头位置都有影响，提踵常常会退回到计时器。如果摄像头把你跟丢了，点一下就能自己计数。",
     "officeQuestion": "我在开放式办公室，会显得很奇怪吗？",
-    "officeAnswer": "稍微有一点。把姿势设为坐姿，每次休息都能在椅子上完成。",
+    "officeAnswer": "稍微有一点。把姿势设为“坐姿”，每次休息都能在椅子上完成。",
     "callQuestion": "它怎么知道我在通话？",
     "callAnswer": "它会检查是否有其他应用正在使用你的摄像头或麦克风，或处于全屏状态。它自己从不会打开这两者，所以也从不请求权限。",
     "marker": "+"
@@ -305,7 +305,7 @@
   "notFound": {
     "metaTitle": "找不到页面 · mybackhurts",
     "title": "这个页面<br />闪到腰了。",
-    "body": "这里什么都没有。站起来，伸个懒腰，然后回到首页。",
+    "body": "这里什么都没有。站起来，伸个懒腰，然后回到起点。",
     "home": "回到起点"
   },
   "poster": {

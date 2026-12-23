@@ -75,7 +75,7 @@
     "help": "Help",
     "settings": "Instellingen…",
     "quit": "Stop",
-    "note": "woont hier boven. geen Dock-icoon."
+    "note": "woont hierboven. geen Dock-icoon."
   },
   "moves": {
     "title": "Oefeningen die je naast je bureau kunt doen.",
@@ -174,8 +174,8 @@
     "hipFlexor": {
       "name": "Staande heupbuigerstretch",
       "counter": "s <span>links</span>",
-      "figureTitle": "Een stokfiguurtje dat zich aan het bureau vasthoudt, één voet naar achteren, bekken gekanteld.",
-      "description": "Houd je bureau vast, zet één voet naar achteren, kantel je bekken. 20 seconden per kant."
+      "figureTitle": "Een stokfiguurtje dat zich aan het bureau vasthoudt, één voet naar achteren, bekken naar achteren gekanteld.",
+      "description": "Houd je aan het bureau vast, zet één voet naar achteren, kantel je bekken naar achteren. 20 seconden per kant."
     },
     "figureFour": {
       "name": "Zittende figuur-4-stretch",
@@ -187,7 +187,7 @@
       "name": "Kin intrekken",
       "counter": "/ 40 s",
       "figureTitle": "Een stokfiguurtje op een kruk dat zijn hoofd recht naar achteren schuift.",
-      "description": "Schuif je kin recht naar achteren, blik recht vooruit. Ja, een onderkin."
+      "description": "Schuif je kin recht naar achteren, blik recht vooruit. Ja, een dubbele kin."
     },
     "wristCircles": {
       "name": "Polscirkels",
@@ -270,7 +270,7 @@
     "google": "Google Play"
   },
   "receipt": {
-    "title": "Jouw bon",
+    "title": "Je bon",
     "reminders": "Herinneringen",
     "moves": "De kernoefeningen",
     "webcam": "Tellen met de webcam",

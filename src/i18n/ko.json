@@ -8,7 +8,7 @@
     "ogTitle": "mybackhurts: 허리가 전화했어요, 할 말이 있대요",
     "ogDescription": "Mac, Windows, iPhone, iPad, Android에서 45분마다 의자에서 일어날 때를 알려 주는 작은 앱이에요. 횟수는 기기에서 바로 세어 줘요. 영상은 기기 밖으로 나가지 않아요. 무료이고 계정도 필요 없어요.",
     "url": "https://mybackhurts.app/ko/",
-    "ogImageAlt": "mybackhurts: “허리가 전화했어요. 할 말이 있대요.” 책상 위 노트북에 푹 엎드린 막대 인간이 “아야.”라고 말해요."
+    "ogImageAlt": "mybackhurts: “허리가 전화했어요. 할 말이 있대요.” 책상 위 노트북에 푹 엎드린 막대 인간이 “아야”라고 말해요."
   },
   "og": {
     "tape": "휴식 시간",
@@ -39,7 +39,7 @@
     "platformNote": "Mac, Windows, iPhone, iPad, Android에서 만나요!",
     "figureTitle": "노트북에 푹 엎드려 있다가 몸을 일으켜 스트레칭하고, 다시 엎드리는 막대 인간.",
     "noteOw": "아야.",
-    "noteBetter": "개운해."
+    "noteBetter": "개운해요."
   },
   "tapeStrip": "일어나기 ✶ 어깨 돌리기 ✶ 턱 힘 풀기 ✶ 물 마시기 ✶ 먼 곳 바라보기 ✶ 일어나기 ✶ 어깨 돌리기 ✶ 턱 힘 풀기 ✶ 물 마시기 ✶ 먼 곳 바라보기 ✶",
   "preview": {
@@ -102,7 +102,7 @@
       "name": "앉아서 종아리 들기",
       "counter": "/ 45초",
       "figureTitle": "스툴에 앉아 발뒤꿈치를 들어 올리는 막대 인간.",
-      "description": "의자에서 일어나지 않고 발뒤꿈치를 올렸다 내렸다."
+      "description": "의자에서 일어나지 않고 발뒤꿈치를 올렸다 내리세요."
     },
     "march": {
       "name": "서서 행진하기",
@@ -174,7 +174,7 @@
     "hipFlexor": {
       "name": "서서 엉덩이 앞쪽 스트레칭",
       "counter": "초 <span>왼쪽</span>",
-      "figureTitle": "책상을 잡고 한 발을 뒤로 빼 골반을 만 막대 인간.",
+      "figureTitle": "책상을 잡고 한 발을 뒤로 빼고 골반을 만 막대 인간.",
       "description": "책상을 잡고 한 발을 뒤로 빼고 골반을 말아요. 한쪽당 20초."
     },
     "figureFour": {
@@ -197,7 +197,7 @@
     }
   },
   "modes": {
-    "title": "직접 세거나, 카메라가 세게 하거나.",
+    "title": "직접 세거나, 카메라가 세어 주게 하거나.",
     "simpleLabel": "간단 · 기본값",
     "spaceKey": "스페이스",
     "simpleTitle": "횟수는 직접, 시간은 앱이.",
@@ -217,7 +217,7 @@
     "item1": "프레임은 메모리에서 분석한 뒤 바로 버려요.",
     "item2": "앱이 직접 보내는 네트워크 요청은 없어요.",
     "purchases": "구입은 App Store, Microsoft Store 또는 Google Play를 통해 이루어져요.",
-    "item3": "CSV로 내보내지 않는 한 통계는 내 기기에만 있어요.",
+    "item3": "CSV로 내보내지 않는 한 통계는 기기에만 있어요.",
     "verify": "못 믿겠다고요? <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a>, <a href=\"https://www.glasswire.com/\">GlassWire</a>로 직접 확인해 보세요.",
     "itemMarker": "✓"
   },
@@ -238,7 +238,7 @@
     "suggestion": "오후 3시 알림은 대부분 건너뛰네요. 그 시간대는 일시 중지할까요?",
     "suggestionApply": "적용",
     "streak": "5일 연속",
-    "freeze": "하루 빠졌나요? 일주일에 한 번은 봐줘요.",
+    "freeze": "하루 빠졌나요? 연속 기록 보호권은 일주일에 한 번이에요.",
     "stickersLabel": "꾸준히 해서 받는 스티커",
     "stickers": {
       "firstBreak": "첫 휴식",
@@ -247,7 +247,7 @@
     }
   },
   "faq": {
-    "title": "자주 받는<br />질문들.",
+    "title": "자주 묻는<br />질문들.",
     "scheduleQuestion": "일요일 밤 11시에도 귀찮게 하나요?",
     "scheduleAnswer": "그 시간에 일한다고 설정했을 때만요. 시간, 요일, 간격은 직접 정해요.",
     "countingQuestion": "횟수는 얼마나 잘 세나요?",
@@ -255,7 +255,7 @@
     "officeQuestion": "오픈 오피스인데, 이상해 보이지 않을까요?",
     "officeAnswer": "조금요. 자세를 '앉아서'로 설정하면 모든 휴식을 의자에서 할 수 있어요.",
     "callQuestion": "통화 중인 걸 어떻게 아나요?",
-    "callAnswer": "다른 앱이 카메라나 마이크를 쓰고 있는지, 또는 전체 화면인지 확인해요. 카메라나 마이크를 직접 켜지는 않아서 권한을 요청하지도 않아요.",
+    "callAnswer": "다른 앱이 카메라나 마이크를 쓰고 있는지, 또는 전체 화면인지 확인해요. 카메라나 마이크를 직접 켜지 않아서 권한을 요청하지도 않아요.",
     "marker": "+"
   },
   "cta": {

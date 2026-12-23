@@ -59,7 +59,7 @@
     "panel3Body": "Valgt for deg. Bytt ut de du ikke liker.",
     "panel4Aside": "eller…",
     "panel4Doodle": "brb",
-    "panel4Title": "Gått bort? Det teller.",
+    "panel4Title": "Gikk du fra pulten? Det teller.",
     "panel4Body": "5 minutter borte fra tastaturet teller som en pause."
   },
   "menu": {
@@ -215,7 +215,7 @@
     "stampNetwork": "NETTVERK",
     "stampRequests": "FORESPØRSLER",
     "item1": "Bildene analyseres i minnet, og kastes så.",
-    "item2": "Ingen egne nettverks­forespørsler.",
+    "item2": "Ingen egne nettverksforespørsler.",
     "purchases": "Kjøp går via App Store, Microsoft Store eller Google Play.",
     "item3": "Statistikken din blir på enheten din, med mindre du eksporterer en CSV-fil.",
     "verify": "tror du ikke på oss? sjekk med <a href=\"https://objective-see.org/products/lulu.html\">LuLu</a>, <a href=\"https://www.obdev.at/products/littlesnitch/\">Little Snitch</a> eller <a href=\"https://www.glasswire.com/\">GlassWire</a>.",
@@ -250,7 +250,7 @@
     "title": "Ting folk<br />pleier å spørre om.",
     "scheduleQuestion": "Kommer den til å plage meg klokken 23 en søndag?",
     "scheduleAnswer": "Bare hvis du sier at du jobber da. Du velger timer, dager og intervall.",
-    "countingQuestion": "Hvor god er repetellingen?",
+    "countingQuestion": "Hvor god er tellingen av reps?",
     "countingAnswer": "Grei, ikke magi. Lys og kameraplassering spiller en rolle, og tåhev faller ofte tilbake til en timer. Hvis kameraet mister deg, kan du telle selv med ett klikk.",
     "officeQuestion": "Jeg sitter i åpent kontorlandskap. Ser jeg rar ut?",
     "officeAnswer": "Litt. Sett holdning til Sittende, så fungerer hver pause fra stolen din.",

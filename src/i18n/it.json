@@ -8,12 +8,12 @@
     "ogTitle": "mybackhurts: la tua schiena vuole fare due parole",
     "ogDescription": "Una piccola app per Mac, Windows, iPhone, iPad e Android che ti stacca dalla sedia ogni 45 minuti. Ripetizioni contate sul dispositivo. Nessun video esce dal dispositivo. Gratis, senza account.",
     "url": "https://mybackhurts.app/it/",
-    "ogImageAlt": "mybackhurts: “La tua schiena vuole parlarti.” Un omino stilizzato curvo su un portatile alla scrivania dice “ahia.”"
+    "ogImageAlt": "mybackhurts: “La tua schiena chiama. Vuole parlarti.” Un omino stilizzato curvo su un portatile alla scrivania dice “ahia.”"
   },
   "og": {
     "tape": "FAI UNA PAUSA",
-    "headline1": "La tua schiena",
-    "headline2": "vuole parlarti.",
+    "headline1": "La tua schiena chiama.",
+    "headline2": "Vuole parlarti.",
     "tagline1": "Mac, Windows, iPhone, iPad e Android.",
     "tagline2": "Su dalla sedia ogni 45 minuti.",
     "footerNote": "ripetizioni contate sul dispositivo. nessun video esce dal dispositivo.",
@@ -34,7 +34,7 @@
   },
   "hero": {
     "title": "La tua schiena chiama.<br />Vuole <span class=\"scribble\">parlarti.</span>",
-    "lede": "<strong>mybackhurts</strong> vive nella barra dei menu, nell'area di notifica o in tasca, ti dà un colpetto ogni 45 minuti e ti guida in qualche esercizio veloce. La webcam resta spenta finché non le chiedi di contare le ripetizioni.",
+    "lede": "<strong>mybackhurts</strong> vive nella barra dei menu, nell'area di notifica o in tasca, ti dà un colpetto ogni 45 minuti e ti guida in qualche esercizio veloce. La fotocamera resta spenta finché non le chiedi di contare le ripetizioni.",
     "secondaryCta": "oppure guarda le mosse ↓",
     "platformNote": "su Mac, Windows, iPhone, iPad e Android!",
     "figureTitle": "Un omino stilizzato curvo su un portatile: si raddrizza, si stiracchia e poi si accascia di nuovo.",
@@ -133,19 +133,19 @@
     },
     "hipFlexor": {
       "name": "Allungamento dei flessori dell'anca in piedi",
-      "counter": "s <span>sinistra</span>",
+      "counter": "s <span>a sinistra</span>",
       "figureTitle": "Un omino stilizzato che si tiene alla scrivania, un piede indietro e il bacino retroverso.",
       "description": "Tieniti alla scrivania, porta un piede indietro, retroverti il bacino. 20 secondi per lato."
     },
     "figureFour": {
       "name": "Allungamento a figura di quattro da seduto",
-      "counter": "s <span>sinistra</span>",
+      "counter": "s <span>a sinistra</span>",
       "figureTitle": "Un omino stilizzato su uno sgabello con una caviglia appoggiata sull'altro ginocchio.",
       "description": "Caviglia sull'altro ginocchio, schiena dritta, inclinati un po' in avanti. 20 secondi per lato."
     },
     "neck": {
       "name": "Stretching laterale del collo",
-      "counter": "s <span>sinistra</span>",
+      "counter": "s <span>a sinistra</span>",
       "figureTitle": "Un omino stilizzato inclina la testa per uno stretching laterale del collo.",
       "description": "Orecchio verso la spalla, 15 secondi per lato."
     },
@@ -157,7 +157,7 @@
     },
     "wrist": {
       "name": "Stretching di polsi e avambracci",
-      "counter": "s <span>sinistra</span>",
+      "counter": "s <span>a sinistra</span>",
       "figureTitle": "Una figura stilizzata che allunga un braccio e tira delicatamente indietro le dita.",
       "description": "Braccio in fuori, dita in su, tirale piano indietro con l'altra mano. 15 secondi per lato."
     },
@@ -196,7 +196,7 @@
     "webcamLabel": "Webcam · se vuoi",
     "hint": "fai un passo indietro",
     "webcamTitle": "Le ripetizioni le conta la fotocamera.",
-    "webcamBody": "Un modello di posa che gira sul dispositivo segue le articolazioni per contare ripetizioni e tenute, con suggerimenti sulla forma.",
+    "webcamBody": "Un modello di posa che gira sul dispositivo segue le articolazioni per contare ripetizioni e tenute, con suggerimenti sull'esecuzione.",
     "keycapPop": "+1"
   },
   "privacy": {
@@ -240,13 +240,13 @@
   "faq": {
     "title": "Cose che chiedono<br />di solito.",
     "scheduleQuestion": "Mi disturberà alle 23 di domenica?",
-    "scheduleAnswer": "Solo se gli dici che lavori a quell'ora. Scegli tu orari, giorni e intervallo.",
+    "scheduleAnswer": "Solo se le dici che lavori a quell'ora. Scegli tu orari, giorni e intervallo.",
     "countingQuestion": "Quanto è preciso il conteggio delle ripetizioni?",
-    "countingAnswer": "Abbastanza, non è magia. Luci e posizione della fotocamera contano, e i sollevamenti sui polpacci spesso passano a timer. Se la fotocamera ti perde, con un clic conti tu.",
+    "countingAnswer": "Abbastanza, non è magia. Luci e posizione della fotocamera contano, e i sollevamenti sui polpacci spesso passano al timer. Se la fotocamera ti perde, con un clic conti tu.",
     "officeQuestion": "Lavoro in open space. Mi guarderanno strano?",
     "officeAnswer": "Un po'. Imposta la postura su Seduto e ogni pausa si fa dalla sedia.",
     "callQuestion": "Come fa a sapere che sono in una chiamata?",
-    "callAnswer": "Controlla se un'altra app sta usando la webcam o il microfono, o è a schermo intero. Non li apre mai, quindi non ti chiede mai il permesso.",
+    "callAnswer": "Controlla se un'altra app sta usando la fotocamera o il microfono, o è a schermo intero. Non li apre mai, quindi non ti chiede mai il permesso.",
     "marker": "+"
   },
   "cta": {
@@ -322,8 +322,8 @@
       "systemTitle": "Tema: sistema"
     },
     "holdSides": {
-      "left": "sinistra",
-      "right": "destra"
+      "left": "a sinistra",
+      "right": "a destra"
     }
   },
   "preview": {

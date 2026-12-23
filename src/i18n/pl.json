@@ -239,7 +239,7 @@
     "suggestionApply": "Zastosuj",
     "streak": "5 dni z rzędu",
     "freeze": "przegapiony dzień? jedno zamrożenie na tydzień.",
-    "stickersLabel": "Naklejki za regularność",
+    "stickersLabel": "Naklejki za pojawianie się",
     "stickers": {
       "firstBreak": "Pierwsza przerwa",
       "weekStreak": "Tydzień z rzędu",
@@ -247,7 +247,7 @@
     }
   },
   "faq": {
-    "title": "Najczęściej<br />zadawane pytania.",
+    "title": "Rzeczy, o które ludzie<br />zwykle pytają.",
     "scheduleQuestion": "Czy będzie mnie męczyć o 23 w niedzielę?",
     "scheduleAnswer": "Tylko jeśli powiesz, że wtedy pracujesz. To ty wybierasz godziny, dni i odstęp.",
     "countingQuestion": "Jak dobre jest zliczanie powtórzeń?",
