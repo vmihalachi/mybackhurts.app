@@ -6,9 +6,9 @@
     "title": "mybackhurts: o mică aplicație de birou care te ridică de pe scaun",
     "description": "mybackhurts este o mică aplicație pentru Mac, Windows, iPhone, iPad și Android care îți amintește la fiecare 45 de minute să te ridici și te ghidează prin două sau trei exerciții scurte. Poate număra repetările cu camera web, direct pe dispozitiv. Gratuită, fără cont.",
     "ogTitle": "mybackhurts: te-a sunat spatele, vrea să-ți spună ceva",
-    "ogDescription": "O mică aplicație pentru Mac, Windows, iPhone, iPad și Android care te ridică de pe scaun la fiecare 45 de minute. Numără repetările pe dispozitiv, fără să trimită imaginile în altă parte. Gratuită, fără cont.",
+    "ogDescription": "O mică aplicație pentru Mac, Windows, iPhone, iPad și Android care te ridică de pe scaun la fiecare 45 de minute. Repetări numărate pe dispozitiv. Niciun video nu pleacă de pe dispozitiv. Gratuită, fără cont.",
     "url": "https://mybackhurts.app/ro/",
-    "ogImageAlt": "mybackhurts: „Te-a sunat spatele. Vrea să-ți spună ceva.” O siluetă aplecată peste un laptop, la birou, spune „au.”"
+    "ogImageAlt": "mybackhurts: „Te-a sunat spatele. Vrea să-ți spună ceva.” Un omuleț aplecat peste un laptop, la birou, spune „au.”"
   },
   "og": {
     "tape": "IA O PAUZĂ",
@@ -34,14 +34,23 @@
   },
   "hero": {
     "title": "Te-a sunat spatele.<br />Vrea să-ți spună <span class=\"scribble\">ceva.</span>",
-    "lede": "<strong>mybackhurts</strong> stă în bara de meniu, în zona de notificare sau direct în buzunarul tău, îți dă semn la fiecare 45 de minute și te ghidează prin câteva mișcări rapide. Camera rămâne oprită până îi ceri tu să numere repetările.",
+    "lede": "<strong>mybackhurts</strong> stă în bara de meniu, în zona de notificare sau direct în buzunarul tău, îți dă semn la fiecare 45 de minute și te ghidează prin câteva mișcări rapide. Camera rămâne oprită dacă nu îi ceri tu să-ți numere repetările.",
     "secondaryCta": "sau vezi mișcările ↓",
     "platformNote": "pe Mac, Windows, iPhone, iPad și Android!",
-    "figureTitle": "O siluetă aplecată peste un laptop, care se îndreaptă, se întinde, apoi se lasă iar în jos.",
+    "figureTitle": "Un omuleț aplecat peste un laptop, care se îndreaptă, se întinde, apoi se lasă iar în jos.",
     "noteOw": "au.",
     "noteBetter": "mai bine."
   },
-  "tapeStrip": "ridică-te ✶ rotește umerii ✶ relaxează maxilarul ✶ bea niște apă ✶ uită-te la ceva îndepărtat ✶ ridică-te ✶ rotește umerii ✶ relaxează maxilarul ✶ bea niște apă ✶ uită-te la ceva îndepărtat ✶",
+  "tapeStrip": "ridică-te ✶ rotește-ți umerii ✶ descleștează-ți maxilarul ✶ bea niște apă ✶ uită-te la ceva îndepărtat ✶ ridică-te ✶ rotește-ți umerii ✶ descleștează-ți maxilarul ✶ bea niște apă ✶ uită-te la ceva îndepărtat ✶",
+  "preview": {
+    "title": "Revin. Mă mișc puțin.",
+    "note": "Implicit e liniște. Pune muzică dacă ai chef.",
+    "label": "Un omuleț desenat ia o scurtă pauză de la treabă. Aplicația numără trei genuflexiuni la scaun, apoi omulețul se întoarce la lucru.",
+    "play": "Redă video",
+    "pause": "Pauză video",
+    "soundOff": "Sunet oprit",
+    "soundOn": "Sunet pornit"
+  },
   "how": {
     "title": "Toată rutina,<br />în trei panouri.",
     "panel1Title": "La fiecare 45 de minute",
@@ -80,13 +89,13 @@
     "squat": {
       "name": "Genuflexiune la scaun",
       "counter": "/ 10 repetări",
-      "figureTitle": "O siluetă face o genuflexiune la scaun.",
+      "figureTitle": "Un omuleț face o genuflexiune la scaun.",
       "description": "Împinge șoldurile înapoi spre scaun, ridică-te drept."
     },
     "calf": {
       "name": "Ridicări pe vârfuri",
       "counter": "/ 15 repetări",
-      "figureTitle": "O siluetă se ridică pe vârfuri pentru gambe.",
+      "figureTitle": "Un omuleț se ridică pe vârfuri pentru gambe.",
       "description": "Ridică-te pe vârfuri, apoi coboară încet."
     },
     "seatedCalf": {
@@ -110,8 +119,8 @@
     "arms": {
       "name": "Cercuri cu brațele",
       "counter": "/ 10 repetări",
-      "figureTitle": "O siluetă desenează cercuri cu ambele brațe.",
-      "description": "Brațele lateral, cercuri mici, tot mai mari."
+      "figureTitle": "Un omuleț desenează cercuri cu ambele brațe.",
+      "description": "Brațele în lateral, cercuri mici, tot mai mari."
     },
     "chest": {
       "name": "Deschidere de piept",
@@ -122,13 +131,13 @@
     "shrugs": {
       "name": "Ridicări din umeri",
       "counter": "/ 12 repetări",
-      "figureTitle": "O siluetă ridică și coboară ambii umeri.",
+      "figureTitle": "Un omuleț ridică și coboară ambii umeri.",
       "description": "Umerii spre urechi, apoi lasă-i să cadă."
     },
     "neck": {
       "name": "Întindere laterală a gâtului",
       "counter": "s <span>stânga</span>",
-      "figureTitle": "O siluetă își înclină capul pentru o întindere laterală a gâtului.",
+      "figureTitle": "Un omuleț își înclină capul pentru o întindere laterală a gâtului.",
       "description": "Urechea spre umăr, 15 secunde pe fiecare parte."
     },
     "wrist": {
@@ -191,7 +200,7 @@
     "title": "Numără tu repetările sau lasă camera să numere.",
     "simpleLabel": "Simplu · implicit",
     "spaceKey": "spațiu",
-    "simpleTitle": "Tu numeri. Aplicația ține timpul.",
+    "simpleTitle": "Tu numeri. Aplicația cronometrează.",
     "simpleBody": "Un cronometru și un buton <b>+1 repetare</b> (sau Spațiu). Camera nu pornește niciodată.",
     "webcamLabel": "Webcam · opțional",
     "hint": "fă un pas înapoi",
@@ -226,7 +235,7 @@
     },
     "bestDay": "cea mai bună zi!",
     "caption": "minute în mișcare, ultimele 7 zile",
-    "suggestion": "Sari peste majoritatea mementourilor de la ora 15. Pui ora aceea pe pauză?",
+    "suggestion": "Ai sărit peste cele mai multe mementouri de la ora 15. Pui ora aceea pe pauză?",
     "suggestionApply": "Aplică",
     "streak": "serie de 5 zile",
     "freeze": "ai ratat o zi? o protecție pe săptămână.",
@@ -238,15 +247,15 @@
     }
   },
   "faq": {
-    "title": "Lucruri pe care<br />lumea le întreabă.",
+    "title": "Lucruri pe care<br />lumea le întreabă de obicei.",
     "scheduleQuestion": "Mă va deranja duminică la 23:00?",
     "scheduleAnswer": "Doar dacă îi spui că atunci lucrezi. Tu alegi orele, zilele și intervalul.",
     "countingQuestion": "Cât de bine numără repetările?",
     "countingAnswer": "Acceptabil, nu magie. Lumina și locul camerei contează, iar ridicările pe vârfuri trec des la cronometru. Dacă te pierde camera, cu un clic numeri tu.",
-    "officeQuestion": "Sunt într-un birou deschis. Voi arăta ciudat?",
+    "officeQuestion": "Sunt într-un open space. O să mă privească lumea ciudat?",
     "officeAnswer": "Puțin. Alege poziția Pe scaun și toate pauzele se fac fără să te ridici.",
-    "callQuestion": "Cum știe că sunt la apel?",
-    "callAnswer": "Verifică dacă o altă aplicație folosește camera sau microfonul, sau dacă este pe ecran complet. Nu le folosește niciodată ea însăși, așa că nu cere niciodată permisiunea.",
+    "callQuestion": "Cum știe că sunt într-un apel?",
+    "callAnswer": "Verifică dacă o altă aplicație folosește camera sau microfonul, sau dacă e pe tot ecranul. Nu le deschide niciodată ea însăși, așa că nu-ți cere niciodată permisiunea.",
     "marker": "+"
   },
   "cta": {
@@ -289,7 +298,7 @@
     "moreFrom": "Tot de la același autor",
     "taglines": {
       "pagliacci": "spune o glumă cam o dată pe oră",
-      "sunnysays": "e o floare-⁠a-⁠soarelui care spune câte ceva din când în când"
+      "sunnysays": "e o floarea-soarelui care spune câte ceva din când în când"
     },
     "builtOn": "Făcut cu Laching"
   },
@@ -325,14 +334,5 @@
       "left": "stânga",
       "right": "dreapta"
     }
-  },
-  "preview": {
-    "title": "Revin. Mă mișc puțin.",
-    "note": "În mod normal, e liniște. Pune muzică dacă ai chef.",
-    "label": "Un omuleț desenat ia o scurtă pauză de la treabă. Aplicația numără trei genuflexiuni la scaun, apoi omulețul se întoarce la lucru.",
-    "play": "Redă video",
-    "pause": "Pauză video",
-    "soundOff": "Sunet oprit",
-    "soundOn": "Sunet pornit"
   }
 }

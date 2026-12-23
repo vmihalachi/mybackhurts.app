@@ -70,7 +70,7 @@
     "startNow": "Começar agora",
     "snooze": "Começar em 10 min",
     "pause": "Silenciar",
-    "library": "Biblioteca de Exercícios",
+    "library": "Biblioteca de exercícios",
     "stats": "Estatísticas",
     "help": "Ajuda",
     "settings": "Ajustes…",
@@ -81,7 +81,7 @@
     "title": "Movimentos que você pode fazer ao lado da mesa.",
     "subtitle": "Pode ser de roupa social e de fone.",
     "posture": {
-      "label": "Mostrar exercícios em pé ou sentado",
+      "label": "Mostrar movimentos em pé ou sentados",
       "standing": "Em pé",
       "seated": "Sentado"
     },
@@ -134,17 +134,47 @@
       "figureTitle": "Um boneco palito levantando e abaixando os dois ombros.",
       "description": "Ombros até as orelhas, depois solte."
     },
+    "backExtension": {
+      "name": "Extensão de costas em pé",
+      "counter": "/ 40 s",
+      "figureTitle": "Um boneco palito com as mãos na lombar, inclinando-se para trás com suavidade.",
+      "description": "Mãos na lombar, incline-se para trás com suavidade. O oposto de sentar."
+    },
+    "hipFlexor": {
+      "name": "Alongamento do quadril em pé",
+      "counter": "s <span>esquerda</span>",
+      "figureTitle": "Um boneco palito apoiado na mesa, com um pé para trás e o quadril encaixado.",
+      "description": "Apoie-se na mesa, dê um passo para trás, encaixe o quadril. 20 segundos de cada lado."
+    },
+    "figureFour": {
+      "name": "Alongamento em figura 4 sentado",
+      "counter": "s <span>esquerda</span>",
+      "figureTitle": "Um boneco palito num banquinho com um tornozelo apoiado no outro joelho.",
+      "description": "Tornozelo no outro joelho, coluna ereta, incline-se um pouco para a frente. 20 segundos de cada lado."
+    },
     "neck": {
       "name": "Alongamento lateral do pescoço",
       "counter": "s <span>esquerda</span>",
       "figureTitle": "Um boneco palito inclinando a cabeça para um alongamento lateral do pescoço.",
       "description": "Orelha no ombro, 15 segundos de cada lado."
     },
+    "chinTuck": {
+      "name": "Recuo do queixo",
+      "counter": "/ 40 s",
+      "figureTitle": "Um boneco palito num banquinho, deslizando a cabeça para trás.",
+      "description": "Deslize o queixo para trás, olhar reto. Sim, é uma papada."
+    },
     "wrist": {
       "name": "Alongamento de punhos e antebraços",
       "counter": "s <span>esquerda</span>",
       "figureTitle": "Um boneco palito estendendo um braço e puxando suavemente os dedos para trás.",
       "description": "Braço estendido, dedos para cima, puxe-os de leve com a outra mão. 15 segundos de cada lado."
+    },
+    "wristCircles": {
+      "name": "Círculos com os punhos",
+      "counter": "/ 30 s",
+      "figureTitle": "Um boneco palito desenhando pequenos círculos com os dois punhos.",
+      "description": "Mãos fechadas sem apertar, círculos lentos, depois no sentido contrário."
     },
     "eye": {
       "name": "Pausa 20-20-20 para os olhos",
@@ -159,41 +189,11 @@
       "move2": "Alongamento de quadríceps em pé",
       "move3": "Alongamento lateral com braço acima"
     },
-    "more": "Ver todos os exercícios",
+    "more": "Ver todos os movimentos",
     "poster": {
       "cut": "recorte aqui",
       "link": "Imprima a colinha",
       "meta": "PDF · uma página"
-    },
-    "backExtension": {
-      "name": "Extensão de costas em pé",
-      "counter": "/ 40 s",
-      "figureTitle": "Um boneco palito com as mãos na lombar, inclinando-se para trás com suavidade.",
-      "description": "Mãos na lombar, incline-se para trás com suavidade. O oposto de ficar sentado."
-    },
-    "hipFlexor": {
-      "name": "Alongamento do quadril em pé",
-      "counter": "s <span>esquerda</span>",
-      "figureTitle": "Um boneco palito apoiado na mesa, com um pé para trás e o quadril encaixado.",
-      "description": "Apoie-se na mesa, dê um passo para trás, encaixe o quadril. 20 segundos de cada lado."
-    },
-    "figureFour": {
-      "name": "Alongamento em figura 4 sentado",
-      "counter": "s <span>esquerda</span>",
-      "figureTitle": "Um boneco palito num banquinho com um tornozelo apoiado no outro joelho.",
-      "description": "Tornozelo no outro joelho, coluna ereta, incline-se um pouco para a frente. 20 segundos de cada lado."
-    },
-    "chinTuck": {
-      "name": "Recuo do queixo",
-      "counter": "/ 40 s",
-      "figureTitle": "Um boneco palito num banquinho, deslizando a cabeça para trás.",
-      "description": "Deslize o queixo para trás, olhar reto. Sim, é uma papada."
-    },
-    "wristCircles": {
-      "name": "Círculos com os punhos",
-      "counter": "/ 30 s",
-      "figureTitle": "Um boneco palito desenhando pequenos círculos com os dois punhos.",
-      "description": "Mãos fechadas sem apertar, círculos lentos, depois no sentido contrário."
     }
   },
   "modes": {
@@ -223,7 +223,7 @@
   },
   "stats": {
     "title": "Um registro de cada vez que você levantou.",
-    "chartTitle": "Um gráfico de exemplo dos minutos em movimento por dia na última semana.",
+    "chartTitle": "Um gráfico de exemplo dos minutos em movimento por dia ao longo de uma semana.",
     "days": {
       "mon": "S",
       "tue": "T",
@@ -253,7 +253,7 @@
     "countingQuestion": "A contagem de repetições é boa?",
     "countingAnswer": "Decente, não mágica. Luz e posição da câmera fazem diferença, e as elevações de panturrilha muitas vezes viram timer. Se a câmera te perder, um clique e a contagem fica com você.",
     "officeQuestion": "Estou num escritório aberto. Vou pagar mico?",
-    "officeAnswer": "Um pouquinho. Configure a Postura para Sentado e todo exercício funciona na cadeira.",
+    "officeAnswer": "Um pouquinho. Configure a postura para “Sentado” e toda pausa funciona na cadeira.",
     "callQuestion": "Como ele sabe que estou em uma chamada?",
     "callAnswer": "Verifica se outro app está usando sua câmera ou microfone, ou está em tela cheia. Nunca abre nenhum dos dois por conta própria, então nunca pede permissão.",
     "marker": "+"

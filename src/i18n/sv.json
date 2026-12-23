@@ -16,7 +16,7 @@
     "headline2": "Den vill ha ett snack.",
     "tagline1": "Mac, Windows, iPhone, iPad och Android.",
     "tagline2": "Upp ur stolen var 45:e minut.",
-    "footerNote": "rep räknas på enheten. ingen video lämnar din enhet.",
+    "footerNote": "repetitioner räknas på enheten. ingen video lämnar din enhet.",
     "noteOw": "aj."
   },
   "a11y": {
@@ -34,7 +34,7 @@
   },
   "hero": {
     "title": "Din rygg ringde.<br />Den vill ha <span class=\"scribble\">ett snack.</span>",
-    "lede": "<strong>mybackhurts</strong> bor i din menyrad, i meddelandefältet eller i fickan, puttar på dig var 45:e minut och guidar dig genom några snabba rörelser. Kameran är av tills du ber den räkna dina rep.",
+    "lede": "<strong>mybackhurts</strong> bor i din menyrad, i meddelandefältet eller i fickan, puttar på dig var 45:e minut och guidar dig genom några snabba rörelser. Kameran är av tills du ber den räkna dina repetitioner.",
     "secondaryCta": "eller se rörelserna ↓",
     "platformNote": "för Mac, Windows, iPhone, iPad och Android!",
     "figureTitle": "En streckgubbe som sitter hopsjunken över en laptop, rätar på sig och sträcker sig, och sedan sjunker ihop igen.",
@@ -108,7 +108,7 @@
       "name": "Stående marsch",
       "counter": "/ 20 rep",
       "figureTitle": "En streckgubbe som marscherar på stället med knäna högt.",
-      "description": "Knäna högt, armarna svingar, först ena sidan, sedan den andra."
+      "description": "Knäna högt, armarna svänger, först ena sidan, sedan den andra."
     },
     "seatedMarch": {
       "name": "Sittande marsch",
@@ -168,8 +168,8 @@
     "backExtension": {
       "name": "Stående ryggextension",
       "counter": "/ 40 s",
-      "figureTitle": "En streckgubbe med händerna på nedre ryggen som lutar sig försiktigt bakåt.",
-      "description": "Händerna på nedre ryggen, luta dig försiktigt bakåt. Raka motsatsen till att sitta."
+      "figureTitle": "En streckgubbe med händerna på ländryggen som lutar sig försiktigt bakåt.",
+      "description": "Händerna på ländryggen, luta dig försiktigt bakåt. Raka motsatsen till att sitta."
     },
     "hipFlexor": {
       "name": "Stående höftböjarstretch",
@@ -197,7 +197,7 @@
     }
   },
   "modes": {
-    "title": "Räkna dina egna rep, eller låt kameran räkna.",
+    "title": "Räkna dina egna repetitioner, eller låt kameran räkna.",
     "simpleLabel": "Enkelt · standard",
     "spaceKey": "mellanslag",
     "simpleTitle": "Du räknar. Den håller tiden.",
@@ -248,7 +248,7 @@
   },
   "faq": {
     "title": "Saker folk<br />brukar fråga.",
-    "scheduleQuestion": "Kommer den att störa mig klockan 23 en söndag?",
+    "scheduleQuestion": "Kommer den att störa mig kl. 23 en söndag?",
     "scheduleAnswer": "Bara om du säger att du jobbar då. Du väljer timmar, dagar och intervall.",
     "countingQuestion": "Hur bra är repräkningen?",
     "countingAnswer": "Hyfsad, inte magisk. Ljus och kameraposition spelar roll, och tåhävningar faller ofta tillbaka på en timer. Om kameran tappar bort dig kan du räkna själv med ett klick.",

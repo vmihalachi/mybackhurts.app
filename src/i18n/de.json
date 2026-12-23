@@ -4,7 +4,7 @@
   },
   "meta": {
     "title": "mybackhurts: eine kleine App, die dich vom Stuhl holt",
-    "description": "mybackhurts ist eine winzige App für Mac, Windows, iPhone, iPad und Android. Sie erinnert dich alle 45 Minuten ans Aufstehen und führt dich durch zwei oder drei kurze Übungen. Die Wiederholungen zählt sie auf Wunsch per Webcam, direkt auf dem Gerät. Kostenlos, ohne Konto.",
+    "description": "mybackhurts ist eine winzige App für Mac, Windows, iPhone, iPad und Android. Die App erinnert dich alle 45 Minuten ans Aufstehen und führt dich durch zwei oder drei kurze Übungen. Die Wiederholungen zählt sie auf Wunsch per Webcam, direkt auf dem Gerät. Kostenlos, ohne Konto.",
     "ogTitle": "mybackhurts: Dein Rücken ruft an. Er will ein Wörtchen reden.",
     "ogDescription": "Eine winzige App für Mac, Windows, iPhone, iPad und Android, die dich alle 45 Minuten vom Stuhl holt. Wiederholungen werden auf dem Gerät gezählt. Kein Video verlässt dein Gerät. Kostenlos, ohne Konto.",
     "url": "https://mybackhurts.app/de/",
@@ -86,7 +86,7 @@
     "calf": {
       "name": "Wadenheben im Stand",
       "counter": "/ 15 Wdh.",
-      "figureTitle": "Ein Strichmännchen hebt sich für Wadenheben auf die Zehen.",
+      "figureTitle": "Ein Strichmännchen hebt sich beim Wadenheben auf die Zehen.",
       "description": "Auf die Zehenspitzen, dann langsam runter."
     },
     "seatedCalf": {
@@ -116,8 +116,8 @@
     "chest": {
       "name": "Brustöffner",
       "counter": "/ 20 s",
-      "figureTitle": "Eine Strichfigur hebt die Arme zu einem U.",
-      "description": "Arme hoch zu einem U, Schulterblätter zusammendrücken, 20 Sekunden halten."
+      "figureTitle": "Eine Strichfigur hebt die Arme in eine U-Form.",
+      "description": "Arme hoch in U-Form, Schulterblätter zusammendrücken, 20 Sekunden halten."
     },
     "shrugs": {
       "name": "Schulterheben",
@@ -192,7 +192,7 @@
     "simpleLabel": "Einfach · Standard",
     "spaceKey": "Leertaste",
     "simpleTitle": "Du zählst. Die App stoppt die Zeit.",
-    "simpleBody": "Ein Timer und eine Taste <b>+1 Wdh.</b> (oder Leertaste). Die Kamera bleibt immer aus.",
+    "simpleBody": "Ein Timer und ein <b>+1 Wdh.</b>-Button (oder Leertaste). Die Kamera bleibt immer aus.",
     "webcamLabel": "Webcam · freiwillig",
     "hint": "tritt etwas zurück",
     "webcamTitle": "Das Zählen übernimmt die Kamera.",
@@ -239,9 +239,9 @@
   },
   "faq": {
     "title": "Was Leute<br />oft fragen.",
-    "scheduleQuestion": "Nervt es mich sonntags um 23 Uhr?",
+    "scheduleQuestion": "Nervt die App mich sonntags um 23 Uhr?",
     "scheduleAnswer": "Nur wenn du sagst, dass du dann arbeitest. Du wählst Zeiten, Tage und Intervall.",
-    "countingQuestion": "Wie gut zählt es Wiederholungen?",
+    "countingQuestion": "Wie gut zählt die App Wiederholungen?",
     "countingAnswer": "Ordentlich, nicht magisch. Licht und Kameraposition spielen eine Rolle, und Wadenheben wechselt oft zum Timer. Verliert dich die Kamera, zählst du mit einem Klick selbst.",
     "officeQuestion": "Ich sitze im Großraumbüro. Sehe ich dann komisch aus?",
     "officeAnswer": "Ein bisschen. Stell die Haltung auf Sitzend, dann klappt jede Pause vom Stuhl aus.",

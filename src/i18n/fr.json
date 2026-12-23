@@ -47,7 +47,7 @@
     "panel1Title": "Toutes les 45 minutes",
     "panel1Body": "Seulement pendant tes heures de travail. Jamais en plein appel.",
     "panel3Title": "Deux ou trois mouvements",
-    "panel3Body": "Choisis pour toi. Change ceux qui ne te plaisent pas.",
+    "panel3Body": "Sélectionnés pour toi. Change ceux qui ne te plaisent pas.",
     "panel4Aside": "ou alors…",
     "panel4Doodle": "je reviens",
     "panel4Title": "Loin du clavier&nbsp;? Ça compte.",
@@ -105,7 +105,7 @@
       "name": "Marche assise",
       "counter": "/ 45 s",
       "figureTitle": "Un bonhomme bâton sur un tabouret qui lève un genou, puis l’autre.",
-      "description": "Assieds-toi bien droit et lève un genou, puis l’autre."
+      "description": "Garde le dos bien droit et lève un genou, puis l’autre."
     },
     "arms": {
       "name": "Cercles de bras",
@@ -129,7 +129,7 @@
       "name": "Cambrure debout",
       "counter": "/ 40 s",
       "figureTitle": "Un bonhomme bâton, les mains dans le bas du dos, penché doucement en arrière.",
-      "description": "Mains dans le bas du dos, penche-toi doucement en arrière. Le contraire de rester assis."
+      "description": "Mains dans le bas du dos, penche-toi doucement en arrière. L’inverse de la position assise."
     },
     "hipFlexor": {
       "name": "Étirement des fléchisseurs de hanche debout",

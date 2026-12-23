@@ -66,7 +66,7 @@
     "ariaLabel": "Menü çubuğu menüsü",
     "dayTime": "Cum 14:02",
     "nextReminder": "Sonraki hatırlatma: 14:45",
-    "goal": "Bugün 4 moladan 2'si",
+    "goal": "Bugün 2 / 4 mola",
     "startNow": "Şimdi başla",
     "snooze": "10 dk sonra başla",
     "pause": "Duraklat",
@@ -174,7 +174,7 @@
     "hipFlexor": {
       "name": "Ayakta Kalça Önü Esnetme",
       "counter": "sn <span>sol</span>",
-      "figureTitle": "Masaya tutunan, bir ayağı geride, leğeni içeride bir çöp adam.",
+      "figureTitle": "Masaya tutunan, bir ayağı geride, leğeni içeri çekmiş bir çöp adam.",
       "description": "Masaya tutun, bir ayağınla geri adım at, leğenini içeri al. Her yana 20 saniye."
     },
     "figureFour": {

@@ -34,7 +34,7 @@
   },
   "hero": {
     "title": "Din ryg ringede.<br />Den vil <span class=\"scribble\">tale med dig.</span>",
-    "lede": "<strong>mybackhurts</strong> bor i din menulinje, i systembakken eller i lommen, giver dig et puf hvert 45. minut og guider dig gennem nogle hurtige øvelser. Kameraet forbliver slukket, medmindre du beder det om at tælle dine gentagelser.",
+    "lede": "<strong>mybackhurts</strong> bor i din menulinje, i meddelelsesområdet eller i lommen, giver dig et puf hvert 45. minut og guider dig gennem nogle hurtige øvelser. Kameraet forbliver slukket, medmindre du beder det om at tælle dine gentagelser.",
     "secondaryCta": "eller se øvelserne ↓",
     "platformNote": "til Mac, Windows, iPhone, iPad og Android!",
     "figureTitle": "En pindemand, der hænger sammensunket over en bærbar, sætter sig op og strækker sig, og så synker sammen igen.",
@@ -238,7 +238,7 @@
     "suggestion": "Du springer de fleste påmindelser kl. 15 over. Skal vi sætte den time på pause?",
     "suggestionApply": "Anvend",
     "streak": "5 dages stribe",
-    "freeze": "misset en dag? én frysning om ugen.",
+    "freeze": "misset en dag? én stribefrysning om ugen.",
     "stickersLabel": "Klistermærker for at møde op",
     "stickers": {
       "firstBreak": "Første pause",
